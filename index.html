@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#0A1A3D" />
 <meta name="apple-mobile-web-app-title" content="新聖航空" />
-<link rel="apple-touch-icon" href="assets/8551bcf28ed4f7f6.png" />
+<link rel="apple-touch-icon" href="assets/asset-8ae709558864c585.png" />
 <link rel="icon" href="data:," />
 <title>新聖航空 公式サイト | SHINSEI AIRLINES</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -658,6 +658,19 @@ table.rt.flt.wn th.c5,table.rt.flt.wn td.c5{width:280px}
 .xm-body p b{color:var(--ink)}
 .xm-h4{margin:30px 0 12px;font-size:1rem;letter-spacing:.16em;color:var(--gold-hi);font-weight:700}
 .xm-note-p{color:var(--ink-faint);font-size:.8rem;margin-top:12px;text-align:left}
+/* seasonal menu link list: add one .seasonal-link per seasonal menu */
+.seasonal-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin-top:18px}
+.seasonal-link{display:flex;flex-direction:column;padding:0;text-align:left;background:linear-gradient(180deg,var(--navy2),var(--navy));border:1px solid var(--line-soft);color:var(--ink);font-family:var(--serif-jp);cursor:pointer;overflow:hidden}
+.seasonal-link:hover{border-color:var(--gold-hi)}
+.seasonal-link:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.seasonal-link img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line-soft)}
+.seasonal-link-in{display:flex;flex-direction:column;gap:6px;padding:20px 22px 22px;flex:1}
+.seasonal-link-en{font-family:var(--serif-en);letter-spacing:.24em;font-size:.66rem;color:var(--gold);text-transform:uppercase}
+.seasonal-link-title{font-size:1.18rem;font-weight:700;letter-spacing:.12em;color:var(--ink)}
+.seasonal-link-desc{color:var(--ink-faint);font-size:.86rem;line-height:1.8}
+.seasonal-link-meta{color:var(--gold-hi);font-size:.78rem;letter-spacing:.12em}
+.seasonal-link-go{margin-top:auto;padding-top:12px;color:var(--gold);font-size:.82rem;letter-spacing:.14em}
+.seasonal-empty{border:1px dashed var(--line);background:rgba(201,164,92,.05);padding:32px 24px;text-align:center;color:var(--ink-dim);font-size:.92rem;margin-top:18px}
 .xm-img-wide{width:100%;border:1px solid var(--line-soft);margin:6px 0 4px}
 .xm-img-cap{color:var(--ink-faint);font-size:.74rem;letter-spacing:.1em;margin:6px 0 18px;text-align:left}
 .xm-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px}
@@ -1072,7 +1085,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
 <body>
 <header class="site">
   <div class="hd-in">
-    <img src="assets/943977d1fd589bbd.png" alt="新聖航空 ロゴマーク" />
+    <img src="assets/asset-f05e69c024dfb2d7.png" alt="新聖航空 ロゴマーク" />
     <div class="hd-name"><span class="jp">新聖航空</span><span class="en">Shinsei Airlines</span></div>
     <nav class="main" aria-label="メインナビゲーション">
       <button data-view="home" aria-current="page">トップ</button>
@@ -1091,7 +1104,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
   <div class="hero">
     <svg class="arcs" viewBox="0 0 560 900" fill="none" aria-hidden="true"><path d="M560 60C330 200 190 450 190 900" stroke="#c9a45c" stroke-opacity=".55" stroke-width="2"/><path d="M560 130C360 270 235 480 235 900" stroke="#c9a45c" stroke-opacity=".35" stroke-width="1.4"/><path d="M560 205C395 345 285 520 285 900" stroke="#ecd28e" stroke-opacity=".28" stroke-width="1"/><path d="M560 -10C300 140 140 430 140 900" stroke="#c9a45c" stroke-opacity=".2" stroke-width="1"/></svg>
     <svg class="arcs-l" viewBox="0 0 560 900" fill="none" aria-hidden="true"><path d="M560 60C330 200 190 450 190 900" stroke="#c9a45c" stroke-opacity=".5" stroke-width="2"/><path d="M560 150C370 285 250 490 250 900" stroke="#c9a45c" stroke-opacity=".3" stroke-width="1.2"/></svg>
-    <img class="mark" src="assets/943977d1fd589bbd.png" alt="新聖航空 翼のSロゴマーク" />
+    <img class="mark" src="assets/asset-f05e69c024dfb2d7.png" alt="新聖航空 翼のSロゴマーク" />
     <h1>新聖航空</h1>
     <div class="en-name">Shinsei Airlines</div>
     <div class="star-div"><span>✦</span></div>
@@ -1355,13 +1368,13 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       <div class="star-div" style="max-width:340px;margin:18px auto 0"><span>✦</span></div>
     </div>
     <div class="tier-grid">
-      <div class="tier galaxy"><div class="tier-head"><img class="tier-mark" src="assets/dc4208625adf8e3d.png" alt="GALAXY 公式ティアマーク（銀河のリングと翼のS）" /><div><h3>GALAXY</h3></div></div>
+      <div class="tier galaxy"><div class="tier-head"><img class="tier-mark" src="assets/asset-1257ddd934668364.png" alt="GALAXY 公式ティアマーク（銀河のリングと翼のS）" /><div><h3>GALAXY</h3></div></div>
         <ul><li>年間獲得フライトマイル 180,000マイル以上で到達</li><li>ボーナスマイル +100%</li><li>優先搭乗の対象（PRIORITY 3）</li><li>ファーストクラスカウンター利用可</li><li>セキュリティ優先レーン利用可</li><li>新聖ファーストラウンジ利用可</li><li>手荷物優遇 +23kg×3個</li><li>手荷物優先返却（ファースト）</li><li>座席指定優遇</li><li>到着地荷物輸送サポート</li><li>到着地空港送迎サポート（年間制限あり）</li></ul></div>
-      <div class="tier"><div class="tier-head"><img class="tier-mark" src="assets/e0943d98c0351c2a.png" alt="ORBIT 公式ティアマーク（軌道リングと翼のS）" /><div><h3>ORBIT</h3></div></div>
+      <div class="tier"><div class="tier-head"><img class="tier-mark" src="assets/asset-9779eee1365a2d74.png" alt="ORBIT 公式ティアマーク（軌道リングと翼のS）" /><div><h3>ORBIT</h3></div></div>
         <ul><li>年間獲得フライトマイル 100,000マイル以上で到達</li><li>ボーナスマイル +75%</li><li>優先搭乗の対象（PRIORITY 4）</li><li>ビジネスカウンター利用可</li><li>提携航空会社ラウンジ利用可</li><li>手荷物優遇 +23kg×2個</li><li>手荷物優先返却（ビジネス）</li><li>座席指定優遇</li><li>到着地荷物輸送サポート（年間制限あり）</li></ul></div>
-      <div class="tier horizon"><div class="tier-head"><img class="tier-mark" src="assets/0fd211542142f467.png" alt="HORIZON 公式ティアマーク（地平線と翼のS）" /><div><h3>HORIZON</h3></div></div>
+      <div class="tier horizon"><div class="tier-head"><img class="tier-mark" src="assets/asset-9c4ad87d0f1192db.png" alt="HORIZON 公式ティアマーク（地平線と翼のS）" /><div><h3>HORIZON</h3></div></div>
         <ul><li>年間獲得フライトマイル 50,000マイル以上で到達</li><li>ボーナスマイル +50%</li><li>優先搭乗の対象（PRIORITY 5）</li><li>ティア専用カウンター利用可</li><li>新聖ラウンジ利用可</li><li>手荷物優遇 +23kg×1個</li><li>手荷物優先返却（ビジネス）</li><li>座席指定優遇</li></ul></div>
-      <div class="tier frontier"><div class="tier-head"><img class="tier-mark" src="assets/948a3123f28a2fa2.png" alt="FRONTIER 公式ティアマーク（飛行機雲と翼のS）" /><div><h3>FRONTIER</h3></div></div>
+      <div class="tier frontier"><div class="tier-head"><img class="tier-mark" src="assets/asset-5c2b3e72a856ded4.png" alt="FRONTIER 公式ティアマーク（飛行機雲と翼のS）" /><div><h3>FRONTIER</h3></div></div>
         <ul><li>年間獲得フライトマイル 30,000マイル以上で到達</li><li>ボーナスマイル +10%</li><li>手荷物優遇 +10kg×1個</li><li>手荷物優先返却（ティア会員）</li><li>新聖ラウンジ利用チケット 3枚</li><li>アップグレードオファー対象</li></ul></div>
     </div>
     <table class="cmp benefits" aria-label="ティア別特典比較">
@@ -1461,7 +1474,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <p class="sl-intro">新聖航空として初めての特別塗装機4機です。いずれも就航10周年を迎える2027年2月1日より運航を開始いたします。</p>
     <div class="sl-grid">
       <article class="sl-card">
-        <img src="assets/07e9a31f1d133c41.webp" alt="10th記念特別塗装「HIGHLIGHT」のエアバスA350-1000型機が雲海の上を飛ぶイメージ" loading="lazy" />
+        <img src="assets/asset-eb275fbec2311f79.webp" alt="10th記念特別塗装「HIGHLIGHT」のエアバスA350-1000型機が雲海の上を飛ぶイメージ" loading="lazy" />
         <div class="sl-body">
           <span class="sl-kind en">Airbus A350-1000 ― 10th Anniversary</span>
           <h3 class="sl-name">HIGHLIGHT <span class="sl-jp">- ハイライト -</span></h3>
@@ -1471,7 +1484,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </div>
       </article>
       <article class="sl-card">
-        <img src="assets/2ef35a39b294da00.webp" alt="特別塗装「MIYABI - 雅 -」のエアバスA350-1000型機が雲海の上を飛ぶイメージ" loading="lazy" />
+        <img src="assets/asset-15ad30dce13c94f0.webp" alt="特別塗装「MIYABI - 雅 -」のエアバスA350-1000型機が雲海の上を飛ぶイメージ" loading="lazy" />
         <div class="sl-body">
           <span class="sl-kind en">Airbus A350-1000</span>
           <h3 class="sl-name">MIYABI <span class="sl-jp">- 雅 -</span></h3>
@@ -1481,7 +1494,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </div>
       </article>
       <article class="sl-card">
-        <img src="assets/87ab5c6ae8dd3c40.webp" alt="特別塗装「SAKURA - 桜 -」のエアバスA321XLR型機が雲海の上を飛ぶイメージ" loading="lazy" />
+        <img src="assets/asset-04125721d3125fea.webp" alt="特別塗装「SAKURA - 桜 -」のエアバスA321XLR型機が雲海の上を飛ぶイメージ" loading="lazy" />
         <div class="sl-body">
           <span class="sl-kind en">Airbus A321XLR</span>
           <h3 class="sl-name">SAKURA <span class="sl-jp">- 桜 -</span></h3>
@@ -1491,7 +1504,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </div>
       </article>
       <article class="sl-card">
-        <img src="assets/cfacf1e16e74bbcb.webp" alt="特別塗装「GEKKA - 月華 -」のエアバスA321XLR型機が雲海の上を飛ぶイメージ" loading="lazy" />
+        <img src="assets/asset-74d448bae4f60c18.webp" alt="特別塗装「GEKKA - 月華 -」のエアバスA321XLR型機が雲海の上を飛ぶイメージ" loading="lazy" />
         <div class="sl-body">
           <span class="sl-kind en">Airbus A321XLR</span>
           <h3 class="sl-name">GEKKA <span class="sl-jp">- 月華 -</span></h3>
@@ -1882,7 +1895,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       <p>新聖グループの期間限定キャンペーンをご案内します。バナーをタップすると、各キャンペーンの詳細ページをご覧いただけます。</p>
     </div>
     <button type="button" class="anniv-banner" id="annivBanner" aria-label="10周年キャンペーン「SHINSEI AIRLINES 10TH ANNIVERSARY」の詳細ページを開く">
-      <img src="assets/565ebbac35bb172c.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
+      <img src="assets/asset-767bcead86022b41.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
       <span class="anniv-banner-veil">
         <span class="xb-present">Shinsei Airlines</span>
         <span class="xb-title">10TH ANNIVERSARY</span>
@@ -1894,7 +1907,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     </button>
     <p class="xmas-note">※企画ごとに対象航空会社・対象期間・参加条件が異なります。詳細はキャンペーンページ内のご利用条件をご確認ください。</p>
     <button type="button" class="ny-banner" id="nyBanner" aria-label="お正月キャンペーン「NEW HORIZONS, NEW MEMORIES.」の詳細ページを開く">
-      <img src="assets/5e1279959c58092d.jpg" alt="島々の上を飛ぶジェット機と朝焼けの海" />
+      <img src="assets/asset-67ab5058b57106de.jpg" alt="島々の上を飛ぶジェット機と朝焼けの海" />
       <span class="ny-banner-veil">
         <span class="xb-present">Shinsei Holdings Presents</span>
         <span class="xb-title">NEW HORIZONS,<br />NEW MEMORIES.</span>
@@ -1906,7 +1919,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     </button>
     <p class="xmas-note">※新聖パナマ航空は本キャンペーンの対象外です。詳細はキャンペーンページ内の注意事項をご確認ください。</p>
     <button type="button" class="xmas-banner" id="xmasBanner" aria-label="クリスマスキャンペーン「THE MAGIC OF CHRISTMAS」の詳細ページを開く">
-      <img src="assets/c07154a29dc5dba2.jpg" alt="機窓から見た翼と夜空に光るサンタクロースのそり" />
+      <img src="assets/asset-7cfc7c28e4f7230a.jpg" alt="機窓から見た翼と夜空に光るサンタクロースのそり" />
       <span class="xmas-banner-veil">
         <span class="xb-present">Shinsei Holdings Presents</span>
         <span class="xb-title">THE MAGIC OF CHRISTMAS</span>
@@ -1918,7 +1931,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     </button>
     <p class="xmas-note">※新聖パナマ航空は本キャンペーンの対象外です。詳細はキャンペーンページ内の注意事項をご確認ください。</p>
     <button type="button" class="xmas-banner" id="xmasMenuBanner" aria-label="クリスマスメニューの詳細ページを開く">
-      <img src="assets/262263df61dbd426.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル" />
+      <img src="assets/asset-9f5dfbb3d4947a3b.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル" />
       <span class="xmas-banner-veil">
         <span class="xb-present">Shinsei Airlines</span>
         <span class="xb-title">CHRISTMAS MENU</span>
@@ -1937,7 +1950,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="xmas-back" data-xmas-back>← キャンペーン一覧に戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/c07154a29dc5dba2.jpg" alt="機窓から見た翼と、星空に光の軌跡を描くサンタクロースのそり" />
+      <img src="assets/asset-7cfc7c28e4f7230a.jpg" alt="機窓から見た翼と、星空に光の軌跡を描くサンタクロースのそり" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Holdings Presents</div>
         <h2>THE MAGIC OF CHRISTMAS</h2>
@@ -2007,7 +2020,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <div class="xm-sub-en">A Special Taste of Christmas</div>
         <div class="xm-catch">Celebrate Christmas, One Bite at a Time. ― 空の上で味わう、特別なクリスマス。</div>
       </div>
-      <img class="xm-img-wide" src="assets/262263df61dbd426.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-9f5dfbb3d4947a3b.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" loading="lazy" />
       <p class="xm-img-cap">写真はイメージです。</p>
       <div class="xm-body">
         <p>今年のクリスマス、新聖グループでは期間限定の特別機内食をご用意しました。</p>
@@ -2017,27 +2030,27 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       <h4 class="xm-h4">客室クラス別 特別メニュー</h4>
       <div class="xm-card-grid">
         <article class="xm-card">
-          <img src="assets/a6ef2396aeaa1cef.jpg" alt="エコノミークラスのクリスマスメニュー、メイン「ローストチキン クリスマス仕立て」" loading="lazy" />
+          <img src="assets/asset-dce44132fad1475a.jpg" alt="エコノミークラスのクリスマスメニュー、メイン「ローストチキン クリスマス仕立て」" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Economy Class</div><h4>Christmas Special Meal</h4>
           <p>クリスマスらしい彩り豊かなメインディッシュと、季節限定デザートをご用意。いつもの空の旅に、特別なひとときを添えます。</p></div>
         </article>
         <article class="xm-card">
-          <img src="assets/70933eaf9eaaa405.jpg" alt="プレミアムエコノミークラスのクリスマスメニュー、メイン「七面鳥のロースト クランベリーソース添え」" loading="lazy" />
+          <img src="assets/asset-0d7ebc2545db3a2f.jpg" alt="プレミアムエコノミークラスのクリスマスメニュー、メイン「七面鳥のロースト クランベリーソース添え」" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Premium Economy Class</div><h4>Festive Gourmet Selection</h4>
           <p>厳選した食材を使用した、ワンランク上のクリスマスメニュー。前菜からデザートまで、季節の味わいをお楽しみいただけます。</p></div>
         </article>
         <article class="xm-card">
-          <img src="assets/b620dd05d418e105.jpg" alt="ビジネスクラスのクリスマスディナーコース、メイン「七面鳥のロースト クランベリーソース」" loading="lazy" />
+          <img src="assets/asset-eaed95121c7aae2c.jpg" alt="ビジネスクラスのクリスマスディナーコース、メイン「七面鳥のロースト クランベリーソース」" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Business Class</div><h4>Christmas Gourmet Course</h4>
           <p>シェフが監修するクリスマス限定コース料理。前菜、メインディッシュ、デザートまで、上質な食材と美しい盛り付けでおもてなしします。</p></div>
         </article>
         <article class="xm-card">
-          <img src="assets/5194e0adb91d88b8.jpg" alt="ファーストクラスのクリスマスディナーコース、メイン「シャラン鴨のロースト」" loading="lazy" />
+          <img src="assets/asset-3029c1eace7203fa.jpg" alt="ファーストクラスのクリスマスディナーコース、メイン「シャラン鴨のロースト」" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">First Class</div><h4>Christmas Prestige Dining</h4>
-          <p>キャビアやロブスターなどの上質な食材を取り入れた特別コース。華やかさと洗練された味わいを追求したクリスマスディナーをご提供します。</p></div>
+          <p>帆立のカルパッチョからシャラン鴨のロースト、シチリア産ピスタチオのオペラまで。華やかさと洗練された味わいを追求したクリスマスディナーをご提供します。</p></div>
         </article>
         <article class="xm-card royal">
-          <img src="assets/00002d832eb30d31.jpg" alt="ロイヤルクラスのクリスマスディナーコース、メイン「神戸牛フィレのロッシーニ」" loading="lazy" />
+          <img src="assets/asset-d98656948b105c65.jpg" alt="ロイヤルクラスのクリスマスディナーコース、メイン「神戸牛フィレのロッシーニ」" loading="lazy" />
           <div class="xc-in"><div class="xc-cls ex">The Ultimate Experience ― Royal Class</div><h4>The Royal Christmas Experience</h4>
           <p>新聖航空が誇る最高峰のおもてなし。専属シェフ監修によるロイヤルクラス限定の特別フルコースを提供。希少食材を使用した料理、特別なウェルカムドリンク、クリスマス限定のオリジナルデザートなど、忘れられない食体験を演出します。</p></div>
         </article>
@@ -2061,7 +2074,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </tbody>
       </table>
       <div class="xm-split" style="margin-top:26px">
-        <img src="assets/141252abcfd154ee.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
+        <img src="assets/asset-08a73a8c499c7d8a.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
         <div class="xm-body">
           <p><b>12月20日〜26日は、全クラスを対象にクリスマス限定デザートを提供。</b></p>
           <p>また、対象便ではクリスマスをイメージした季節限定ドリンクもご用意します。</p>
@@ -2082,7 +2095,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <p>12月20日から提供するクリスマスメニューは、全クラス合わせて全22品。ロイヤルクラス・ファーストクラス・ビジネスクラスではクリスマスディナーコースを、プレミアムエコノミークラス・エコノミークラスではメイン料理に副菜とデザートを添えたメニューをご用意しています。クラスごとの詳しい内容は、クリスマスメニューのページでご覧いただけます。</p>
       </div>
       <button type="button" class="xmas-banner" data-xmasmenu-open aria-label="クリスマスメニュー「CHRISTMAS MENU」の詳細ページを開く">
-        <img src="assets/f49329d122560365.jpg" alt="ロイヤルクラスのクリスマスディナーコース、デザート「ブッシュ・ド・ノエル シャンパンジュレと金箔、温かいカカオソース添え」" loading="lazy" />
+        <img src="assets/asset-182f2603bf0720e1.jpg" alt="ロイヤルクラスのクリスマスディナーコース、デザート「ブッシュ・ド・ノエル シャンパンジュレと金箔、温かいカカオソース添え」" loading="lazy" />
         <span class="xmas-banner-veil">
           <span class="xb-present">Shinsei Airlines</span>
           <span class="xb-title">CHRISTMAS MENU</span>
@@ -2103,7 +2116,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <div class="xm-catch">A Gift from Us, with Love. ― 新聖グループから、クリスマスの贈り物。</div>
       </div>
       <div class="xm-split">
-        <img src="assets/2b41e81a19d01bef.jpg" alt="飛行機柄の包装紙と赤いリボンで包まれたクリスマスギフトボックス" loading="lazy" />
+        <img src="assets/asset-c630499a321061b4.jpg" alt="飛行機柄の包装紙と赤いリボンで包まれたクリスマスギフトボックス" loading="lazy" />
         <div class="xm-body">
           <p>この冬、新聖グループをご利用いただく皆さまへ、感謝の気持ちを込めたクリスマス限定ギフトをお届けします。</p>
           <p>旅の思い出とともに、心に残る小さな贈り物を。</p>
@@ -2121,20 +2134,20 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <h4 class="xm-h4">クラス別クリスマスギフト</h4>
       <div class="xm-card-grid">
-        <article class="xm-card"><img src="assets/70ac035d690a3576.jpg" alt="GODIVAのロゴが入った紺と金の限定チョコレートボックスと詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Economy Class</div><h4>Christmas Chocolate Gift</h4>
+        <article class="xm-card"><img src="assets/asset-83b5448054e2d155.jpg" alt="GODIVAのロゴが入った紺と金の限定チョコレートボックスと詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Economy Class</div><h4>Christmas Chocolate Gift</h4>
           <p>新聖グループオリジナルパッケージの限定チョコレート。気軽に楽しめるクリスマス。幸運な方には特別な追加ギフトが入っています。</p></div></article>
-        <article class="xm-card"><img src="assets/a060d26c938c4a55.jpg" alt="Sprüngliのロゴが入ったグリーンのギフト缶と焼き菓子の詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Premium Economy Class</div><h4>Christmas Sweets Collection</h4>
+        <article class="xm-card"><img src="assets/asset-556308cfdf836953.jpg" alt="Sprüngliのロゴが入ったグリーンのギフト缶と焼き菓子の詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Premium Economy Class</div><h4>Christmas Sweets Collection</h4>
           <p>チョコレートや焼き菓子を詰め合わせた、特別仕様のスイーツギフト。</p></div></article>
-        <article class="xm-card"><img src="assets/ce709444bcee5c42.jpg" alt="RIMOWAのロゴが入ったアルミニウムスーツケース、バニティケースとレザーのラゲージタグ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Business Class</div><h4>RIMOWA Collaboration Gift</h4>
+        <article class="xm-card"><img src="assets/asset-1ecea646b02d2a97.jpg" alt="RIMOWAのロゴが入ったアルミニウムスーツケース、バニティケースとレザーのラゲージタグ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Business Class</div><h4>RIMOWA Collaboration Gift</h4>
           <p>RIMOWAとのコラボレーションで生まれた限定トラベルギフト。アイコニックなアルミニウムケースとラゲージタグを組み合わせました。</p></div></article>
-        <article class="xm-card"><img src="assets/257d46347f89a664.jpg" alt="赤いリボンのギフトボックスとレザーのトラベルアクセサリー" loading="lazy" /><div class="xc-in"><div class="xc-cls">First Class</div><h4>Prestige Christmas Collection</h4>
+        <article class="xm-card"><img src="assets/asset-fbfd7792bf31b676.jpg" alt="赤いリボンのギフトボックスとレザーのトラベルアクセサリー" loading="lazy" /><div class="xc-in"><div class="xc-cls">First Class</div><h4>Prestige Christmas Collection</h4>
           <p>厳選された上質なアイテムを揃えた、ファーストクラス限定の特別なコレクション。</p></div></article>
-        <article class="xm-card royal"><img src="assets/4b2447d2df709041.jpg" alt="紺と金の高級ギフトボックス（香水・金のペン・キャンドル）とシャンパン、金箔のチョコレート" loading="lazy" /><div class="xc-in"><div class="xc-cls ex">Exclusive ― Royal Class</div><h4>Royal Christmas Signature Gift</h4>
+        <article class="xm-card royal"><img src="assets/asset-af4f377937db10ca.jpg" alt="紺と金の高級ギフトボックス（香水・金のペン・キャンドル）とシャンパン、金箔のチョコレート" loading="lazy" /><div class="xc-in"><div class="xc-cls ex">Exclusive ― Royal Class</div><h4>Royal Christmas Signature Gift</h4>
           <p>ロイヤルクラスのお客様だけにご用意する特別な記念品。高級トラベルアクセサリーや限定仕様のオリジナルアイテムなど、新聖航空の最高峰のおもてなしを形にしたギフトをお届けします。</p></div></article>
       </div>
       <h4 class="xm-h4">グループ共通・限定コレクション</h4>
       <div class="xm-body"><p>さらに、航空会社ごとにオリジナルデザインの限定グッズを展開。</p></div>
-      <img class="xm-img-wide" src="assets/a254b412a5f424ec.jpg" alt="レザーポーチやキーケースなどグループ共通・限定コレクションの革小物" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-5311036c307ddcaa.jpg" alt="レザーポーチやキーケースなどグループ共通・限定コレクションの革小物" loading="lazy" />
       <div class="xm-chip-list">
         <span>各社オリジナルのクリスマスピンバッジ</span>
         <span>クリスマス限定ラゲージタグ</span>
@@ -2152,7 +2165,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <div class="xm-sub-en">Your Journey, Your Christmas Surprise</div>
         <div class="xm-catch">A Little Magic Could Take You Anywhere. ― この冬、あなたに特別な旅のプレゼントを。</div>
       </div>
-      <img class="xm-img-wide" src="assets/a71692fcdbb6a463.jpg" alt="雪の中の飛行機のミニチュアと金のギフトボックス" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-bb7d95f80658d085.jpg" alt="雪の中の飛行機のミニチュアと金のギフトボックス" loading="lazy" />
       <div class="xm-body">
         <p>新聖グループのクリスマスキャンペーン期間中、対象航空券をご購入いただいたお客様を対象に、豪華賞品が当たる特別抽選キャンペーンを実施します。</p>
         <p>次の旅が、思いがけないクリスマスプレゼントになるかもしれません。</p>
@@ -2251,47 +2264,47 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <h4 class="xm-h4">世界各地のクリスマスを楽しむ、11の特別企画</h4>
       <div class="xm-world-grid">
-        <article class="xm-world"><img src="assets/5fefeaa3eb789732.jpg" alt="サンタやトナカイをかたどった和菓子風のクリスマススイーツ" loading="lazy" /><div class="xw-no">01</div><h4>新聖航空</h4><div class="xw-en">Shinsei Airlines ― Flagship Experience</div>
+        <article class="xm-world"><img src="assets/asset-4d850b9da5cf6da5.jpg" alt="サンタやトナカイをかたどった和菓子風のクリスマススイーツ" loading="lazy" /><div class="xw-no">01</div><h4>新聖航空</h4><div class="xw-en">Shinsei Airlines ― Flagship Experience</div>
           <div class="xw-theme">Christmas in Japan</div>
           <p>日本のおもてなしと国際的なホスピタリティを融合。和の食材を取り入れたクリスマス限定メニューや、日本らしい季節のデザートを提供します。</p>
           <ul><li>和牛を使用したクリスマスメインディッシュ</li><li>抹茶・柚子を取り入れた限定デザート</li><li>日本の伝統美を取り入れたギフト包装</li></ul></article>
-        <article class="xm-world"><img src="assets/d3e6dafba713de19.jpg" alt="マンゴーとココナッツを使ったタイの伝統菓子とデザート" loading="lazy" /><div class="xw-no">02</div><h4>新聖タイ航空</h4><div class="xw-en">Shinsei Thai Airways</div>
+        <article class="xm-world"><img src="assets/asset-7e7ed1a3d4db771e.jpg" alt="マンゴーとココナッツを使ったタイの伝統菓子とデザート" loading="lazy" /><div class="xw-no">02</div><h4>新聖タイ航空</h4><div class="xw-en">Shinsei Thai Airways</div>
           <div class="xw-theme">Tropical Christmas</div>
           <p>南国タイならではの色彩豊かなクリスマス。ココナッツやマンゴーなどの食材を活かした限定メニューを展開します。</p>
           <ul><li>タイ伝統菓子を取り入れたデザート</li><li>ココナッツを使用したクリスマスドリンク</li><li>タイらしい華やかな機内装飾</li></ul></article>
-        <article class="xm-world"><img src="assets/3150ae7d2674075e.jpg" alt="クリスマスマーケットのシュトレンとホットドリンク" loading="lazy" /><div class="xw-no">03</div><h4>新聖ドイツ航空</h4><div class="xw-en">Shinsei German Airways</div>
+        <article class="xm-world"><img src="assets/asset-55beda54319b1410.jpg" alt="クリスマスマーケットのシュトレンとホットドリンク" loading="lazy" /><div class="xw-no">03</div><h4>新聖ドイツ航空</h4><div class="xw-en">Shinsei German Airways</div>
           <div class="xw-theme">Traditional German Christmas</div>
           <p>ドイツのクリスマスマーケットをイメージした伝統的なクリスマス体験。</p>
           <ul><li>シュトレン・レープクーヘン</li><li>ドイツ風ロースト料理</li><li>クリスマスマーケットをイメージした機内演出</li></ul></article>
-        <article class="xm-world"><img src="assets/a4ef259aee30b18a.jpg" alt="ボルシチやピエロギが並ぶポーランドのクリスマスの食卓" loading="lazy" /><div class="xw-no">04</div><h4>新聖ポーランド航空</h4><div class="xw-en">Shinsei Polish Airways</div>
+        <article class="xm-world"><img src="assets/asset-1d2a6345d2a5cda1.jpg" alt="ボルシチやピエロギが並ぶポーランドのクリスマスの食卓" loading="lazy" /><div class="xw-no">04</div><h4>新聖ポーランド航空</h4><div class="xw-en">Shinsei Polish Airways</div>
           <div class="xw-theme">A Polish Christmas Story</div>
           <p>ポーランドの伝統的なクリスマス料理や焼き菓子を通じて、東欧の冬の文化を紹介します。</p>
           <ul><li>ポーランド伝統のクリスマス菓子</li><li>ポピーシードケーキ</li><li>ポーランドの冬をイメージした限定ドリンク</li></ul></article>
-        <article class="xm-world"><img src="assets/66e171d234b26df4.jpg" alt="コーヒー豆を焙煎しジャバナで淹れるエチオピアのコーヒーセレモニー" loading="lazy" /><div class="xw-no">05</div><h4>新聖エチオピア航空</h4><div class="xw-en">Shinsei Ethiopian Airways</div>
+        <article class="xm-world"><img src="assets/asset-414e05cfe1170c14.jpg" alt="コーヒー豆を焙煎しジャバナで淹れるエチオピアのコーヒーセレモニー" loading="lazy" /><div class="xw-no">05</div><h4>新聖エチオピア航空</h4><div class="xw-en">Shinsei Ethiopian Airways</div>
           <div class="xw-theme">The Origin of Coffee</div>
           <p>コーヒー発祥の地とされるエチオピアの豊かなコーヒー文化を紹介。香り高いコーヒーと伝統的なスイーツを楽しむ企画です。</p>
           <ul><li>エチオピア産スペシャルティコーヒー</li><li>伝統菓子を取り入れたデザート</li><li>コーヒー文化を紹介する特別カード</li></ul></article>
-        <article class="xm-world"><img src="assets/a0d8b0bef004e108.jpg" alt="アラビックコーヒーポット（ダッラ）とデーツ、ハルワの盛り合わせ" loading="lazy" /><div class="xw-no">06</div><h4>新聖オマーン航空</h4><div class="xw-en">Shinsei Oman Airways</div>
+        <article class="xm-world"><img src="assets/asset-c6927beebf34a50b.jpg" alt="アラビックコーヒーポット（ダッラ）とデーツ、ハルワの盛り合わせ" loading="lazy" /><div class="xw-no">06</div><h4>新聖オマーン航空</h4><div class="xw-en">Shinsei Oman Airways</div>
           <div class="xw-theme">Arabian Hospitality</div>
           <p>アラビア半島のおもてなし文化をテーマにした企画。デーツやオマーンの伝統菓子、アラビックコーヒーを取り入れます。</p>
           <ul><li>オマーン産デーツ</li><li>オマーンの伝統菓子ハルワ</li><li>アラビックコーヒーの提供</li></ul></article>
-        <article class="xm-world"><img src="assets/6e2195dad818a722.jpg" alt="チェリーとナッツを飾ったクリスマスプラムケーキ" loading="lazy" /><div class="xw-no">07</div><h4>新聖インド航空</h4><div class="xw-en">Shinsei India Airways</div>
+        <article class="xm-world"><img src="assets/asset-58ec6b15189a532c.jpg" alt="チェリーとナッツを飾ったクリスマスプラムケーキ" loading="lazy" /><div class="xw-no">07</div><h4>新聖インド航空</h4><div class="xw-en">Shinsei India Airways</div>
           <div class="xw-theme">A Festive Indian Celebration</div>
           <p>多彩なインドの食文化を活かしたクリスマス企画。スパイスの豊かな香りと伝統的な菓子を組み合わせます。</p>
           <ul><li>インド風クリスマスプラムケーキ</li><li>スパイスを使った限定ドリンク</li><li>ベジタリアン対応の特別メニュー</li></ul></article>
-        <article class="xm-world"><img src="assets/c9a803a8ae5d0435.jpg" alt="ローストターキーとパイが並ぶアメリカのホリデーの食卓" loading="lazy" /><div class="xw-no">08</div><h4>新聖アメリカ航空</h4><div class="xw-en">Shinsei American Airways</div>
+        <article class="xm-world"><img src="assets/asset-b060469e9656a09f.jpg" alt="ローストターキーとパイが並ぶアメリカのホリデーの食卓" loading="lazy" /><div class="xw-no">08</div><h4>新聖アメリカ航空</h4><div class="xw-en">Shinsei American Airways</div>
           <div class="xw-theme">American Holiday Celebration</div>
           <p>アメリカらしいホリデーシーズンをイメージした、華やかで親しみやすいクリスマス企画。</p>
           <ul><li>ローストターキー</li><li>クランベリーを使ったデザート</li><li>アメリカンスタイルのクリスマスギフト</li></ul></article>
-        <article class="xm-world"><img src="assets/5055b8dcafbd46a3.jpg" alt="積み重ねられたクリスマスクッキー" loading="lazy" /><div class="xw-no">09</div><h4>新聖カナダ航空</h4><div class="xw-en">Shinsei Canadian Airways</div>
+        <article class="xm-world"><img src="assets/asset-252d7893ccf8b115.jpg" alt="積み重ねられたクリスマスクッキー" loading="lazy" /><div class="xw-no">09</div><h4>新聖カナダ航空</h4><div class="xw-en">Shinsei Canadian Airways</div>
           <div class="xw-theme">A Canadian Winter Christmas</div>
           <p>カナダの冬とメープルの魅力をテーマにした企画。</p>
           <ul><li>メープルシロップを使った限定スイーツ</li><li>カナダ産食材を取り入れたメニュー</li><li>冬をイメージしたオリジナルギフト</li></ul></article>
-        <article class="xm-world"><img src="assets/6d3a7e3be118b4a2.jpg" alt="クリスマスツリーのある庭で囲む屋外の夏のクリスマスディナー" loading="lazy" /><div class="xw-no">10</div><h4>新聖チリ航空</h4><div class="xw-en">Shinsei Chile Airways</div>
+        <article class="xm-world"><img src="assets/asset-3fe28cf48e8f630e.jpg" alt="クリスマスツリーのある庭で囲む屋外の夏のクリスマスディナー" loading="lazy" /><div class="xw-no">10</div><h4>新聖チリ航空</h4><div class="xw-en">Shinsei Chile Airways</div>
           <div class="xw-theme">Summer Christmas</div>
           <p>南半球のチリはクリスマスが夏の季節。暖かい気候に合わせた爽やかなホリデーメニューを展開します。</p>
           <ul><li>チリ産フルーツを使ったデザート</li><li>シーフードを取り入れた限定料理</li><li>夏らしいフルーツドリンク</li></ul></article>
-        <article class="xm-world sk"><img src="assets/718eadb0838e64a4.jpg" alt="桜とピンクを基調としたクリスマススイーツとスパークリングドリンク" loading="lazy" /><div class="xw-no">11</div><h4>サクラエクスプレス</h4><div class="xw-en">Sakura Express</div>
+        <article class="xm-world sk"><img src="assets/asset-3032712080fba299.jpg" alt="桜とピンクを基調としたクリスマススイーツとスパークリングドリンク" loading="lazy" /><div class="xw-no">11</div><h4>サクラエクスプレス</h4><div class="xw-en">Sakura Express</div>
           <div class="xw-theme">Sakura Christmas</div>
           <p>サクラエクスプレスらしい独自のブランドカラーを活かした、華やかで親しみやすいクリスマス企画。</p>
           <ul><li>桜をイメージした限定スイーツ</li><li>ピンクを基調としたクリスマスパッケージ</li><li>オリジナルクリスマスグッズ</li><li>家族や子ども向けの機内サービス</li></ul></article>
@@ -2377,7 +2390,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="xmas-back" data-xmasmenu-back>← キャンペーン一覧に戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/262263df61dbd426.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" />
+      <img src="assets/asset-9f5dfbb3d4947a3b.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines</div>
         <h2>CHRISTMAS MENU</h2>
@@ -2423,27 +2436,27 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/64b337d12d5ecb8e.jpg" alt="クリスマスメニュー、ロイヤルクラスの前菜「オマール海老とキャビア」" loading="lazy" />
+          <img src="assets/asset-804d3ae307f19647.jpg" alt="クリスマスメニュー、ロイヤルクラスの前菜「オマール海老とキャビア」" loading="lazy" />
           <figcaption><small>ロイヤルクラス 前菜</small>オマール海老とキャビア</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/3d612a6147352ab3.jpg" alt="クリスマスメニュー、ロイヤルクラスのスープ「黒トリュフのコンソメ」" loading="lazy" />
+          <img src="assets/asset-5a92ad099672f181.jpg" alt="クリスマスメニュー、ロイヤルクラスのスープ「黒トリュフのコンソメ」" loading="lazy" />
           <figcaption><small>ロイヤルクラス スープ</small>黒トリュフのコンソメ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/ed028cc1ef78ca1c.jpg" alt="クリスマスメニュー、ロイヤルクラスの魚「平目のポワレ」" loading="lazy" />
+          <img src="assets/asset-047c3d3272e92b41.jpg" alt="クリスマスメニュー、ロイヤルクラスの魚「平目のポワレ」" loading="lazy" />
           <figcaption><small>ロイヤルクラス 魚</small>平目のポワレ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/00002d832eb30d31.jpg" alt="クリスマスメニュー、ロイヤルクラスのメイン「神戸牛フィレのロッシーニ」" loading="lazy" />
+          <img src="assets/asset-d98656948b105c65.jpg" alt="クリスマスメニュー、ロイヤルクラスのメイン「神戸牛フィレのロッシーニ」" loading="lazy" />
           <figcaption><small>ロイヤルクラス メイン</small>神戸牛フィレのロッシーニ</figcaption>
         </figure>
       </div>
       <div class="xcm-single">
         <figure class="rm-photo">
-          <img src="assets/f49329d122560365.jpg" alt="クリスマスメニュー、ロイヤルクラスのデザート「ヴァローナのグラン・クリュを使ったブッシュ・ド・ノエル シャンパンジュレと金箔、温かいカカオソース添え」" loading="lazy" />
+          <img src="assets/asset-182f2603bf0720e1.jpg" alt="クリスマスメニュー、ロイヤルクラスのデザート「ヴァローナのグラン・クリュを使ったブッシュ・ド・ノエル シャンパンジュレと金箔、温かいカカオソース添え」" loading="lazy" />
           <figcaption><small>ロイヤルクラス デザート</small>ヴァローナのグラン・クリュを使ったブッシュ・ド・ノエル シャンパンジュレと金箔、温かいカカオソース添え</figcaption>
         </figure>
       </div>
@@ -2469,21 +2482,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/1ab8908b964d7a8c.jpg" alt="クリスマスメニュー、ファーストクラスの前菜「帆立のカルパッチョ」" loading="lazy" />
+          <img src="assets/asset-4c8258ddb74924ac.jpg" alt="クリスマスメニュー、ファーストクラスの前菜「帆立のカルパッチョ」" loading="lazy" />
           <figcaption><small>ファーストクラス 前菜</small>帆立のカルパッチョ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/20b61f8ffe445a5d.jpg" alt="クリスマスメニュー、ファーストクラスのスープ「栗のヴルーテ」" loading="lazy" />
+          <img src="assets/asset-e74e25b41a43658c.jpg" alt="クリスマスメニュー、ファーストクラスのスープ「栗のヴルーテ」" loading="lazy" />
           <figcaption><small>ファーストクラス スープ</small>栗のヴルーテ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/5194e0adb91d88b8.jpg" alt="クリスマスメニュー、ファーストクラスのメイン「シャラン鴨のロースト」" loading="lazy" />
+          <img src="assets/asset-3029c1eace7203fa.jpg" alt="クリスマスメニュー、ファーストクラスのメイン「シャラン鴨のロースト」" loading="lazy" />
           <figcaption><small>ファーストクラス メイン</small>シャラン鴨のロースト</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/d3043bfb511cbea9.jpg" alt="クリスマスメニュー、ファーストクラスのデザート「シチリア産ピスタチオのオペラ グリオットチェリーのコンポート、キルシュの香り」" loading="lazy" />
+          <img src="assets/asset-62aa1bbfcd5b9959.jpg" alt="クリスマスメニュー、ファーストクラスのデザート「シチリア産ピスタチオのオペラ グリオットチェリーのコンポート、キルシュの香り」" loading="lazy" />
           <figcaption><small>ファーストクラス デザート</small>シチリア産ピスタチオのオペラ グリオットチェリーのコンポート、キルシュの香り</figcaption>
         </figure>
       </div>
@@ -2509,21 +2522,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/63ff07a2290ec599.jpg" alt="クリスマスメニュー、ビジネスクラスの前菜「ホワイトアスパラガスのグリル」" loading="lazy" />
+          <img src="assets/asset-53dad6eb8fa2285c.jpg" alt="クリスマスメニュー、ビジネスクラスの前菜「ホワイトアスパラガスのグリル」" loading="lazy" />
           <figcaption><small>ビジネスクラス 前菜</small>ホワイトアスパラガスのグリル</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/3d2a64abf8a884fb.jpg" alt="クリスマスメニュー、ビジネスクラスのスープ「栗のポタージュ」" loading="lazy" />
+          <img src="assets/asset-4f9657bb00c5f1e1.jpg" alt="クリスマスメニュー、ビジネスクラスのスープ「栗のポタージュ」" loading="lazy" />
           <figcaption><small>ビジネスクラス スープ</small>栗のポタージュ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/b620dd05d418e105.jpg" alt="クリスマスメニュー、ビジネスクラスのメイン「七面鳥のロースト クランベリーソース」" loading="lazy" />
+          <img src="assets/asset-eaed95121c7aae2c.jpg" alt="クリスマスメニュー、ビジネスクラスのメイン「七面鳥のロースト クランベリーソース」" loading="lazy" />
           <figcaption><small>ビジネスクラス メイン</small>七面鳥のロースト クランベリーソース</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/36b196f7403807be.jpg" alt="クリスマスメニュー、ビジネスクラスのデザート「フォレノワール（チョコレートスポンジ、グリオットチェリー、生クリーム、削りチョコ）」" loading="lazy" />
+          <img src="assets/asset-d9eb73aad73e052c.jpg" alt="クリスマスメニュー、ビジネスクラスのデザート「フォレノワール（チョコレートスポンジ、グリオットチェリー、生クリーム、削りチョコ）」" loading="lazy" />
           <figcaption><small>ビジネスクラス デザート</small>フォレノワール（チョコレートスポンジ、グリオットチェリー、生クリーム、削りチョコ）</figcaption>
         </figure>
       </div>
@@ -2550,27 +2563,27 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/70933eaf9eaaa405.jpg" alt="クリスマスメニュー、プレミアムエコノミーのメイン「七面鳥のロースト クランベリーソース添え」" loading="lazy" />
+          <img src="assets/asset-0d7ebc2545db3a2f.jpg" alt="クリスマスメニュー、プレミアムエコノミーのメイン「七面鳥のロースト クランベリーソース添え」" loading="lazy" />
           <figcaption><small>プレミアムエコノミー メイン</small>七面鳥のロースト クランベリーソース添え</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/928c62fc91eddb45.jpg" alt="クリスマスメニュー、プレミアムエコノミーのサラダ「彩り野菜とスモークサーモンのサラダ」" loading="lazy" />
+          <img src="assets/asset-ea4f5c9221d8b6cd.jpg" alt="クリスマスメニュー、プレミアムエコノミーのサラダ「彩り野菜とスモークサーモンのサラダ」" loading="lazy" />
           <figcaption><small>プレミアムエコノミー サラダ</small>彩り野菜とスモークサーモンのサラダ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/34296ac79df07453.jpg" alt="クリスマスメニュー、プレミアムエコノミーの野菜の副菜「芽キャベツと栗のロースト」" loading="lazy" />
+          <img src="assets/asset-089b6a73d7f1d4b7.jpg" alt="クリスマスメニュー、プレミアムエコノミーの野菜の副菜「芽キャベツと栗のロースト」" loading="lazy" />
           <figcaption><small>プレミアムエコノミー 野菜の副菜</small>芽キャベツと栗のロースト</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/f4cfdb203bfc46aa.jpg" alt="クリスマスメニュー、プレミアムエコノミーの肉の副菜「鴨のスモーク オレンジ添え」" loading="lazy" />
+          <img src="assets/asset-aaba55fece98e53b.jpg" alt="クリスマスメニュー、プレミアムエコノミーの肉の副菜「鴨のスモーク オレンジ添え」" loading="lazy" />
           <figcaption><small>プレミアムエコノミー 肉の副菜</small>鴨のスモーク オレンジ添え</figcaption>
         </figure>
       </div>
       <div class="xcm-single">
         <figure class="rm-photo">
-          <img src="assets/e5d1ddf7be9dd9a6.jpg" alt="クリスマスメニュー、プレミアムエコノミーのデザート「苺のショートケーキ ピスタチオクリーム クリスマス仕立て」" loading="lazy" />
+          <img src="assets/asset-f98c1ca5cd219d55.jpg" alt="クリスマスメニュー、プレミアムエコノミーのデザート「苺のショートケーキ ピスタチオクリーム クリスマス仕立て」" loading="lazy" />
           <figcaption><small>プレミアムエコノミー デザート</small>苺のショートケーキ ピスタチオクリーム クリスマス仕立て</figcaption>
         </figure>
       </div>
@@ -2596,21 +2609,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/a6ef2396aeaa1cef.jpg" alt="クリスマスメニュー、エコノミーのメイン「ローストチキン クリスマス仕立て」" loading="lazy" />
+          <img src="assets/asset-dce44132fad1475a.jpg" alt="クリスマスメニュー、エコノミーのメイン「ローストチキン クリスマス仕立て」" loading="lazy" />
           <figcaption><small>エコノミー メイン</small>ローストチキン クリスマス仕立て</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/780ebd8f4db86293.jpg" alt="クリスマスメニュー、エコノミーのサラダ兼野菜の副菜「ブロッコリーとカリフラワーのクリスマスサラダ」" loading="lazy" />
+          <img src="assets/asset-f98834b7b28f3482.jpg" alt="クリスマスメニュー、エコノミーのサラダ兼野菜の副菜「ブロッコリーとカリフラワーのクリスマスサラダ」" loading="lazy" />
           <figcaption><small>エコノミー サラダ兼野菜の副菜</small>ブロッコリーとカリフラワーのクリスマスサラダ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/a40d77c6634d1ff0.jpg" alt="クリスマスメニュー、エコノミーの肉の副菜「鶏つくねの照り焼き クリスマス仕立て」" loading="lazy" />
+          <img src="assets/asset-2d5f4d676ba3275b.jpg" alt="クリスマスメニュー、エコノミーの肉の副菜「鶏つくねの照り焼き クリスマス仕立て」" loading="lazy" />
           <figcaption><small>エコノミー 肉の副菜</small>鶏つくねの照り焼き クリスマス仕立て</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/7a905282c056c2f5.jpg" alt="クリスマスメニュー、エコノミーのデザート「チョコレートケーキ ベリーソース添え」" loading="lazy" />
+          <img src="assets/asset-5e7cedb99cab7838.jpg" alt="クリスマスメニュー、エコノミーのデザート「チョコレートケーキ ベリーソース添え」" loading="lazy" />
           <figcaption><small>エコノミー デザート</small>チョコレートケーキ ベリーソース添え</figcaption>
         </figure>
       </div>
@@ -2637,11 +2650,11 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/141252abcfd154ee.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
+          <img src="assets/asset-08a73a8c499c7d8a.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
           <figcaption><small>ノンアルコール｜全クラスで提供</small>ROSEMARY CRANBERRY NOËL<br />ローズマリー香るクランベリー・スパークリング</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/edff7fbc7b524b4e.jpg" alt="クリスマス限定ドリンク、アルコールの「ROSEMARY CRANBERRY ROYALE ローズマリー香るクランベリー・ロワイヤル」" loading="lazy" />
+          <img src="assets/asset-b723ea27a9783bb0.jpg" alt="クリスマス限定ドリンク、アルコールの「ROSEMARY CRANBERRY ROYALE ローズマリー香るクランベリー・ロワイヤル」" loading="lazy" />
           <figcaption><small>アルコール｜ロイヤル・ファースト・ビジネスクラスで提供</small>ROSEMARY CRANBERRY ROYALE<br />ローズマリー香るクランベリー・ロワイヤル</figcaption>
         </figure>
       </div>
@@ -2661,7 +2674,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="ny-back" data-ny-back>← キャンペーン一覧に戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/5e1279959c58092d.jpg" alt="島々の上を飛ぶジェット機と朝焼けの海" />
+      <img src="assets/asset-67ab5058b57106de.jpg" alt="島々の上を飛ぶジェット機と朝焼けの海" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Holdings Presents</div>
         <h2>NEW HORIZONS, NEW MEMORIES.</h2>
@@ -2765,7 +2778,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <div class="xm-sub-en">New Year Travel Packages</div>
         <div class="xm-catch">新春旅行パッケージ</div>
       </div>
-      <img class="xm-img-wide" src="assets/e58583652012a15f.jpg" alt="クアラルンプールのツインタワーを望むルーフトッププール" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-b37c754f81e72984.jpg" alt="クアラルンプールのツインタワーを望むルーフトッププール" loading="lazy" />
       <p class="xm-img-cap">写真はイメージです。</p>
       <div class="xm-body">
         <p>新聖航空グループの全就航地から、2027年の旅を選ぼう。</p>
@@ -2783,7 +2796,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
           <tr><td><span class="nb">WORLD STAY 5</span></td><td>国際線往復航空券＋ホテル5泊 <span class="nb" style="color:var(--gold-hi)">149,800円〜</span></td></tr>
         </tbody>
       </table>
-      <img class="xm-img-wide" src="assets/55d183fa218ea94e.jpg" alt="ヤシの木に囲まれたトロピカルヴィラのプール（夕景）" loading="lazy" style="margin-top:26px" />
+      <img class="xm-img-wide" src="assets/asset-ee033b616da9634b.jpg" alt="ヤシの木に囲まれたトロピカルヴィラのプール（夕景）" loading="lazy" style="margin-top:26px" />
       <p class="xm-img-cap">写真はイメージです。</p>
 
       <h4 class="xm-h4">D-2｜NEW YEAR MYSTERY TRAVEL</h4>
@@ -2807,7 +2820,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <div class="xm-sub-en">2027.01.01 — 01.03</div>
         <div class="xm-catch">2027年1月1日〜1月3日</div>
       </div>
-      <img class="xm-img-wide" src="assets/3954f07b49a542a6.jpg" alt="伊勢海老やあわびを盛り込んだ新春特別会席のおせち重" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-dba597e158c7ceb1.jpg" alt="伊勢海老やあわびを盛り込んだ新春特別会席のおせち重" loading="lazy" />
       <p class="xm-img-cap">写真はイメージです。</p>
       <div class="xm-body">
         <p>新年の空の旅を、特別なおもてなしとともに。</p>
@@ -2844,7 +2857,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-world-grid" style="margin-top:22px">
         <article class="ny-galaxy">
-          <img src="assets/60ed1d1838829a8e.jpg" alt="上海の河岸と高層ビル群を望むホテルスイートのリビング" loading="lazy" />
+          <img src="assets/asset-ce13e9fce21bfacf.jpg" alt="上海の河岸と高層ビル群を望むホテルスイートのリビング" loading="lazy" />
           <div class="ng-in">
             <div class="ng-code">E-1</div>
             <h4>GALAXY ASIA ESCAPE</h4>
@@ -2860,7 +2873,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
           </div>
         </article>
         <article class="ny-galaxy">
-          <img src="assets/ecbb6b10a46abc7b.jpg" alt="モルディブのサンセットを望むインフィニティプールとデッキ" loading="lazy" />
+          <img src="assets/asset-0c3c5e5d143393ef.jpg" alt="モルディブのサンセットを望むインフィニティプールとデッキ" loading="lazy" />
           <div class="ng-in">
             <div class="ng-code">E-2</div>
             <h4>GALAXY WORLD JOURNEY</h4>
@@ -2877,7 +2890,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
           </div>
         </article>
         <article class="ny-galaxy royal">
-          <img src="assets/0a24d8f427e253f5.jpg" alt="白砂のビーチとヴィラ、ヨットのあるプライベートアイランド（空撮）" loading="lazy" />
+          <img src="assets/asset-6f475c44c46bf4e1.jpg" alt="白砂のビーチとヴィラ、ヨットのあるプライベートアイランド（空撮）" loading="lazy" />
           <div class="ng-in">
             <div class="ng-code">E-3</div>
             <h4>GALAXY ROYAL EXPERIENCE</h4>
@@ -3036,7 +3049,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="anniv-back" data-anniv-back>← キャンペーン一覧に戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/565ebbac35bb172c.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
+      <img src="assets/asset-767bcead86022b41.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines</div>
         <h2>10TH ANNIVERSARY</h2>
@@ -3171,56 +3184,56 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="anniv-prize-grid">
         <article class="anniv-prize grand">
-          <img src="assets/e3d3f4befa082b0c.jpg" alt="夕景の島々とターコイズブルーの海の上を飛ぶプライベートジェット" loading="lazy" />
+          <img src="assets/asset-6dde73a4e8d7ea85.jpg" alt="夕景の島々とターコイズブルーの海の上を飛ぶプライベートジェット" loading="lazy" />
           <div class="ap-in"><h4>THE ULTIMATE PRIVATE JOURNEY</h4>
           <div class="ap-jp">プライベートジェットで巡る10日間の特別な旅</div>
           <span class="ap-num">2組</span>
           <p>お客様の希望をもとに旅程を組み立てる、10日間のオーダーメイドツアー。目的地、滞在先、旅の過ごし方まで、特別な旅を実現します。</p></div>
         </article>
         <article class="anniv-prize grand">
-          <img src="assets/8146418644bf3335.jpg" alt="前方シート背面の大型モニターを備えたビジネスクラス客室" loading="lazy" />
+          <img src="assets/asset-6ecf00465ccf5a83.jpg" alt="前方シート背面の大型モニターを備えたビジネスクラス客室" loading="lazy" />
           <div class="ap-in"><h4>THE WORLD DISCOVERY</h4>
           <div class="ap-jp">新聖航空グループ ビジネスクラス世界一周旅行</div>
           <span class="ap-num">2組</span>
           <p>グループ航空会社のネットワークを活用し、世界各地を巡る特別な世界一周の旅。各地の文化や風景との出会いを、ビジネスクラスで快適にお楽しみいただけます。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/38e16db5eab7600e.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
+          <img src="assets/asset-5e0bc25337abc4a2.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
           <div class="ap-in"><h4>ROYAL CLASS EXPERIENCE</h4>
           <div class="ap-jp">ロイヤルクラス ペア往復航空券</div>
           <span class="ap-num">4組</span>
           <p>新聖航空の最上級クラスで、特別な空の旅を。大切な方とともに、上質なおもてなしと贅沢な移動時間をご堪能いただけます。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/fbff7363443fa6ad.jpg" alt="木目調の仕切りに囲まれたA380ファーストクラスのスイートシート" loading="lazy" />
+          <img src="assets/asset-69957075aa15c4bf.jpg" alt="木目調の仕切りに囲まれたA380ファーストクラスのスイートシート" loading="lazy" />
           <div class="ap-in"><h4>A380 FIRST CLASS HAWAII</h4>
           <div class="ap-jp">A380 新聖ファーストクラス ハワイ7日間パッケージ</div>
           <span class="ap-num">10組</span>
           <p>大型旅客機A380のファーストクラスでハワイへ。空の上でも目的地でも、特別な時間を楽しむ7日間の旅行パッケージです。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/15bb117dd530a072.jpg" alt="キルティングの寝具を備えたビジネスクラスのフラットベッドシート" loading="lazy" />
+          <img src="assets/asset-8005ed7acdf75645.jpg" alt="キルティングの寝具を備えたビジネスクラスのフラットベッドシート" loading="lazy" />
           <div class="ap-in"><h4>BUSINESS CLASS JOURNEY</h4>
           <div class="ap-jp">ビジネスクラス ペア往復航空券</div>
           <span class="ap-num">20組</span>
           <p>ゆとりある座席と充実した機内サービスで、快適な空の旅を。お好きな旅先へ、大切な方とご一緒に。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/a8adbc340bd9f373.jpg" alt="明るい照明のエコノミークラス客室に並ぶ座席" loading="lazy" />
+          <img src="assets/asset-940acc22175e593a.jpg" alt="明るい照明のエコノミークラス客室に並ぶ座席" loading="lazy" />
           <div class="ap-in"><h4>ECONOMY CLASS JOURNEY</h4>
           <div class="ap-jp">エコノミークラス ペア往復航空券</div>
           <span class="ap-num">100組</span>
           <p>2名様で楽しむ、新しい旅のきっかけに。国内外のお好きな旅先への往復航空券をプレゼント。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/2ef745c4974c3500.jpg" alt="海に面したリゾートのインフィニティプールとデッキチェア" loading="lazy" />
+          <img src="assets/asset-4ef997abd48b6b3c.jpg" alt="海に面したリゾートのインフィニティプールとデッキチェア" loading="lazy" />
           <div class="ap-in"><h4>YOUR NEXT JOURNEY</h4>
           <div class="ap-jp">エコノミークラス 往復航空券</div>
           <span class="ap-num">500名</span>
           <p>次の旅へ踏み出すきっかけを。新しい街、新しい文化、新しい出会いを楽しむ旅をプレゼント。</p></div>
         </article>
         <article class="anniv-prize">
-          <img src="assets/ba5d965533db1fd3.jpg" alt="シャンデリアと豪華なベッドを備えたホテルの客室" loading="lazy" />
+          <img src="assets/asset-9a4fbe6b3d4ed470.jpg" alt="シャンデリアと豪華なベッドを備えたホテルの客室" loading="lazy" />
           <div class="ap-in"><h4>SHINSEI HOTEL STAY</h4>
           <div class="ap-jp">新聖ホテル 宿泊券</div>
           <span class="ap-num">372組</span>
@@ -3459,13 +3472,13 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       <h4 class="xm-h4">シグネチャードリンク</h4>
       <div class="xm-card-grid">
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic Signature Drink</div><h4>NON-ALCOHOLIC SIGNATURE DRINK</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのオリジナルドリンク。レモン果汁を加えることで色が変化する、10周年を象徴する特別な一杯です。</p>
           <p style="margin-top:8px">全クラスのお客様にご提供いたします。</p></div>
         </article>
         <article class="xm-card royal">
-          <img src="assets/bae9c4ed34ada4c3.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
+          <img src="assets/asset-6bc9690d585d5957.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls ex">Alcoholic Signature Drink</div><h4>ALCOHOLIC SIGNATURE DRINK</h4>
           <p>鮮やかなブルーを基調に、金箔を散りばめた10周年限定のオリジナルアルコールドリンクです。</p>
           <p style="margin-top:8px">ロイヤルクラス・ファーストクラス・ビジネスクラスのお客様にご提供いたします。</p></div>
@@ -4032,7 +4045,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="gt-back" data-gt-back>← 10周年記念キャンペーンに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/6ab6e13497c4a68f.jpg" alt="夕景の雲海へ上昇する旅客機と、翼の紋章を刻んだ金のチケット" />
+      <img src="assets/asset-d369cbbd9422fff4.jpg" alt="夕景の雲海へ上昇する旅客機と、翼の紋章を刻んだ金のチケット" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines 10th Anniversary</div>
         <h2>GOLDEN TICKET</h2>
@@ -4172,7 +4185,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
 <main id="view-service" class="view">
   <section class="blk wrap" style="padding-top:36px">
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/565ebbac35bb172c.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
+      <img src="assets/asset-767bcead86022b41.jpg" alt="夕景の雲海の上を飛ぶ深紺とゴールドの機体2機" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>IN-FLIGHT SERVICE</h2>
@@ -4188,7 +4201,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
 
     <div class="svc-gate-grid">
       <button type="button" class="svc-gate" data-svc-classes-open>
-        <img src="assets/07c7bd60bbcdeeb6.webp" alt="キャビン後方から見たエコノミークラス客室。ネイビーの座席が3-3-3配列で並び、各座席背面にモニターを備える" loading="lazy" />
+        <img src="assets/asset-97951d6802678bcf.webp" alt="キャビン後方から見たエコノミークラス客室。ネイビーの座席が3-3-3配列で並び、各座席背面にモニターを備える" loading="lazy" />
         <span class="sg-in">
           <span class="sg-en">Service by Cabin Class</span>
           <span class="sg-title">キャビンクラス別サービス</span>
@@ -4197,7 +4210,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </span>
       </button>
       <button type="button" class="svc-gate" data-svc-drinks-open>
-        <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+        <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
         <span class="sg-in">
           <span class="sg-en">Drinks &amp; Snacks</span>
           <span class="sg-title">ドリンク＆スナック</span>
@@ -4206,7 +4219,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </span>
       </button>
       <button type="button" class="svc-gate" data-svc-amenities-open>
-        <img src="assets/38e16db5eab7600e.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
+        <img src="assets/asset-5e0bc25337abc4a2.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
         <span class="sg-in">
           <span class="sg-en">Amenities</span>
           <span class="sg-title">アメニティ</span>
@@ -4300,7 +4313,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-classes-back>← キャビンクラス別サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/38e16db5eab7600e.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" />
+      <img src="assets/asset-5e0bc25337abc4a2.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>ROYAL CLASS</h2>
@@ -4345,7 +4358,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/c530e15e593e8007.jpg" alt="ロイヤルクラス スイートの間取り図。入口内側の左壁に独立洗面台、窓側に横に広いソファー、通路側の壁にモニターと入口、奥のベッドルームに前後方向のベッドと天井までのクローゼットを配置し、床は全面紺と金の絨毯" loading="lazy" />
+          <img src="assets/asset-4a84a9e1269ece67.jpg" alt="ロイヤルクラス スイートの間取り図。入口内側の左壁に独立洗面台、窓側に横に広いソファー、通路側の壁にモニターと入口、奥のベッドルームに前後方向のベッドと天井までのクローゼットを配置し、床は全面紺と金の絨毯" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Floor Plan</div><h4>間取り図</h4>
           <p>上側が窓、下側が通路です。入口とモニターは通路側、ソファーは窓を背にして横に広く配置し、入口内側の左壁には独立洗面台を設けました。ベッドルームは仕切り扉の奥にあり、リビング側には天井までのクローゼットを備えています。</p></figcaption>
         </figure>
@@ -4355,42 +4368,42 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
           <h5>LIVING AREA</h5>
           <div class="sb-jp">リビングエリア</div>
           <p>窓を背にした横に広いソファーとローテーブル、向かい合う通路側の壁の大型モニターを備えたくつろぎの空間です。お食事やお仕事、読書など、思い思いのひとときをお過ごしください。</p>
-          <img src="assets/2adeabffae6b8a0e.jpg" alt="リビングエリア全景。窓を背にしたネイビーのソファーとダークウッドのテーブル、奥の扉からベッドルームが見える" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:14px;border:1px solid var(--line-soft)" />
+          <img src="assets/asset-e97d5cac851f5048.jpg" alt="リビングエリア全景。窓を背にしたネイビーのソファーとダークウッドのテーブル、奥の扉からベッドルームが見える" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:14px;border:1px solid var(--line-soft)" />
         </div>
         <div class="svc-bev">
           <h5>PRIVATE BEDROOM</h5>
           <div class="sb-jp">プライベートベッドルーム</div>
           <p>扉で分離した寝室には、機体の前後方向にセミダブルベッドを常設しています。頭側は奥の壁、足側は扉側で、窓はベッドの横に並びます。</p>
-          <img src="assets/4ea2d3dd7ba77db6.webp" alt="扉側から見たプライベートベッドルーム。窓の横に機体の前後方向へ置かれたベッドは、頭側が奥の壁、足側が扉側" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:14px;border:1px solid var(--line-soft)" />
+          <img src="assets/asset-3faad132661c8f6b.webp" alt="扉側から見たプライベートベッドルーム。窓の横に機体の前後方向へ置かれたベッドは、頭側が奥の壁、足側が扉側" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:14px;border:1px solid var(--line-soft)" />
         </div>
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal">
-          <img src="assets/0d8220ea50d29bc2.jpg" alt="ソファーの肘置きの比較。上が格納時のフラットなソファー、下が肘置きを設置した使用時" loading="lazy" />
+          <img src="assets/asset-20f5fd6eecd48bdc.jpg" alt="ソファーの肘置きの比較。上が格納時のフラットなソファー、下が肘置きを設置した使用時" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Living Area</div><h4>ソファーの肘置き</h4>
           <p>肘置きは座面に格納できます。格納時はフラットなソファーとして、使用時は肘置きを設置してお過ごしいただけます。</p></figcaption>
         </figure>
         <figure class="xm-card royal">
-          <img src="assets/ad9affc7c62bacbf.jpg" alt="入口内側の左壁に設けた独立洗面台。ダークウッドのキャビネットと鏡、右手に窓を背にしたネイビーのソファーが見える" loading="lazy" style="object-position:50% 32%" />
+          <img src="assets/asset-06cec391805ffb1a.jpg" alt="入口内側の左壁に設けた独立洗面台。ダークウッドのキャビネットと鏡、右手に窓を背にしたネイビーのソファーが見える" loading="lazy" style="object-position:50% 32%" />
           <figcaption class="xc-in"><div class="xc-cls">Vanity</div><h4>独立洗面台</h4>
           <p>入口を入ってすぐ左手の壁際に、独立洗面台を設けました。ダークウッドのキャビネットに白い洗面ボウルとゴールドの水栓、大きな鏡を備えています。お休み前やお目覚めの身支度に、リビングからそのままご利用いただけます。</p></figcaption>
         </figure>
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal">
-          <img src="assets/828e1833e86976b0.webp" alt="リビングエリアのソファーに座った目線で、ローテーブル越しに通路側の壁の大型モニターを見る構図" loading="lazy" />
+          <img src="assets/asset-b6a9b0e4ba2bd454.webp" alt="リビングエリアのソファーに座った目線で、ローテーブル越しに通路側の壁の大型モニターを見る構図" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Living Area</div><h4>ソファーから見るモニター</h4>
           <p>窓を背にしたソファーに座ると、正面は通路側の壁に設けた大型モニターです。ローテーブルを挟んで、映画やお食事をゆったりとお楽しみいただけます。</p></figcaption>
         </figure>
         <figure class="xm-card royal">
-          <img src="assets/6b9efd568766a38e.webp" alt="窓から夕景の雲海が見えるベッドルームの寄り。白い寝具とゴールドのスローを掛けたベッドとベッドサイドテーブル" loading="lazy" />
+          <img src="assets/asset-4ee30dadfef7f949.webp" alt="窓から夕景の雲海が見えるベッドルームの寄り。白い寝具とゴールドのスローを掛けたベッドとベッドサイドテーブル" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Private Bedroom</div><h4>ベッドまわり</h4>
           <p>常設のセミダブルベッドには、白い寝具とゴールドのスローを揃えました。座席を倒す手間なく、いつでも横になってお休みいただけます。</p></figcaption>
         </figure>
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-wide">
-          <img src="assets/63d9267efb591b82.jpg" alt="ベッドルームの通路側にベッドと平行に並ぶ収納。左の枕元側は上部のみの収納と下のキャビネット、真ん中はキャリーバッグを収めた収納、右のリビング側は天井までのクローゼット" loading="lazy" />
+          <img src="assets/asset-35baa09ad8c9403a.jpg" alt="ベッドルームの通路側にベッドと平行に並ぶ収納。左の枕元側は上部のみの収納と下のキャビネット、真ん中はキャリーバッグを収めた収納、右のリビング側は天井までのクローゼット" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Private Bedroom</div><h4>収納</h4>
           <p>ベッドルームの通路側に、ベッドと平行に収納を設けました。一番リビング側は天井までのクローゼット、真ん中はキャリーバッグが入る奥行きの収納、枕元側は上部のみの収納です。お荷物やお召し物を客室内に収めて、すっきりとお過ごしいただけます。</p></figcaption>
         </figure>
@@ -4486,7 +4499,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/cf0283e5304efe77.jpg" alt="ロイヤルクラスのテーブルウェア。ネイビーのランチョンマットに、白磁のプレート、銀のカトラリー、カットグラスのワイングラスとタンブラー、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
+          <img src="assets/asset-3f2d807330ace283.jpg" alt="ロイヤルクラスのテーブルウェア。ネイビーのランチョンマットに、白磁のプレート、銀のカトラリー、カットグラスのワイングラスとタンブラー、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Tableware</div><h4>テーブルウェア</h4>
           <p>食器はChristofle Malmaison Impérial Gold、カトラリーはChristofle Albi、グラスはBaccarat Harmonieでそろえています。</p></figcaption>
         </figure>
@@ -4617,13 +4630,13 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px">
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのシグネチャードリンクです。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p>
           <p style="margin-top:8px">ウェルカムドリンクとしてもお選びいただけます。</p></div>
         </article>
         <article class="xm-card royal">
-          <img src="assets/bae9c4ed34ada4c3.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
+          <img src="assets/asset-6bc9690d585d5957.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Alcoholic</div><h4>BLUE &amp; GOLD</h4>
           <p>深みのあるブルーに金箔を散りばめた、華やかなシグネチャードリンクです。特別なひとときの始まりにどうぞ。</p></div>
         </article>
@@ -4707,7 +4720,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-class-open="royal">← ロイヤルクラスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/78a01a0ce81abca1.jpg" alt="窓の外に雲海が広がるロイヤルクラスのテーブル。ネイビーのクロスに、前菜、スープ、魚料理、肉料理、リゾット、デザートとシャンパンが並ぶ" />
+      <img src="assets/asset-961849a82218d0dd.jpg" alt="窓の外に雲海が広がるロイヤルクラスのテーブル。ネイビーのクロスに、前菜、スープ、魚料理、肉料理、リゾット、デザートとシャンパンが並ぶ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Royal Class</div>
         <h2>ROYAL CLASS MENU</h2>
@@ -4758,7 +4771,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/a13cfadb22ce8adb.jpg" alt="ロイヤルクラスのテーブルに盛り付けた黒毛和牛のタタキ 柚子ポン酢" loading="lazy" />
+        <img src="assets/asset-a9e3082daba243e9.jpg" alt="ロイヤルクラスのテーブルに盛り付けた黒毛和牛のタタキ 柚子ポン酢" loading="lazy" />
         <figcaption><small>和食 前菜</small>黒毛和牛のタタキ 柚子ポン酢</figcaption>
       </figure>
       </div>
@@ -4774,7 +4787,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/16051f9d84b788fc.jpg" alt="ロイヤルクラスのテーブルに盛り付けた京風白味噌仕立て" loading="lazy" />
+        <img src="assets/asset-9a861d2f4657ee03.jpg" alt="ロイヤルクラスのテーブルに盛り付けた京風白味噌仕立て" loading="lazy" />
         <figcaption><small>和食 汁物・椀物</small>京風白味噌仕立て</figcaption>
       </figure>
       </div>
@@ -4812,7 +4825,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/7511c56387f3fd38.jpg" alt="ロイヤルクラスのテーブルに盛り付けた天然真鯛の土鍋風炊き込みご飯" loading="lazy" />
+        <img src="assets/asset-ab973483fc08de84.jpg" alt="ロイヤルクラスのテーブルに盛り付けた天然真鯛の土鍋風炊き込みご飯" loading="lazy" />
         <figcaption><small>和食 ご飯・麺料理</small>天然真鯛の土鍋風炊き込みご飯</figcaption>
       </figure>
       </div>
@@ -4828,7 +4841,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/433067775ed0acbb.jpg" alt="ロイヤルクラスのテーブルに盛り付けた丹波栗の和栗モンブラン" loading="lazy" />
+        <img src="assets/asset-a6392e060b15787b.jpg" alt="ロイヤルクラスのテーブルに盛り付けた丹波栗の和栗モンブラン" loading="lazy" />
         <figcaption><small>和食 デザート</small>丹波栗の和栗モンブラン</figcaption>
       </figure>
       </div>
@@ -4859,7 +4872,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/cb9f50be0a774e67.jpg" alt="ロイヤルクラスのテーブルに盛り付けたフォアグラのポワレ 林檎のコンポート" loading="lazy" />
+        <img src="assets/asset-d1504a57524d8173.jpg" alt="ロイヤルクラスのテーブルに盛り付けたフォアグラのポワレ 林檎のコンポート" loading="lazy" />
         <figcaption><small>洋食 アペタイザー</small>フォアグラのポワレ 林檎のコンポート</figcaption>
       </figure>
       </div>
@@ -4875,7 +4888,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/97e7dbbed5fd775d.jpg" alt="ロイヤルクラスのテーブルに盛り付けたホワイトアスパラガスのポタージュ" loading="lazy" />
+        <img src="assets/asset-417898ae6f14a47c.jpg" alt="ロイヤルクラスのテーブルに盛り付けたホワイトアスパラガスのポタージュ" loading="lazy" />
         <figcaption><small>洋食 スープ</small>ホワイトアスパラガスのポタージュ</figcaption>
       </figure>
       </div>
@@ -4891,7 +4904,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/20330745f7216797.jpg" alt="ロイヤルクラスのテーブルに盛り付けたチリ産銀むつのロースト シャンパンクリームソース" loading="lazy" />
+        <img src="assets/asset-52087c0bdbea36f1.jpg" alt="ロイヤルクラスのテーブルに盛り付けたチリ産銀むつのロースト シャンパンクリームソース" loading="lazy" />
         <figcaption><small>洋食 魚料理</small>チリ産銀むつのロースト シャンパンクリームソース</figcaption>
       </figure>
       </div>
@@ -4907,7 +4920,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/7a4a2c731e215b2e.jpg" alt="ロイヤルクラスのテーブルに盛り付けたニュージーランド産仔羊のロティ ハーブクラスト" loading="lazy" />
+        <img src="assets/asset-801d3ed774ce2e3e.jpg" alt="ロイヤルクラスのテーブルに盛り付けたニュージーランド産仔羊のロティ ハーブクラスト" loading="lazy" />
         <figcaption><small>洋食 肉料理</small>ニュージーランド産仔羊のロティ ハーブクラスト</figcaption>
       </figure>
       </div>
@@ -4923,7 +4936,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/011c400adb0a0cdc.jpg" alt="ロイヤルクラスのテーブルに盛り付けたイタリア産ポルチーニ茸のリゾット" loading="lazy" />
+        <img src="assets/asset-e00f02a53936211a.jpg" alt="ロイヤルクラスのテーブルに盛り付けたイタリア産ポルチーニ茸のリゾット" loading="lazy" />
         <figcaption><small>洋食 パスタ・米料理</small>イタリア産ポルチーニ茸のリゾット</figcaption>
       </figure>
       </div>
@@ -4939,7 +4952,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/9ea298b0dcd5c3f9.jpg" alt="ロイヤルクラスのテーブルに盛り付けた国産白桃のムース ローズジュレ添え" loading="lazy" />
+        <img src="assets/asset-cc3ab9aaa1bccc8e.jpg" alt="ロイヤルクラスのテーブルに盛り付けた国産白桃のムース ローズジュレ添え" loading="lazy" />
         <figcaption><small>洋食 デザート</small>国産白桃のムース ローズジュレ添え</figcaption>
       </figure>
       </div>
@@ -4962,7 +4975,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-classes-back>← キャビンクラス別サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/9ac2e13297be7e5a.webp" alt="天井までの壁とドアを備えたファーストクラスの完全個室と大型シート" />
+      <img src="assets/asset-a8ba4f2f87138a4b.webp" alt="天井までの壁とドアを備えたファーストクラスの完全個室と大型シート" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>FIRST CLASS</h2>
@@ -5006,7 +5019,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/a87693c57f9fa6b2.jpg" alt="ファーストクラス スイートの間取り図。前方壁の中央にモニターとその下のテーブル、モニターの両側にスナックバーとミニバー、窓側に長いサイドコンソール、モニター真正面の後方に座席、通路側後方に2枚扉のクローゼット、前方にスライド式の入口を配置し、床は全面紺と金の絨毯" loading="lazy" />
+          <img src="assets/asset-887a8db8eac42bd0.jpg" alt="ファーストクラス スイートの間取り図。前方壁の中央にモニターとその下のテーブル、モニターの両側にスナックバーとミニバー、窓側に長いサイドコンソール、モニター真正面の後方に座席、通路側後方に2枚扉のクローゼット、前方にスライド式の入口を配置し、床は全面紺と金の絨毯" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Floor Plan</div><h4>間取り図</h4>
           <p>座席は前方壁のモニター真正面、壁いっぱいに後方へ配置しました。モニターの下にはテーブル、両側にはスナックバーとミニバー、窓側には長いサイドコンソールを備えています。クローゼットは通路側後方に設けた2枚扉で、入口は前方です。</p></figcaption>
         </figure>
@@ -5095,7 +5108,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/a55184c8b3ea8afe.jpg" alt="ファーストクラスのテーブルウェア。ネイビーのランチョンマットに、泡のレリーフをあしらった白磁のプレート、真珠の装飾のカトラリー、ワイングラス2脚、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
+          <img src="assets/asset-11c10eeb2f932f37.jpg" alt="ファーストクラスのテーブルウェア。ネイビーのランチョンマットに、泡のレリーフをあしらった白磁のプレート、真珠の装飾のカトラリー、ワイングラス2脚、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Tableware</div><h4>テーブルウェア</h4>
           <p>磁器はBernardaud Écume、カトラリーはChristofle Perles、ワイングラスはRIEDELでそろえています。</p></figcaption>
         </figure>
@@ -5176,7 +5189,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-class-open="first">← ファーストクラスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/993e7f998d927698.jpg" alt="ネイビーのクロスに並ぶファーストクラスの料理。タラバ蟹とアボカドのタルタル、コンソメスープ、サーモンの低温ロースト、白桃のムースと白ワイン" />
+      <img src="assets/asset-5eab3a08db768005.jpg" alt="ネイビーのクロスに並ぶファーストクラスの料理。タラバ蟹とアボカドのタルタル、コンソメスープ、サーモンの低温ロースト、白桃のムースと白ワイン" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines First Class</div>
         <h2>FIRST CLASS MENU</h2>
@@ -5217,7 +5230,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/0109f2398ea8be40.jpg" alt="ファーストクラスのテーブルに盛り付けた先付・前菜の盛り合わせ" loading="lazy" />
+        <img src="assets/asset-bb6ba89c6a16a3e2.jpg" alt="ファーストクラスのテーブルに盛り付けた先付・前菜の盛り合わせ" loading="lazy" />
         <figcaption><small>和食 先付・前菜</small>先付・前菜の盛り合わせ</figcaption>
       </figure>
       </div>
@@ -5242,7 +5255,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/3611ef3897cd8b56.jpg" alt="ファーストクラスのテーブルに盛り付けた本鮪 大トロのお造り" loading="lazy" />
+        <img src="assets/asset-e13041b98ce2a115.jpg" alt="ファーストクラスのテーブルに盛り付けた本鮪 大トロのお造り" loading="lazy" />
         <figcaption><small>和食 お造り</small>本鮪 大トロのお造り</figcaption>
       </figure>
       </div>
@@ -5258,7 +5271,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/a718b563f0897287.jpg" alt="ファーストクラスのテーブルに盛り付けた金目鯛の西京焼き" loading="lazy" />
+        <img src="assets/asset-6a9ee7c7e5021654.jpg" alt="ファーストクラスのテーブルに盛り付けた金目鯛の西京焼き" loading="lazy" />
         <figcaption><small>和食 焼き物・煮物など</small>金目鯛の西京焼き</figcaption>
       </figure>
       </div>
@@ -5272,7 +5285,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/caf9e8e8b18345ed.jpg" alt="ファーストクラスのテーブルに盛り付けた北海道産雲丹といくらの小丼" loading="lazy" />
+        <img src="assets/asset-f7f3991b2a4d081d.jpg" alt="ファーストクラスのテーブルに盛り付けた北海道産雲丹といくらの小丼" loading="lazy" />
         <figcaption><small>和食 ご飯・麺料理</small>北海道産雲丹といくらの小丼</figcaption>
       </figure>
       </div>
@@ -5287,7 +5300,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/e0d9738733c15d54.jpg" alt="ファーストクラスのテーブルに盛り付けた焙じ茶のパンナコッタ 黒糖蜜添え" loading="lazy" />
+        <img src="assets/asset-86b266a6178fb11b.jpg" alt="ファーストクラスのテーブルに盛り付けた焙じ茶のパンナコッタ 黒糖蜜添え" loading="lazy" />
         <figcaption><small>和食 デザート</small>焙じ茶のパンナコッタ 黒糖蜜添え</figcaption>
       </figure>
       </div>
@@ -5313,7 +5326,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/844826cfa11634cd.jpg" alt="ファーストクラスのテーブルに盛り付けたタラバ蟹とアボカドのタルタル" loading="lazy" />
+        <img src="assets/asset-82cb959e3fce29a0.jpg" alt="ファーストクラスのテーブルに盛り付けたタラバ蟹とアボカドのタルタル" loading="lazy" />
         <figcaption><small>洋食 アペタイザー</small>タラバ蟹とアボカドのタルタル</figcaption>
       </figure>
       </div>
@@ -5329,7 +5342,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/3b826df0620a1c4c.jpg" alt="ファーストクラスのテーブルに盛り付けた黒トリュフ香るコンソメ・ロワイヤル" loading="lazy" />
+        <img src="assets/asset-dbfc869f92af571a.jpg" alt="ファーストクラスのテーブルに盛り付けた黒トリュフ香るコンソメ・ロワイヤル" loading="lazy" />
         <figcaption><small>洋食 スープ</small>黒トリュフ香るコンソメ・ロワイヤル</figcaption>
       </figure>
       </div>
@@ -5345,7 +5358,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/31407d04fc7ac0d9.jpg" alt="ファーストクラスのテーブルに盛り付けたノルウェー産サーモンの低温ロースト ディルクリームソース" loading="lazy" />
+        <img src="assets/asset-c44b40b08c1636f4.jpg" alt="ファーストクラスのテーブルに盛り付けたノルウェー産サーモンの低温ロースト ディルクリームソース" loading="lazy" />
         <figcaption><small>洋食 魚料理</small>ノルウェー産サーモンの低温ロースト ディルクリームソース</figcaption>
       </figure>
       </div>
@@ -5361,7 +5374,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/96c4379146066948.jpg" alt="ファーストクラスのテーブルに盛り付けたニュージーランド産仔羊のロティ ハーブクラスト" loading="lazy" />
+        <img src="assets/asset-3794ceffa8698dc7.jpg" alt="ファーストクラスのテーブルに盛り付けたニュージーランド産仔羊のロティ ハーブクラスト" loading="lazy" />
         <figcaption><small>洋食 肉料理</small>ニュージーランド産仔羊のロティ ハーブクラスト</figcaption>
       </figure>
       </div>
@@ -5377,7 +5390,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/e8a06495588fb65e.jpg" alt="ファーストクラスのテーブルに盛り付けた北海道産帆立のソテー サフランリゾット" loading="lazy" />
+        <img src="assets/asset-626504bed2eab67a.jpg" alt="ファーストクラスのテーブルに盛り付けた北海道産帆立のソテー サフランリゾット" loading="lazy" />
         <figcaption><small>洋食 パスタ・米料理</small>北海道産帆立のソテー サフランリゾット</figcaption>
       </figure>
       </div>
@@ -5393,7 +5406,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/e5b9e16934fe5b57.jpg" alt="ファーストクラスのテーブルに盛り付けた国産白桃のムース ローズジュレ添え" loading="lazy" />
+        <img src="assets/asset-bf4e01ec63a397ae.jpg" alt="ファーストクラスのテーブルに盛り付けた国産白桃のムース ローズジュレ添え" loading="lazy" />
         <figcaption><small>洋食 デザート</small>国産白桃のムース ローズジュレ添え</figcaption>
       </figure>
       </div>
@@ -5432,12 +5445,12 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px">
         <article class="xm-card royal">
-          <img src="assets/bae9c4ed34ada4c3.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
+          <img src="assets/asset-6bc9690d585d5957.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Alcoholic</div><h4>BLUE &amp; GOLD</h4>
           <p>深みのあるブルーに金箔を散りばめた、華やかなシグネチャードリンクです。特別なひとときの始まりにどうぞ。</p></div>
         </article>
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのシグネチャードリンクです。別添えのレモンを加えると、鮮やかに色が変化します。</p></div>
         </article>
@@ -5521,7 +5534,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-classes-back>← キャビンクラス別サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/2b584fdb14fc38ee.webp" alt="窓の上まで伸びる高さ約170cmの壁面と肘置きまで囲む壁、入口のドアを備えた個室シートと座席正面の大型モニター。ネイビー基調にゴールドのアクセントのビジネスクラス客室" style="object-position:38% 42%" />
+      <img src="assets/asset-86dd5cf233b0c722.webp" alt="窓の上まで伸びる高さ約170cmの壁面と肘置きまで囲む壁、入口のドアを備えた個室シートと座席正面の大型モニター。ネイビー基調にゴールドのアクセントのビジネスクラス客室" style="object-position:38% 42%" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>BUSINESS CLASS</h2>
@@ -5566,7 +5579,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/1b27353edab1255a.jpg" alt="ビジネスクラス スイートの間取り図。前方壁の中央にモニター、その左側に前後方向の木製テーブル、窓側に座席とその横のミニシート、テーブル端から座席先端までの間にスライド式ドアの入口を配置し、床は紺と金の絨毯" loading="lazy" />
+          <img src="assets/asset-7cffbf40b4058213.jpg" alt="ビジネスクラス スイートの間取り図。前方壁の中央にモニター、その左側に前後方向の木製テーブル、窓側に座席とその横のミニシート、テーブル端から座席先端までの間にスライド式ドアの入口を配置し、床は紺と金の絨毯" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Floor Plan</div><h4>間取り図</h4>
           <p>モニターは座席正面の中央に配置し、左側には前後方向の木製テーブルを備えています。座席の横にはミニシートを設け、入口はテーブル端から座席先端までの間に広く開きます。</p></figcaption>
         </figure>
@@ -5585,7 +5598,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/a772a65bc1e45020.jpg" alt="ビジネスクラス スイートを通路側から横に見た写真。前方左にモニターとその下の小テーブル、左手前に縦長テーブルと入口、モニターに向かう紺色の座席と金のクッション、窓側には肘置きより高い位置のテーブルと窓3枚" loading="lazy" />
+          <img src="assets/asset-d319b46666e10a7d.jpg" alt="ビジネスクラス スイートを通路側から横に見た写真。前方左にモニターとその下の小テーブル、左手前に縦長テーブルと入口、モニターに向かう紺色の座席と金のクッション、窓側には肘置きより高い位置のテーブルと窓3枚" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Side View</div><h4>横から見たスイート</h4>
           <p>通路側から見たスイートです。前方にモニターと小テーブル、左手前に縦長テーブルを備え、座席はモニターに向かって配置されています。窓側には、肘置きより高い位置にテーブルを設けています。</p></figcaption>
         </figure>
@@ -5655,7 +5668,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid rc-gallery">
         <figure class="xm-card royal rc-plan">
-          <img src="assets/e0434a48015476fb.jpg" alt="ビジネスクラスのテーブルウェア。白いランチョンマットに、白い中央と太いコバルトネイビーの縁、金の月桂樹模様の外縁を持つルネッサンス ゴールドのプレート、シンプルな銀のカトラリー、ワイングラスとタンブラー、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
+          <img src="assets/asset-3cc11e0f081232e1.jpg" alt="ビジネスクラスのテーブルウェア。白いランチョンマットに、白い中央と太いコバルトネイビーの縁、金の月桂樹模様の外縁を持つルネッサンス ゴールドのプレート、シンプルな銀のカトラリー、ワイングラスとタンブラー、金のナプキンリングを付けたネイビーのナプキンをセッティング" loading="lazy" />
           <figcaption class="xc-in"><div class="xc-cls">Tableware</div><h4>テーブルウェア</h4>
           <p>食器はWedgwood ルネッサンス ゴールド、カトラリーはSambonet Flat、グラスはZwiesel Glasでそろえています。</p></figcaption>
         </figure>
@@ -5750,7 +5763,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         <p>ビジネスクラスでは、ブランドの上質なアイテムと、旅の快適性を高める実用的なアメニティを組み合わせたコレクションをご用意しています。</p>
         <p>バス・ボディケアにはBVLGARIを採用し、新聖航空オリジナルの香りや、快適な睡眠をサポートするアイテムなど、長時間のフライトを心地よく過ごすための品々をそろえています。</p>
       </div>
-      <img class="xm-img-wide" src="assets/1a081d9e65b1ff86.webp" alt="ビジネスクラス個室シートのサイドテーブルに並ぶネイビー×ゴールドのアメニティ。ロゴ入りのBVLGARIポーチとBVLGARIのボディクリーム・シャンプー・トリートメント・ボディソープ4点、100ml以下の小さな雪肌精の化粧水・乳液・日焼け止め3点、小さなDIPTYQUEのフレグランス、紺色に金線のBAKUNE長袖Tシャツタイプのリカバリーウェアと巾着袋、アイマスク、ハンドタオル、ソックス、イヤープラグケース、充電ケーブル" loading="lazy" />
+      <img class="xm-img-wide" src="assets/asset-d799216269ba1b7a.webp" alt="ビジネスクラス個室シートのサイドテーブルに並ぶネイビー×ゴールドのアメニティ。ロゴ入りのBVLGARIポーチとBVLGARIのボディクリーム・シャンプー・トリートメント・ボディソープ4点、100ml以下の小さな雪肌精の化粧水・乳液・日焼け止め3点、小さなDIPTYQUEのフレグランス、紺色に金線のBAKUNE長袖Tシャツタイプのリカバリーウェアと巾着袋、アイマスク、ハンドタオル、ソックス、イヤープラグケース、充電ケーブル" loading="lazy" />
       <p class="xm-img-cap">写真はイメージです。</p>
       <h4 class="xm-h4">AMENITY COLLECTION</h4>
       <div class="svc-blk">
@@ -5800,7 +5813,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-class-open="business">← ビジネスクラスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/7aabda42503d9876.jpg" alt="ネイビーのクロスに並ぶビジネスクラスの料理。北欧風ビーツのタルタル、タイ風トムカーガイ、インド風フィッシュティッカ、ビーフサーロインステーキ、パリブレストと赤ワイン" />
+      <img src="assets/asset-b0c3b566e2319657.jpg" alt="ネイビーのクロスに並ぶビジネスクラスの料理。北欧風ビーツのタルタル、タイ風トムカーガイ、インド風フィッシュティッカ、ビーフサーロインステーキ、パリブレストと赤ワイン" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Business Class</div>
         <h2>BUSINESS CLASS MENU</h2>
@@ -5843,11 +5856,11 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/5df75a02fb9948a5.jpg" alt="ビジネスクラスのテーブルに盛り付けた季節野菜の寄せ物 べっこう餡" loading="lazy" />
+          <img src="assets/asset-2417671dd37a911f.jpg" alt="ビジネスクラスのテーブルに盛り付けた季節野菜の寄せ物 べっこう餡" loading="lazy" />
           <figcaption><small>和食 前菜</small>季節野菜の寄せ物 べっこう餡</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/24ba013c24a35ac2.jpg" alt="ビジネスクラスのテーブルに盛り付けた蓮根饅頭 くず餡仕立て" loading="lazy" />
+          <img src="assets/asset-305f58fa1b62e696.jpg" alt="ビジネスクラスのテーブルに盛り付けた蓮根饅頭 くず餡仕立て" loading="lazy" />
           <figcaption><small>和食 前菜</small>蓮根饅頭 くず餡仕立て</figcaption>
         </figure>
       </div>
@@ -5862,7 +5875,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/1b8fc6fd24d05485.jpg" alt="ビジネスクラスのテーブルに盛り付けた百合根の茶碗蒸し 銀餡仕立て" loading="lazy" />
+        <img src="assets/asset-27f93e8809e2b657.jpg" alt="ビジネスクラスのテーブルに盛り付けた百合根の茶碗蒸し 銀餡仕立て" loading="lazy" />
         <figcaption><small>和食 汁物・椀物</small>百合根の茶碗蒸し 銀餡仕立て</figcaption>
       </figure>
       </div>
@@ -5878,7 +5891,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/32e2fda35aa66187.jpg" alt="ビジネスクラスのテーブルに盛り付けた鰆の幽庵焼き" loading="lazy" />
+        <img src="assets/asset-593a5b2576b6bd8a.jpg" alt="ビジネスクラスのテーブルに盛り付けた鰆の幽庵焼き" loading="lazy" />
         <figcaption><small>和食 魚料理</small>鰆の幽庵焼き</figcaption>
       </figure>
       </div>
@@ -5894,7 +5907,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/b3b158f9471be333.jpg" alt="ビジネスクラスのテーブルに盛り付けた地鶏の炭火焼き 山葵おろし添え" loading="lazy" />
+        <img src="assets/asset-adcc50bbed03aea5.jpg" alt="ビジネスクラスのテーブルに盛り付けた地鶏の炭火焼き 山葵おろし添え" loading="lazy" />
         <figcaption><small>和食 肉料理</small>地鶏の炭火焼き 山葵おろし添え</figcaption>
       </figure>
       </div>
@@ -5910,7 +5923,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/7b9254f45f5debaf.jpg" alt="ビジネスクラスのテーブルに盛り付けた国産鰻の釜炊きご飯" loading="lazy" />
+        <img src="assets/asset-861695a505d78770.jpg" alt="ビジネスクラスのテーブルに盛り付けた国産鰻の釜炊きご飯" loading="lazy" />
         <figcaption><small>和食 ご飯・麺料理</small>国産鰻の釜炊きご飯</figcaption>
       </figure>
       </div>
@@ -5925,7 +5938,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/c1e8f153ce250da9.jpg" alt="ビジネスクラスのテーブルに盛り付けた黒胡麻アイスの最中" loading="lazy" />
+        <img src="assets/asset-d2e139991e4ad88c.jpg" alt="ビジネスクラスのテーブルに盛り付けた黒胡麻アイスの最中" loading="lazy" />
         <figcaption><small>和食 デザート</small>黒胡麻アイスの最中</figcaption>
       </figure>
       </div>
@@ -5951,7 +5964,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/16035589ff7d87ff.jpg" alt="ビジネスクラスのテーブルに盛り付けた北欧風ビーツのタルタル ホースラディッシュ添え" loading="lazy" />
+        <img src="assets/asset-2a9b79eb81f1b087.jpg" alt="ビジネスクラスのテーブルに盛り付けた北欧風ビーツのタルタル ホースラディッシュ添え" loading="lazy" />
         <figcaption><small>洋食 アペタイザー</small>北欧風ビーツのタルタル ホースラディッシュ添え</figcaption>
       </figure>
       </div>
@@ -5967,7 +5980,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/93acc416a5219770.jpg" alt="ビジネスクラスのテーブルに盛り付けたタイ風トムカーガイ" loading="lazy" />
+        <img src="assets/asset-af91a81aa0b8e756.jpg" alt="ビジネスクラスのテーブルに盛り付けたタイ風トムカーガイ" loading="lazy" />
         <figcaption><small>洋食 スープ</small>タイ風トムカーガイ</figcaption>
       </figure>
       </div>
@@ -5983,7 +5996,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/d812488f8bb1a4ac.jpg" alt="ビジネスクラスのテーブルに盛り付けたインド風フィッシュティッカ ミントチャツネ添え" loading="lazy" />
+        <img src="assets/asset-63304f34bf085f6b.jpg" alt="ビジネスクラスのテーブルに盛り付けたインド風フィッシュティッカ ミントチャツネ添え" loading="lazy" />
         <figcaption><small>洋食 魚料理</small>インド風フィッシュティッカ ミントチャツネ添え</figcaption>
       </figure>
       </div>
@@ -5999,7 +6012,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/fb7422f76d9f4f9b.jpg" alt="ビジネスクラスのテーブルに盛り付けたオーストラリア産ビーフサーロインステーキ 赤ワインソース" loading="lazy" />
+        <img src="assets/asset-903c9a1c9a2ac3c8.jpg" alt="ビジネスクラスのテーブルに盛り付けたオーストラリア産ビーフサーロインステーキ 赤ワインソース" loading="lazy" />
         <figcaption><small>洋食 肉料理</small>オーストラリア産ビーフサーロインステーキ 赤ワインソース</figcaption>
       </figure>
       </div>
@@ -6015,7 +6028,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/40e9ac00e0ded880.jpg" alt="ビジネスクラスのテーブルに盛り付けたパリブレスト プラリネクリーム" loading="lazy" />
+        <img src="assets/asset-85f44b27ab281cd8.jpg" alt="ビジネスクラスのテーブルに盛り付けたパリブレスト プラリネクリーム" loading="lazy" />
         <figcaption><small>洋食 デザート</small>パリブレスト プラリネクリーム</figcaption>
       </figure>
       </div>
@@ -6054,12 +6067,12 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px">
         <article class="xm-card royal">
-          <img src="assets/bae9c4ed34ada4c3.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
+          <img src="assets/asset-6bc9690d585d5957.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Alcoholic</div><h4>BLUE &amp; GOLD</h4>
           <p>深みのあるブルーに金箔を散りばめた、華やかなシグネチャードリンクです。特別なひとときの始まりにどうぞ。</p></div>
         </article>
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのシグネチャードリンクです。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p></div>
         </article>
@@ -6143,7 +6156,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-classes-back>← キャビンクラス別サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/22e9c2e2b1a27c4c.webp" alt="ネイビーの固定シェル型シートが並ぶプレミアムエコノミーの客室" />
+      <img src="assets/asset-cc774fd99dbb8cba.webp" alt="ネイビーの固定シェル型シートが並ぶプレミアムエコノミーの客室" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>PREMIUM ECONOMY</h2>
@@ -6320,7 +6333,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-class-open="premium">← プレミアムエコノミーに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/afe7a9fe6f4b5c30.jpg" alt="木のトレーに並ぶプレミアムエコノミーのお食事。三元豚の味噌カツと八丁味噌だれ、かぼちゃの含め煮、タイ風 青パパイヤのサラダ、中東風フムス、ご飯、ほうじ茶のパンナコッタ" />
+      <img src="assets/asset-3f86695e40730b01.jpg" alt="木のトレーに並ぶプレミアムエコノミーのお食事。三元豚の味噌カツと八丁味噌だれ、かぼちゃの含め煮、タイ風 青パパイヤのサラダ、中東風フムス、ご飯、ほうじ茶のパンナコッタ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Premium Economy</div>
         <h2>PREMIUM ECONOMY MENU</h2>
@@ -6360,7 +6373,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/b33890cae9d2391f.jpg" alt="プレミアムエコノミーのお食事、三元豚の味噌カツ 八丁味噌だれ" loading="lazy" />
+        <img src="assets/asset-75ad314bf43dc7fb.jpg" alt="プレミアムエコノミーのお食事、三元豚の味噌カツ 八丁味噌だれ" loading="lazy" />
         <figcaption><small>メイン 和食</small>三元豚の味噌カツ 八丁味噌だれ</figcaption>
       </figure>
       </div>
@@ -6376,11 +6389,11 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/f958d38faf7c9120.jpg" alt="プレミアムエコノミーのお食事、牛肉のロースト 赤ワインソース" loading="lazy" />
+          <img src="assets/asset-c27530dff77819ca.jpg" alt="プレミアムエコノミーのお食事、牛肉のロースト 赤ワインソース" loading="lazy" />
           <figcaption><small>メイン 洋食</small>牛肉のロースト 赤ワインソース</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/d1df867f3ff73537.jpg" alt="プレミアムエコノミーのお食事、白身魚のポワレ レモンバターソース" loading="lazy" />
+          <img src="assets/asset-4c7974020057e788.jpg" alt="プレミアムエコノミーのお食事、白身魚のポワレ レモンバターソース" loading="lazy" />
           <figcaption><small>メイン 洋食</small>白身魚のポワレ レモンバターソース</figcaption>
         </figure>
       </div>
@@ -6393,7 +6406,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/5ce74ff848ed1cdd.jpg" alt="プレミアムエコノミーのお食事、ベトナム風 レモングラスチキン" loading="lazy" />
+        <img src="assets/asset-cc1c448806b4d5e0.jpg" alt="プレミアムエコノミーのお食事、ベトナム風 レモングラスチキン" loading="lazy" />
         <figcaption><small>メイン 東南アジア料理</small>ベトナム風 レモングラスチキン</figcaption>
       </figure>
       </div>
@@ -6407,7 +6420,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/d6abd8acb1f12c7a.jpg" alt="プレミアムエコノミーのお食事、上海風焼きそば" loading="lazy" />
+        <img src="assets/asset-efd6be4ce8b7e703.jpg" alt="プレミアムエコノミーのお食事、上海風焼きそば" loading="lazy" />
         <figcaption><small>メイン 東アジア料理</small>上海風焼きそば</figcaption>
       </figure>
       </div>
@@ -6420,7 +6433,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/fbe5a1f7e0b96d6f.jpg" alt="プレミアムエコノミーのお食事、ペルシャ風 鶏肉のフェセンジャン" loading="lazy" />
+        <img src="assets/asset-59cd8590e5e760d3.jpg" alt="プレミアムエコノミーのお食事、ペルシャ風 鶏肉のフェセンジャン" loading="lazy" />
         <figcaption><small>メイン 西アジア料理</small>ペルシャ風 鶏肉のフェセンジャン</figcaption>
       </figure>
       </div>
@@ -6454,7 +6467,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/0e46bc2d11761a65.jpg" alt="プレミアムエコノミーの副菜、かぼちゃの含め煮" loading="lazy" />
+        <img src="assets/asset-7826bdb2951cf520.jpg" alt="プレミアムエコノミーの副菜、かぼちゃの含め煮" loading="lazy" />
         <figcaption><small>サイド 和風</small>かぼちゃの含め煮</figcaption>
       </figure>
       </div>
@@ -6468,7 +6481,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/1bff913531039115.jpg" alt="プレミアムエコノミーの副菜、ハーブポテトサラダ" loading="lazy" />
+        <img src="assets/asset-0f1695d67cddf300.jpg" alt="プレミアムエコノミーの副菜、ハーブポテトサラダ" loading="lazy" />
         <figcaption><small>サイド 洋風</small>ハーブポテトサラダ</figcaption>
       </figure>
       </div>
@@ -6485,11 +6498,11 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/c81ad520f27abf33.jpg" alt="プレミアムエコノミーの副菜、タイ風 青パパイヤのサラダ" loading="lazy" />
+          <img src="assets/asset-4cad85b21cee91a6.jpg" alt="プレミアムエコノミーの副菜、タイ風 青パパイヤのサラダ" loading="lazy" />
           <figcaption><small>サイド アジア・その他</small>タイ風 青パパイヤのサラダ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/80e608ae0e197438.jpg" alt="プレミアムエコノミーの副菜、中東風フムス" loading="lazy" />
+          <img src="assets/asset-bf17c430d50d1505.jpg" alt="プレミアムエコノミーの副菜、中東風フムス" loading="lazy" />
           <figcaption><small>サイド アジア・その他</small>中東風フムス</figcaption>
         </figure>
       </div>
@@ -6518,11 +6531,11 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/dd8ee80f857d3527.jpg" alt="プレミアムエコノミーのデザート、ほうじ茶のパンナコッタ 黒蜜ソース" loading="lazy" />
+          <img src="assets/asset-283ded25d1600c40.jpg" alt="プレミアムエコノミーのデザート、ほうじ茶のパンナコッタ 黒蜜ソース" loading="lazy" />
           <figcaption><small>デザート 和風</small>ほうじ茶のパンナコッタ 黒蜜ソース</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/28989b615556508c.jpg" alt="プレミアムエコノミーのデザート、苺大福" loading="lazy" />
+          <img src="assets/asset-efd4f4d148e8503d.jpg" alt="プレミアムエコノミーのデザート、苺大福" loading="lazy" />
           <figcaption><small>デザート 和風</small>苺大福</figcaption>
         </figure>
       </div>
@@ -6536,7 +6549,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
         </ul>
       </div>
       <figure class="rm-photo">
-        <img src="assets/bcfb07dd883e565e.jpg" alt="プレミアムエコノミーのデザート、バニラブランマンジェ ベリーソース" loading="lazy" />
+        <img src="assets/asset-5b5025dcaee98fa5.jpg" alt="プレミアムエコノミーのデザート、バニラブランマンジェ ベリーソース" loading="lazy" />
         <figcaption><small>デザート 洋風</small>バニラブランマンジェ ベリーソース</figcaption>
       </figure>
       </div>
@@ -6575,7 +6588,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px;max-width:560px;margin-left:auto;margin-right:auto">
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのシグネチャードリンクです。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p></div>
         </article>
@@ -6642,7 +6655,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-classes-back>← キャビンクラス別サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/957e1ed251ae4202.webp" alt="ネイビーのシートが並ぶエコノミークラスの客室" />
+      <img src="assets/asset-608da27fc2a315d6.webp" alt="ネイビーのシートが並ぶエコノミークラスの客室" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>ECONOMY CLASS</h2>
@@ -6812,7 +6825,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-class-open="economy">← エコノミークラスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/f15cc5ce1a32b517.jpg" alt="トレーに並ぶエコノミークラスのお食事。主菜の照り焼き、彩りサラダ、小鉢、ご飯、苺のショートケーキカップ" />
+      <img src="assets/asset-38f441e3bf191a70.jpg" alt="トレーに並ぶエコノミークラスのお食事。主菜の照り焼き、彩りサラダ、小鉢、ご飯、苺のショートケーキカップ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Economy Class</div>
         <h2>ECONOMY MENU</h2>
@@ -6858,21 +6871,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/91347804dcee3a6a.jpg" alt="エコノミークラスのお食事、鰤の照り焼き" loading="lazy" />
+          <img src="assets/asset-63e29c9ff81a3aea.jpg" alt="エコノミークラスのお食事、鰤の照り焼き" loading="lazy" />
           <figcaption><small>メイン 和食</small>鰤の照り焼き</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/62c6d2d0ca0fe59e.jpg" alt="エコノミークラスのお食事、チキンカツの和風カレーソース" loading="lazy" />
+          <img src="assets/asset-663faa57e3d65712.jpg" alt="エコノミークラスのお食事、チキンカツの和風カレーソース" loading="lazy" />
           <figcaption><small>メイン 和食</small>チキンカツの和風カレーソース</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/4dddae7c32248f5f.jpg" alt="エコノミークラスのお食事、豚肉の生姜焼き" loading="lazy" />
+          <img src="assets/asset-9183c448f49457af.jpg" alt="エコノミークラスのお食事、豚肉の生姜焼き" loading="lazy" />
           <figcaption><small>メイン 和食</small>豚肉の生姜焼き</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/49d99703055805ca.jpg" alt="エコノミークラスのお食事、鮭と野菜の和風あんかけ" loading="lazy" />
+          <img src="assets/asset-0e0a5fba69373b62.jpg" alt="エコノミークラスのお食事、鮭と野菜の和風あんかけ" loading="lazy" />
           <figcaption><small>メイン 和食</small>鮭と野菜の和風あんかけ</figcaption>
         </figure>
       </div>
@@ -6889,21 +6902,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/8941895deeaed29d.jpg" alt="エコノミークラスのお食事、ローストチキン マッシュルームクリームソース" loading="lazy" />
+          <img src="assets/asset-454b2870eb4ca06e.jpg" alt="エコノミークラスのお食事、ローストチキン マッシュルームクリームソース" loading="lazy" />
           <figcaption><small>メイン 洋食</small>ローストチキン マッシュルームクリームソース</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/ae4c16ac5ae7b405.jpg" alt="エコノミークラスのお食事、白身魚のオーブン焼き トマトハーブソース" loading="lazy" />
+          <img src="assets/asset-01af08179cb79faf.jpg" alt="エコノミークラスのお食事、白身魚のオーブン焼き トマトハーブソース" loading="lazy" />
           <figcaption><small>メイン 洋食</small>白身魚のオーブン焼き トマトハーブソース</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/be18bb7e05a8afbd.jpg" alt="エコノミークラスのお食事、ビーフハンバーグ デミグラスソース" loading="lazy" />
+          <img src="assets/asset-5b211fbee9a32081.jpg" alt="エコノミークラスのお食事、ビーフハンバーグ デミグラスソース" loading="lazy" />
           <figcaption><small>メイン 洋食</small>ビーフハンバーグ デミグラスソース</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/b03003bef1654ee8.jpg" alt="エコノミークラスのお食事、チキンとペンネのトマトグラタン" loading="lazy" />
+          <img src="assets/asset-6cf8aa8cc8081ff2.jpg" alt="エコノミークラスのお食事、チキンとペンネのトマトグラタン" loading="lazy" />
           <figcaption><small>メイン 洋食</small>チキンとペンネのトマトグラタン</figcaption>
         </figure>
       </div>
@@ -6920,21 +6933,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/8ef411ba47157355.jpg" alt="エコノミークラスのお食事、ひよこ豆と季節野菜のカレー" loading="lazy" />
+          <img src="assets/asset-58f642ffbf43d1b6.jpg" alt="エコノミークラスのお食事、ひよこ豆と季節野菜のカレー" loading="lazy" />
           <figcaption><small>メイン ベジタリアン</small>ひよこ豆と季節野菜のカレー</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/9961364d89bcdd12.jpg" alt="エコノミークラスのお食事、豆腐と季節野菜の味噌焼き" loading="lazy" />
+          <img src="assets/asset-1f1179ff59896e86.jpg" alt="エコノミークラスのお食事、豆腐と季節野菜の味噌焼き" loading="lazy" />
           <figcaption><small>メイン ベジタリアン</small>豆腐と季節野菜の味噌焼き</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/37f1f41eb8bd66f4.jpg" alt="エコノミークラスのお食事、彩り野菜のラタトゥイユ クスクス添え" loading="lazy" />
+          <img src="assets/asset-5aa491006ca75e1c.jpg" alt="エコノミークラスのお食事、彩り野菜のラタトゥイユ クスクス添え" loading="lazy" />
           <figcaption><small>メイン ベジタリアン</small>彩り野菜のラタトゥイユ クスクス添え</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/b33e03efff1ac2b3.jpg" alt="エコノミークラスのお食事、タイ風 豆腐のガパオ炒め" loading="lazy" />
+          <img src="assets/asset-b48a9be74c37dcb9.jpg" alt="エコノミークラスのお食事、タイ風 豆腐のガパオ炒め" loading="lazy" />
           <figcaption><small>メイン ベジタリアン</small>タイ風 豆腐のガパオ炒め</figcaption>
         </figure>
       </div>
@@ -6964,21 +6977,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/8a43b51adf81b713.jpg" alt="エコノミークラスの副菜、彩りガーデンサラダ" loading="lazy" />
+          <img src="assets/asset-4928998e8d70073f.jpg" alt="エコノミークラスの副菜、彩りガーデンサラダ" loading="lazy" />
           <figcaption><small>副菜 サラダ</small>彩りガーデンサラダ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/ff7be485e283d622.jpg" alt="エコノミークラスの副菜、コーンと枝豆のサラダ" loading="lazy" />
+          <img src="assets/asset-ef5b03e72ac09c21.jpg" alt="エコノミークラスの副菜、コーンと枝豆のサラダ" loading="lazy" />
           <figcaption><small>副菜 サラダ</small>コーンと枝豆のサラダ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/234ce84d069a1841.jpg" alt="エコノミークラスの副菜、ブロッコリーとカリフラワーのサラダ" loading="lazy" />
+          <img src="assets/asset-f662b0fe6f0ee7de.jpg" alt="エコノミークラスの副菜、ブロッコリーとカリフラワーのサラダ" loading="lazy" />
           <figcaption><small>副菜 サラダ</small>ブロッコリーとカリフラワーのサラダ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/ea79dfface5a86fc.jpg" alt="エコノミークラスの副菜、ポテトサラダ" loading="lazy" />
+          <img src="assets/asset-aa0580703784e7eb.jpg" alt="エコノミークラスの副菜、ポテトサラダ" loading="lazy" />
           <figcaption><small>副菜 サラダ</small>ポテトサラダ</figcaption>
         </figure>
       </div>
@@ -6995,21 +7008,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/1b0788f7ca8bf15f.jpg" alt="エコノミークラスの副菜、ひじきと大豆の煮物" loading="lazy" />
+          <img src="assets/asset-018c991c462d276e.jpg" alt="エコノミークラスの副菜、ひじきと大豆の煮物" loading="lazy" />
           <figcaption><small>副菜 野菜小鉢</small>ひじきと大豆の煮物</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/2e074bcd95869cc4.jpg" alt="エコノミークラスの副菜、いんげんの胡麻和え" loading="lazy" />
+          <img src="assets/asset-15c7359eaca4f95f.jpg" alt="エコノミークラスの副菜、いんげんの胡麻和え" loading="lazy" />
           <figcaption><small>副菜 野菜小鉢</small>いんげんの胡麻和え</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/af8d0a0a27e77c9c.jpg" alt="エコノミークラスの副菜、キャロットグラッセ" loading="lazy" />
+          <img src="assets/asset-f37bb4d9edfa0010.jpg" alt="エコノミークラスの副菜、キャロットグラッセ" loading="lazy" />
           <figcaption><small>副菜 野菜小鉢</small>キャロットグラッセ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/c87a5afacb3f4fe7.jpg" alt="エコノミークラスの副菜、野菜のトマト煮" loading="lazy" />
+          <img src="assets/asset-82aec0df0c8cbe05.jpg" alt="エコノミークラスの副菜、野菜のトマト煮" loading="lazy" />
           <figcaption><small>副菜 野菜小鉢</small>野菜のトマト煮</figcaption>
         </figure>
       </div>
@@ -7026,21 +7039,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/6215ac19d8716728.jpg" alt="エコノミークラスの副菜、鶏つくねの照り焼き" loading="lazy" />
+          <img src="assets/asset-a7e359aaa4cc09a2.jpg" alt="エコノミークラスの副菜、鶏つくねの照り焼き" loading="lazy" />
           <figcaption><small>副菜 肉・魚小鉢</small>鶏つくねの照り焼き</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/a1b22f9342349002.jpg" alt="エコノミークラスの副菜、鮭のほぐし身と野菜の和え物" loading="lazy" />
+          <img src="assets/asset-e934ebd68ec9091a.jpg" alt="エコノミークラスの副菜、鮭のほぐし身と野菜の和え物" loading="lazy" />
           <figcaption><small>副菜 肉・魚小鉢</small>鮭のほぐし身と野菜の和え物</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/ab7b4f07061d8f95.jpg" alt="エコノミークラスの副菜、海老とブロッコリーのマリネ" loading="lazy" />
+          <img src="assets/asset-3626953da8f881f3.jpg" alt="エコノミークラスの副菜、海老とブロッコリーのマリネ" loading="lazy" />
           <figcaption><small>副菜 肉・魚小鉢</small>海老とブロッコリーのマリネ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/349cf5542ebe9039.jpg" alt="エコノミークラスの副菜、豚しゃぶの胡麻だれ和え" loading="lazy" />
+          <img src="assets/asset-a28294ef2ca8ae23.jpg" alt="エコノミークラスの副菜、豚しゃぶの胡麻だれ和え" loading="lazy" />
           <figcaption><small>副菜 肉・魚小鉢</small>豚しゃぶの胡麻だれ和え</figcaption>
         </figure>
       </div>
@@ -7070,21 +7083,21 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/b4657b387f764648.jpg" alt="エコノミークラスのデザート、苺のショートケーキカップ" loading="lazy" />
+          <img src="assets/asset-d1ddaf68b93964d7.jpg" alt="エコノミークラスのデザート、苺のショートケーキカップ" loading="lazy" />
           <figcaption><small>デザート</small>苺のショートケーキカップ</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/2542bcaf4c8a82d6.jpg" alt="エコノミークラスのデザート、マンゴーとココナッツのヴェリーヌ" loading="lazy" />
+          <img src="assets/asset-cb6f0dd4bbd28574.jpg" alt="エコノミークラスのデザート、マンゴーとココナッツのヴェリーヌ" loading="lazy" />
           <figcaption><small>デザート</small>マンゴーとココナッツのヴェリーヌ</figcaption>
         </figure>
       </div>
       <div class="rm-duo">
         <figure class="rm-photo">
-          <img src="assets/9a1fc516d947301a.jpg" alt="エコノミークラスのデザート、チョコレートブラウニー キャラメルムース添え" loading="lazy" />
+          <img src="assets/asset-f5a0bf6ce9ab2fbc.jpg" alt="エコノミークラスのデザート、チョコレートブラウニー キャラメルムース添え" loading="lazy" />
           <figcaption><small>デザート</small>チョコレートブラウニー キャラメルムース添え</figcaption>
         </figure>
         <figure class="rm-photo">
-          <img src="assets/957a2b9f25574ce1.jpg" alt="エコノミークラスのデザート、レモンチーズケーキ ベリージュレ" loading="lazy" />
+          <img src="assets/asset-4155e8568fc01090.jpg" alt="エコノミークラスのデザート、レモンチーズケーキ ベリージュレ" loading="lazy" />
           <figcaption><small>デザート</small>レモンチーズケーキ ベリージュレ</figcaption>
         </figure>
       </div>
@@ -7123,7 +7136,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px;max-width:560px;margin-left:auto;margin-right:auto">
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのシグネチャードリンクです。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p></div>
         </article>
@@ -7187,7 +7200,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
 
     <!-- PART 1 : IN-FLIGHT BEVERAGES -->
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" />
+      <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>IN-FLIGHT BEVERAGES</h2>
@@ -7227,13 +7240,13 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       </div>
       <div class="xm-card-grid" style="margin-top:18px">
         <article class="xm-card">
-          <img src="assets/6bbac48187b6bb89.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
+          <img src="assets/asset-1a8b692171837b19.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースに仕立てた、深く美しいロイヤルパープルのノンアルコールドリンク。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p>
           <p style="margin-top:8px">全クラスでご提供いたします。</p></div>
         </article>
         <article class="xm-card royal">
-          <img src="assets/bae9c4ed34ada4c3.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
+          <img src="assets/asset-6bc9690d585d5957.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Alcoholic</div><h4>BLUE &amp; GOLD</h4>
           <p>深みのあるブルーに、きらめく金箔を散りばめた華やかなアルコールドリンクです。</p>
           <p style="margin-top:8px"><strong>ビジネスクラス以上</strong>でご提供いたします。</p></div>
@@ -7358,7 +7371,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
 
     <!-- PART 2 : AMENITIES -->
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/38e16db5eab7600e.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
+      <img src="assets/asset-5e0bc25337abc4a2.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" loading="lazy" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>AMENITIES</h2>
@@ -7603,7 +7616,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
     <button type="button" class="svc-back" data-svc-back>← 機内サービスに戻る</button>
 
     <div class="xm-hero" style="margin-top:20px">
-      <img src="assets/262263df61dbd426.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" />
+      <img src="assets/asset-9f5dfbb3d4947a3b.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル、芽キャベツやクランベリーの小鉢" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines In-Flight Service</div>
         <h2>SEASONAL MENU</h2>
@@ -7617,48 +7630,32 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
       <p>現在提供中の季節のメニューは、クリスマスメニューです。</p>
     </div>
 
-    <h4 class="xm-h4">現在提供中の季節のメニュー</h4>
-    <div class="xm-body">
-      <p><b>クリスマスメニュー（12月20日から提供）</b></p>
-      <p>ロイヤルクラス・ファーストクラス・ビジネスクラスでは、クリスマスディナーコースをご用意いたします。プレミアムエコノミークラス・エコノミークラスでは、メイン料理に副菜とデザートを添えた1つのメニューをご提供いたします。</p>
-      <p>デザートは、本格的にこだわってご用意しました。全クラス合わせて全22品のクリスマスメニューを、クラスごとにご紹介します。</p>
+    <h4 class="xm-h4">今提供している季節のメニュー</h4>
+    <div class="seasonal-links">
+      <button type="button" class="seasonal-link" data-xmasmenu-open aria-label="クリスマスメニュー「CHRISTMAS MENU」の詳細ページを開く">
+        <img src="assets/asset-9f5dfbb3d4947a3b.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル" loading="lazy" />
+        <span class="seasonal-link-in">
+          <span class="seasonal-link-en">Christmas Menu</span>
+          <span class="seasonal-link-title">クリスマスメニュー</span>
+          <span class="seasonal-link-desc">12月20日から提供する、全クラス合わせて全22品のクリスマスメニュー。ロイヤル・ファースト・ビジネスはクリスマスディナーコース、プレミアムエコノミー・エコノミーはメインに副菜とデザートを添えたメニューをご用意しています。</span>
+          <span class="seasonal-link-meta">12月20日から提供</span>
+          <span class="seasonal-link-go">メニュー詳細を見る <span aria-hidden="true">→</span></span>
+        </span>
+      </button>
+      <button type="button" class="seasonal-link" data-xmasmenu-drinks-open aria-label="クリスマスメニューのページで、クリスマス限定ドリンクの詳細を見る">
+        <img src="assets/asset-08a73a8c499c7d8a.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
+        <span class="seasonal-link-in">
+          <span class="seasonal-link-en">Christmas Drinks</span>
+          <span class="seasonal-link-title">クリスマス限定ドリンク</span>
+          <span class="seasonal-link-desc">ローズマリーとクランベリーを主役にした、クリスマス期間限定の特別ドリンク2種をご用意しています。</span>
+          <span class="seasonal-link-meta">クリスマス期間限定</span>
+          <span class="seasonal-link-go">ドリンク詳細を見る <span aria-hidden="true">→</span></span>
+        </span>
+      </button>
     </div>
-    <button type="button" class="xmas-banner" data-xmasmenu-open aria-label="クリスマスメニュー「CHRISTMAS MENU」の詳細ページを開く">
-      <img src="assets/262263df61dbd426.jpg" alt="キャンドルの灯るテーブルに並ぶ七面鳥のローストとブッシュ・ド・ノエル" loading="lazy" />
-      <span class="xmas-banner-veil">
-        <span class="xb-present">Shinsei Airlines</span>
-        <span class="xb-title">CHRISTMAS MENU</span>
-        <span class="xb-tag">A Seasonal Celebration in the Sky.</span>
-        <span class="xb-jp">クリスマスメニュー</span>
-        <span class="xb-meta">12月20日から提供する季節のクリスマスメニュー。全クラス合わせて全22品<br />ロイヤル・ファースト・ビジネスはクリスマスディナーコース、プレミアムエコノミー・エコノミーはメイン＋副菜＋デザート</span>
-        <span class="xb-cta">メニュー詳細を見る <span aria-hidden="true">→</span></span>
-      </span>
-    </button>
 
-    <h4 class="xm-h4" style="margin-top:44px">ドリンク ― クリスマス限定ドリンク</h4>
-    <div class="xm-body">
-      <p>キャンペーンテーマ「THE MAGIC OF CHRISTMAS」に合わせ、ローズマリーとクランベリーを主役にしたクリスマス期間限定の特別ドリンクを2種類ご用意いたします。深い赤色を透明なグラスで美しく見せ、ローズマリーの緑をアクセントに、クリスマスらしい赤と緑のコントラストをお楽しみいただけます。</p>
-    </div>
-    <div class="rm-solo">
-    <div class="rm-menu">
-      <div class="rm-menu-head"><h4>クリスマス限定ドリンク</h4><span class="rm-en">Christmas Drinks</span><span class="rm-count">2種</span></div>
-      <ul class="rm-items">
-        <li>ノンアルコール：ROSEMARY CRANBERRY NOËL（ローズマリー香るクランベリー・スパークリング）― クランベリージュース、クランベリー濃縮シロップ、ローズマリーシロップ、フレッシュライムジュース、炭酸水。ローズマリーの枝、フレッシュクランベリー、ライムピールで仕上げた、ルビーレッドの一杯です。全クラスで提供いたします。</li>
-        <li>アルコール：ROSEMARY CRANBERRY ROYALE（ローズマリー香るクランベリー・ロワイヤル）― クランベリージュース、クランベリーリキュール、ローズマリーシロップ、フレッシュライムジュース、辛口スパークリングワイン。ローズマリーの枝、フレッシュクランベリー、少量の金箔で仕上げた、ガーネットレッドの一杯です。ロイヤル・ファースト・ビジネスクラスで提供いたします。</li>
-      </ul>
-    </div>
-    </div>
-    <div class="rm-duo">
-      <figure class="rm-photo">
-        <img src="assets/141252abcfd154ee.jpg" alt="クリスマス限定ドリンク、ノンアルコールの「ROSEMARY CRANBERRY NOËL ローズマリー香るクランベリー・スパークリング」" loading="lazy" />
-        <figcaption><small>ノンアルコール｜全クラスで提供</small>ROSEMARY CRANBERRY NOËL<br />ローズマリー香るクランベリー・スパークリング</figcaption>
-      </figure>
-      <figure class="rm-photo">
-        <img src="assets/edff7fbc7b524b4e.jpg" alt="クリスマス限定ドリンク、アルコールの「ROSEMARY CRANBERRY ROYALE ローズマリー香るクランベリー・ロワイヤル」" loading="lazy" />
-        <figcaption><small>アルコール｜ロイヤル・ファースト・ビジネスクラスで提供</small>ROSEMARY CRANBERRY ROYALE<br />ローズマリー香るクランベリー・ロワイヤル</figcaption>
-      </figure>
-    </div>
-    <p class="xm-note-p" style="margin-top:24px">※写真はイメージです。</p>
+    <h4 class="xm-h4" style="margin-top:44px">提供終了した季節のメニュー</h4>
+    <div class="seasonal-empty">現在、提供終了した季節のメニューはありません。</div>
 
     <div class="svc-sign">
       <div class="ss-en">With Shinsei Airlines on Every Journey Ahead.</div>
@@ -7671,7 +7668,7 @@ footer.site p{color:var(--ink-faint);font-size:.76rem;letter-spacing:.12em;margi
   </section>
 </main>
 <footer class="site">
-  <img src="assets/943977d1fd589bbd.png" alt="" />
+  <img src="assets/asset-f05e69c024dfb2d7.png" alt="" />
   <div class="en">Shinsei Airlines</div>
   <div class="star-div" style="max-width:300px;margin:14px auto 0"><span>✦</span></div>
   <p>Beyond Hospitality. Beyond Flight.</p>
@@ -7705,6 +7702,7 @@ document.getElementById('xmasBanner').addEventListener('click', function(){ show
 document.querySelectorAll('[data-xmas-back]').forEach(function(b){ b.addEventListener('click', function(){ showView('campaign'); }); });
 document.getElementById('xmasMenuBanner').addEventListener('click', function(){ showView('xmasmenu'); });
 document.querySelectorAll('[data-xmasmenu-open]').forEach(function(b){ b.addEventListener('click', function(){ showView('xmasmenu'); }); });
+document.querySelectorAll('[data-xmasmenu-drinks-open]').forEach(function(b){ b.addEventListener('click', function(){ showView('xmasmenu'); var t = document.getElementById('xcm-drinks'); if(t){ t.scrollIntoView(); } }); });
 document.querySelectorAll('[data-xmasmenu-back]').forEach(function(b){ b.addEventListener('click', function(){ showView('campaign'); }); });
 document.getElementById('nyBanner').addEventListener('click', function(){ showView('newyear'); });
 document.querySelectorAll('[data-ny-back]').forEach(function(b){ b.addEventListener('click', function(){ showView('campaign'); }); });
@@ -7773,16 +7771,16 @@ var GROUP = [
   ['―','新聖カーゴ','SHINSEI CARGO','貨物部門','B747F 20機とA350Fで貨物ネットワークを運航。','貨物']
 ];
 var GROUP_LOGOS = {
-  '新聖タイ航空': ['assets/e87ba1000e35ddd7.png', '蘭と寺院の塔を組み合わせたマーク'],
-  '新聖シンガポール航空': ['assets/1d3864e63cfcf9e4.png', '蘭と波を組み合わせたマーク'],
-  '新聖インド航空': ['assets/38b0f47f9bf50d9d.png', '孔雀の羽と太陽を組み合わせたマーク'],
-  '新聖オマーン航空': ['assets/60f514c75a614b2d.png', 'ハンジャルと砂丘を組み合わせたマーク'],
-  '新聖アメリカ航空': ['assets/5eb6c1c52fddfef7.png', '星と翼を組み合わせたマーク'],
-  '新聖カナダ航空': ['assets/c5f8f40172c6da25.png', 'メープルリーフと翼を組み合わせたマーク'],
-  '新聖ポーランド航空': ['assets/f124769b19f8ed4e.png', '鷲と翼を組み合わせたマーク'],
-  '新聖ドイツ航空': ['assets/1ca7ebd4d2d1f089.png', '黒・赤・金の幾何学的な鷲のマーク'],
-  '新聖チリ航空': ['assets/4c1c35667e330676.png', 'コンドルとアンデスの稜線を組み合わせたマーク'],
-  '新聖エチオピア航空': ['assets/fc2aa88c3a502d8e.png', 'リースと星を組み合わせたマーク']
+  '新聖タイ航空': ['assets/asset-24663985279db87a.png', '蘭と寺院の塔を組み合わせたマーク'],
+  '新聖シンガポール航空': ['assets/asset-96dcc07a4ecacbc6.png', '蘭と波を組み合わせたマーク'],
+  '新聖インド航空': ['assets/asset-b3ff5763184ba39e.png', '孔雀の羽と太陽を組み合わせたマーク'],
+  '新聖オマーン航空': ['assets/asset-07bc7d7b6ec4b047.png', 'ハンジャルと砂丘を組み合わせたマーク'],
+  '新聖アメリカ航空': ['assets/asset-57b1d8d154006e3b.png', '星と翼を組み合わせたマーク'],
+  '新聖カナダ航空': ['assets/asset-7b95c78e1c57ccc9.png', 'メープルリーフと翼を組み合わせたマーク'],
+  '新聖ポーランド航空': ['assets/asset-e57c5f6d8e2361c2.png', '鷲と翼を組み合わせたマーク'],
+  '新聖ドイツ航空': ['assets/asset-915c74262973a2a1.png', '黒・赤・金の幾何学的な鷲のマーク'],
+  '新聖チリ航空': ['assets/asset-5001d1bfe40f64fa.png', 'コンドルとアンデスの稜線を組み合わせたマーク'],
+  '新聖エチオピア航空': ['assets/asset-86120b5bb03afa7c.png', 'リースと星を組み合わせたマーク']
 };
 var GROUP_STATS = {
   'SS': [150, 908, ''], 'SK': [122, 388, ''],
@@ -7801,9 +7799,9 @@ document.getElementById('grpGrid').innerHTML = GROUP.map(function(g){
   var badge = g[0] === '―' ? 'CG' : g[0];
   var gl = GROUP_LOGOS[g[1]];
   var mark = g[1] === 'サクラエクスプレス'
-    ? '<img class="grp-logo" src="assets/4a2c3085b5053033.png" alt="サクラエクスプレス ロゴマーク（桜の花びらとSカーブ）" />'
+    ? '<img class="grp-logo" src="assets/asset-ddac671ea71094b1.png" alt="サクラエクスプレス ロゴマーク（桜の花びらとSカーブ）" />'
     : (g[1] === '新聖航空'
-      ? '<img class="grp-logo" src="assets/943977d1fd589bbd.png" alt="新聖航空 ロゴマーク（翼のS）" />'
+      ? '<img class="grp-logo" src="assets/asset-f05e69c024dfb2d7.png" alt="新聖航空 ロゴマーク（翼のS）" />'
       : (gl
         ? '<img class="grp-logo grp-logo-img" src="' + gl[0] + '" alt="' + g[1] + ' ロゴマーク（' + gl[1] + '）" loading="lazy" />'
         : '<span class="grp-badge" role="img" aria-label="' + g[1] + ' ロゴ（モノグラム ' + badge + '）">' + badge + '</span>'));
@@ -7820,23 +7818,23 @@ document.getElementById('grpGrid').innerHTML = GROUP.map(function(g){
 }).join('');
 
 var PARTNER_LOGOS = [
-  ['assets/97047bc9ec5df4f5.png','スターラックス航空','STARLUX'],
-  ['assets/bf0b87a2a6640f5b.png','キャセイパシフィック航空','CATHAY PACIFIC'],
-  ['assets/2f27250432ea3596.png','中国南方航空','CHINA SOUTHERN'],
-  ['assets/573090a69a735678.png','海南航空','HAINAN AIRLINES'],
-  ['assets/8c5c88cdeab91993.png','マレーシア航空','Malaysia Airlines'],
-  ['assets/48169c8fe35f0a98.png','カンタス航空','QANTAS'],
-  ['assets/344e38397bcfd562.png','エールフランス航空','AIR FRANCE'],
-  ['assets/745ab9131f3db253.png','カタール航空','QATAR AIRWAYS'],
-  ['assets/209012d790f88679.png','エティハド航空','ETIHAD AIRWAYS'],
-  ['assets/bae07e0233f01fa4.png','アラスカ航空','Alaska Airlines'],
-  ['assets/780ed132f5bcb93b.png','日本航空（JAL）','JAPAN AIRLINES'],
-  ['assets/f93a5944d39a6686.png','ビーマン・バングラデシュ航空','Biman Bangladesh Airlines'],
-  ['assets/22b60510ce018417.png','サウディア','Saudia'],
-  ['assets/90bf9ad327d6fe3d.png','ハワイアン航空','HAWAIIAN AIRLINES'],
-  ['assets/01b48aa1850c1f61.png','ニュージーランド航空','AIR NEW ZEALAND'],
-  ['assets/4dfa023fd73cab8d.png','アエロメヒコ航空','AEROMEXICO'],
-  ['assets/6c77ae43eab238ee.png','スカンジナビア航空','Scandinavian Airlines']
+  ['assets/asset-09b2896f01dbc652.png','スターラックス航空','STARLUX'],
+  ['assets/asset-6c727bbaa50a9a90.png','キャセイパシフィック航空','CATHAY PACIFIC'],
+  ['assets/asset-c9be8f5b13977c19.png','中国南方航空','CHINA SOUTHERN'],
+  ['assets/asset-74d8aa17cef336df.png','海南航空','HAINAN AIRLINES'],
+  ['assets/asset-ca56c34221250d19.png','マレーシア航空','Malaysia Airlines'],
+  ['assets/asset-71cb5bb1c72ae08a.png','カンタス航空','QANTAS'],
+  ['assets/asset-6e443f49647d5262.png','エールフランス航空','AIR FRANCE'],
+  ['assets/asset-9125efdfe476fda7.png','カタール航空','QATAR AIRWAYS'],
+  ['assets/asset-56f4da14092b7d2b.png','エティハド航空','ETIHAD AIRWAYS'],
+  ['assets/asset-331c621dccc7eda5.png','アラスカ航空','Alaska Airlines'],
+  ['assets/asset-9600af803acfc03e.png','日本航空（JAL）','JAPAN AIRLINES'],
+  ['assets/asset-c18b892863f40042.png','ビーマン・バングラデシュ航空','Biman Bangladesh Airlines'],
+  ['assets/asset-abcb45da197c2bde.png','サウディア','Saudia'],
+  ['assets/asset-91afdc8f01ea0287.png','ハワイアン航空','HAWAIIAN AIRLINES'],
+  ['assets/asset-08270d5158b2294a.png','ニュージーランド航空','AIR NEW ZEALAND'],
+  ['assets/asset-74b143cb578510b8.png','アエロメヒコ航空','AEROMEXICO'],
+  ['assets/asset-e70df082eab18f52.png','スカンジナビア航空','Scandinavian Airlines']
 ];
 document.getElementById('partnerGrid').innerHTML = PARTNER_LOGOS.map(function(p){
   return '<div class="partner-card"><div class="plogo"><img src="' + p[0] + '" alt="' + p[1] + ' ロゴ（' + p[2] + '）" loading="lazy" /></div><div class="pname">' + p[1] + '</div></div>';
@@ -7861,23 +7859,23 @@ var FLEET = [
 ];
 /* 機材写真：写真が用意できた機種から順次追加する（キー＝FLEETの機種名） */
 var FLEET_PHOTOS = {
-  'A350-1000': ['assets/0774332ce2038b00.webp','新聖航空 A350-1000 ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
-  'A350-900ULR': ['assets/b82a93c94d31b49c.webp','新聖航空 A350-900ULR ― 深紺の塗装に金の翼Sロゴ、夕景の空港で駐機中'],
-  'A350-900': ['assets/fc87bce899587161.webp','新聖航空 A350-900 ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
-  'A330-800neo': ['assets/b7259cd7cd40b407.webp','新聖航空 A330-800neo ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
-  'A321XLR': ['assets/393e15459766ea73.webp','新聖航空 A321XLR ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
-  'A321neoLR': ['assets/27e564d14137c31c.webp','新聖航空 A321neoLR ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
-  'A380-900': ['assets/5d96a0ef26dc1a73.webp','新聖航空 A380-900 ― 深紺の塗装に金の翼Sロゴ、夕景の空港で駐機中']
+  'A350-1000': ['assets/asset-5078217a235a2594.webp','新聖航空 A350-1000 ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
+  'A350-900ULR': ['assets/asset-54a9bc48deb5efec.webp','新聖航空 A350-900ULR ― 深紺の塗装に金の翼Sロゴ、夕景の空港で駐機中'],
+  'A350-900': ['assets/asset-ed4653ed8e4377b2.webp','新聖航空 A350-900 ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
+  'A330-800neo': ['assets/asset-32a8dceec4422907.webp','新聖航空 A330-800neo ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
+  'A321XLR': ['assets/asset-6db265b2b1447faa.webp','新聖航空 A321XLR ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
+  'A321neoLR': ['assets/asset-c7bd275ea547b50f.webp','新聖航空 A321neoLR ― 深紺の塗装に金の翼Sロゴとシャンパンゴールドのライン、夕景の空港で駐機中'],
+  'A380-900': ['assets/asset-5f0dd48a9d8cf898.webp','新聖航空 A380-900 ― 深紺の塗装に金の翼Sロゴ、夕景の空港で駐機中']
 };
 /* サクラエクスプレス塗装の機体写真：詳細ページでサクラ仕様コンフィグを選んだときに切り替える（キー＝FLEETの機種名） */
 var FLEET_PHOTOS_SAKURA = {
-  'A350-900': ['assets/8cb7a9992d9615c8.webp','サクラエクスプレス A350-900 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'A350-900ULR': ['assets/8cb7a9992d9615c8.webp','サクラエクスプレス A350-900ULR ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'A330-800neo': ['assets/d73253a851b2e8c1.webp','サクラエクスプレス A330-800 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'A321XLR': ['assets/d136b592109c18b5.webp','サクラエクスプレス A321XLR ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'A220 CS300XT': ['assets/62e99775df119275.webp','サクラエクスプレス A220-300 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'E195': ['assets/723c506918461a2c.webp','サクラエクスプレス E195 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
-  'E145': ['assets/ef3a29bb82cd0b87.webp','サクラエクスプレス E145 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中']
+  'A350-900': ['assets/asset-7d1e72eeffe206c4.webp','サクラエクスプレス A350-900 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'A350-900ULR': ['assets/asset-7d1e72eeffe206c4.webp','サクラエクスプレス A350-900ULR ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'A330-800neo': ['assets/asset-30b55e3217451de8.webp','サクラエクスプレス A330-800 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'A321XLR': ['assets/asset-61ce1527b1a6055d.webp','サクラエクスプレス A321XLR ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'A220 CS300XT': ['assets/asset-b4d374c9764d9e65.webp','サクラエクスプレス A220-300 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'E195': ['assets/asset-bbd7c942c1e11f6d.webp','サクラエクスプレス E195 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中'],
+  'E145': ['assets/asset-4634313f33b0de40.webp','サクラエクスプレス E145 ― 白い胴体に桜ピンクの花びらロゴとグラデーション、エンジンにも桜ロゴ、夕景の空港で駐機中']
 };
 /* サクラエクスプレス仕様のコンフィグコード一覧 */
 var SAKURA_CONFIGS = {'90S':1,'9US':1,'80S':1,'XIS':1,'XDS':1,'3DS':1,'1DS':1};
@@ -9039,39 +9037,39 @@ REGIONS.forEach(function(r){
 });
 
 var OP_LOGOS = {
-  '新聖航空':'assets/f7de11e4f31cf75e.png',
-  'サクラエクスプレス':'assets/87848573a2080e15.png',
-  'スターラックス':'assets/97047bc9ec5df4f5.png',
-  'キャセイパシフィック':'assets/bf0b87a2a6640f5b.png',
-  '中国南方航空':'assets/2f27250432ea3596.png',
-  'マレーシア航空':'assets/8c5c88cdeab91993.png',
-  'カンタス航空':'assets/48169c8fe35f0a98.png',
-  'エールフランス':'assets/344e38397bcfd562.png',
-  'カタール航空':'assets/745ab9131f3db253.png',
-  'エティハド':'assets/209012d790f88679.png',
-  'アラスカ航空':'assets/bae07e0233f01fa4.png',
-  'JAL':'assets/780ed132f5bcb93b.png',
-  'ビーマンバングラデシュ航空':'assets/f93a5944d39a6686.png',
-  'ビーマン・バングラデシュ航空':'assets/f93a5944d39a6686.png',
-  'サウディア':'assets/22b60510ce018417.png',
-  'ハワイアン航空':'assets/90bf9ad327d6fe3d.png',
-  'ニュージーランド航空':'assets/01b48aa1850c1f61.png',
-  'エアロメヒコ':'assets/4dfa023fd73cab8d.png',
-  '海南航空':'assets/573090a69a735678.png',
-  'スカンジナビア航空':'assets/6c77ae43eab238ee.png'
+  '新聖航空':'assets/asset-fb28eb7da7af25df.png',
+  'サクラエクスプレス':'assets/asset-21fbe2f4081979e0.png',
+  'スターラックス':'assets/asset-09b2896f01dbc652.png',
+  'キャセイパシフィック':'assets/asset-6c727bbaa50a9a90.png',
+  '中国南方航空':'assets/asset-c9be8f5b13977c19.png',
+  'マレーシア航空':'assets/asset-ca56c34221250d19.png',
+  'カンタス航空':'assets/asset-71cb5bb1c72ae08a.png',
+  'エールフランス':'assets/asset-6e443f49647d5262.png',
+  'カタール航空':'assets/asset-9125efdfe476fda7.png',
+  'エティハド':'assets/asset-56f4da14092b7d2b.png',
+  'アラスカ航空':'assets/asset-331c621dccc7eda5.png',
+  'JAL':'assets/asset-9600af803acfc03e.png',
+  'ビーマンバングラデシュ航空':'assets/asset-c18b892863f40042.png',
+  'ビーマン・バングラデシュ航空':'assets/asset-c18b892863f40042.png',
+  'サウディア':'assets/asset-abcb45da197c2bde.png',
+  'ハワイアン航空':'assets/asset-91afdc8f01ea0287.png',
+  'ニュージーランド航空':'assets/asset-08270d5158b2294a.png',
+  'エアロメヒコ':'assets/asset-74b143cb578510b8.png',
+  '海南航空':'assets/asset-74d8aa17cef336df.png',
+  'スカンジナビア航空':'assets/asset-e70df082eab18f52.png'
 };
 /* グループ各社：自社マーク（assets/group-*.png）＋社名テキストの横長ロックアップで表示。キーは正式名（航空付き） */
 var GROUP_OPS = {
-  '新聖タイ航空': ['SHINSEI THAI AIRWAYS','assets/e87ba1000e35ddd7.png'],
-  '新聖シンガポール航空': ['SHINSEI SINGAPORE AIRLINES','assets/1d3864e63cfcf9e4.png'],
-  '新聖インド航空': ['SHINSEI INDIA AIRLINES','assets/38b0f47f9bf50d9d.png'],
-  '新聖オマーン航空': ['SHINSEI OMAN AIRLINES','assets/60f514c75a614b2d.png'],
-  '新聖アメリカ航空': ['SHINSEI AMERICA AIRLINES','assets/5eb6c1c52fddfef7.png'],
-  '新聖カナダ航空': ['SHINSEI CANADA AIRLINES','assets/c5f8f40172c6da25.png'],
-  '新聖ポーランド航空': ['SHINSEI POLAND AIRLINES','assets/f124769b19f8ed4e.png'],
-  '新聖ドイツ航空': ['SHINSEI GERMANY AIRLINES','assets/1ca7ebd4d2d1f089.png'],
-  '新聖チリ航空': ['SHINSEI CHILE AIRLINES','assets/4c1c35667e330676.png'],
-  '新聖エチオピア航空': ['SHINSEI ETHIOPIA AIRLINES','assets/fc2aa88c3a502d8e.png']
+  '新聖タイ航空': ['SHINSEI THAI AIRWAYS','assets/asset-24663985279db87a.png'],
+  '新聖シンガポール航空': ['SHINSEI SINGAPORE AIRLINES','assets/asset-96dcc07a4ecacbc6.png'],
+  '新聖インド航空': ['SHINSEI INDIA AIRLINES','assets/asset-b3ff5763184ba39e.png'],
+  '新聖オマーン航空': ['SHINSEI OMAN AIRLINES','assets/asset-07bc7d7b6ec4b047.png'],
+  '新聖アメリカ航空': ['SHINSEI AMERICA AIRLINES','assets/asset-57b1d8d154006e3b.png'],
+  '新聖カナダ航空': ['SHINSEI CANADA AIRLINES','assets/asset-7b95c78e1c57ccc9.png'],
+  '新聖ポーランド航空': ['SHINSEI POLAND AIRLINES','assets/asset-e57c5f6d8e2361c2.png'],
+  '新聖ドイツ航空': ['SHINSEI GERMANY AIRLINES','assets/asset-915c74262973a2a1.png'],
+  '新聖チリ航空': ['SHINSEI CHILE AIRLINES','assets/asset-5001d1bfe40f64fa.png'],
+  '新聖エチオピア航空': ['SHINSEI ETHIOPIA AIRLINES','assets/asset-86120b5bb03afa7c.png']
 };
 /* 運航会社がグループ10社のいずれか（正式名・短縮表記とも）を判定する */
 function isGroupOp(op){
@@ -9721,7 +9719,7 @@ function openShinseiDetail(){
     (f[5] || []).forEach(function(p){ if(p[0] === '新聖航空'){ fleet.push([f[0], p[1]]); fleetTotal += p[1]; } });
   });
   var hubName = net.hub || '';
-  var mark = '<img class="grp-logo" src="assets/943977d1fd589bbd.png" alt="" />';
+  var mark = '<img class="grp-logo" src="assets/asset-f05e69c024dfb2d7.png" alt="" />';
   var h = '<div class="gd-head">' + mark + '<div><h2>' + esc(name) + '</h2><div class="grp-en">' + esc(g[2]) + '</div></div></div>'
     + '<div class="gd-stats"><span>就航<b>' + GROUP_COUNTRIES_STATIC['SS'] + '</b>カ国<b>' + st[0] + '</b>都市</span><span>運航便数<b>' + st[1] + '</b>便／日</span>' + (hubName ? '<span>ハブ<b style="font-size:.95rem">' + esc(hubName) + '</b></span>' : '') + '<span>保有機材<b>' + fleetTotal + '</b>機</span></div>'
     + '<p style="color:var(--ink-dim);font-size:.92rem;margin:16px 0 0">' + esc(g[4]) + '</p>';
@@ -9753,7 +9751,7 @@ function openSsFleet(){
   var regBody = reg.map(function(r){
     return '<tr><td class="f1">' + esc(r.name) + '</td><td class="f2">' + esc(r.date) + '</td><td class="f3">' + esc(r.reg) + '</td><td class="c4">' + esc(r.cfg) + '</td><td class="c5">' + esc(r.note) + '</td></tr>';
   }).join('');
-  var h = '<div class="gd-head"><img class="grp-logo" src="assets/943977d1fd589bbd.png" alt="" /><div><h2>' + esc(name) + ' 機材一覧</h2><div class="grp-en">' + esc(g[2]) + ' ― FLEET LIST</div></div></div>'
+  var h = '<div class="gd-head"><img class="grp-logo" src="assets/asset-f05e69c024dfb2d7.png" alt="" /><div><h2>' + esc(name) + ' 機材一覧</h2><div class="grp-en">' + esc(g[2]) + ' ― FLEET LIST</div></div></div>'
     + '<div class="gd-stats"><span>全<b>' + reg.length + '</b>機</span><span>機材番号順</span></div>'
     + '<p class="rt-hint">表は横にスクロールして全列をご覧いただけます（機材番号列と見出し行は固定されます）。</p>'
     + '<div class="rt-scroll" tabindex="0" role="region" aria-label="新聖航空 機材一覧表"><table class="rt flt"><thead><tr><th class="f1">機材名</th><th class="f2">製造年月</th><th class="f3">機材番号</th><th class="c4">座席配置</th><th class="c5">備考</th></tr></thead><tbody>' + regBody + '</tbody></table></div>'
@@ -9795,7 +9793,7 @@ function openSakuraDetail(){
     (f[5] || []).forEach(function(p){ if(p[0] === 'サクラエクスプレス'){ fleet.push([f[0], p[1]]); fleetTotal += p[1]; } });
   });
   var hubName = '関西';
-  var mark = '<img class="grp-logo" src="assets/4a2c3085b5053033.png" alt="" />';
+  var mark = '<img class="grp-logo" src="assets/asset-ddac671ea71094b1.png" alt="" />';
   var h = '<div class="gd-head">' + mark + '<div><h2>' + esc(name) + '</h2><div class="grp-en">' + esc(g[2]) + '</div></div></div>'
     + '<div class="gd-stats"><span>就航<b>' + GROUP_COUNTRIES_STATIC['SK'] + '</b>カ国<b>' + st[0] + '</b>都市</span><span>運航便数<b>' + st[1] + '</b>便／日</span><span>ハブ<b style="font-size:.95rem">' + esc(hubName) + '</b></span><span>保有機材<b>' + fleetTotal + '</b>機</span></div>'
     + '<p style="color:var(--ink-dim);font-size:.92rem;margin:16px 0 0">' + esc(g[4]) + '</p>';
@@ -9880,7 +9878,7 @@ function openSkFleet(){
   var regBody = reg.map(function(r){
     return '<tr><td class="f1">' + esc(r.name) + '</td><td class="f2">' + esc(r.date) + '</td><td class="f3">' + esc(r.reg) + '</td><td class="c4">' + esc(r.cfg) + '</td><td class="c5">' + esc(r.note) + '</td></tr>';
   }).join('');
-  var h = '<div class="gd-head"><img class="grp-logo" src="assets/4a2c3085b5053033.png" alt="" /><div><h2>' + esc(name) + ' 機材一覧</h2><div class="grp-en">' + esc(g[2]) + ' ― FLEET LIST</div></div></div>'
+  var h = '<div class="gd-head"><img class="grp-logo" src="assets/asset-ddac671ea71094b1.png" alt="" /><div><h2>' + esc(name) + ' 機材一覧</h2><div class="grp-en">' + esc(g[2]) + ' ― FLEET LIST</div></div></div>'
     + '<div class="gd-stats"><span>全<b>' + reg.length + '</b>機</span><span>機材番号順</span></div>'
     + '<p class="rt-hint">表は横にスクロールして全列をご覧いただけます（機材番号列と見出し行は固定されます）。</p>'
     + '<div class="rt-scroll" tabindex="0" role="region" aria-label="サクラエクスプレス 機材一覧表"><table class="rt flt"><thead><tr><th class="f1">機材名</th><th class="f2">製造年月</th><th class="f3">機材番号</th><th class="c4">座席配置</th><th class="c5">備考</th></tr></thead><tbody>' + regBody + '</tbody></table></div>'
@@ -11125,9 +11123,9 @@ function openRoutes(code){
   document.getElementById('routesBack').textContent = backLabel;
   var gl = GROUP_LOGOS[name];
   var mark = name === 'サクラエクスプレス'
-    ? '<img class="grp-logo" src="assets/4a2c3085b5053033.png" alt="" />'
+    ? '<img class="grp-logo" src="assets/asset-ddac671ea71094b1.png" alt="" />'
     : (name === '新聖航空'
-      ? '<img class="grp-logo" src="assets/943977d1fd589bbd.png" alt="" />'
+      ? '<img class="grp-logo" src="assets/asset-f05e69c024dfb2d7.png" alt="" />'
       : (gl ? '<img class="grp-logo grp-logo-img" src="' + gl[0] + '" alt="" />' : ''));
   var body = rows.map(function(r){
     return '<tr><td class="fn" data-label="便名">' + esc(r.fn) + '</td>'
