@@ -75,7 +75,7 @@ section.blk{padding:72px clamp(26px,5vw,52px) 8px}
 .intro-txt h3{font-size:1.25rem;letter-spacing:.18em;margin:0 0 14px;color:var(--gold-hi);font-weight:600}
 .intro-txt p{color:var(--ink-dim);font-size:.95rem;margin:0 0 14px}
 /* class cards */
-.class-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.class-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
 .class-card{border:1px solid var(--line-soft);background:linear-gradient(180deg,var(--navy2),var(--navy));padding:26px 20px 22px;text-align:center}
 .class-card .pri{font-family:var(--serif-en);letter-spacing:.3em;font-size:.66rem;color:var(--ink-faint)}
 .class-card h3{font-family:var(--serif-en);letter-spacing:.18em;font-weight:400;font-size:1.28rem;margin:10px 0 2px;color:var(--gold-hi)}
@@ -84,6 +84,17 @@ section.blk{padding:72px clamp(26px,5vw,52px) 8px}
 .class-card.royal{border-color:var(--gold);background:linear-gradient(180deg,#14264e,var(--navy))}
 .class-card.silver h3{color:var(--silver)}
 .class-card.sky h3{color:#a9bde4}
+/* hub facilities: lounges & security lanes per airport */
+.hub-fac{margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft);text-align:left}
+.hub-fac h4{margin:16px 0 4px;font-size:.78rem;letter-spacing:.22em;color:var(--gold);font-weight:600}
+.hub-fac h4:first-child{margin-top:0}
+.hub-fac h4 span{font-family:var(--serif-en);letter-spacing:.18em;font-size:.64rem;color:var(--ink-faint);margin-left:9px}
+.hub-fac ul{list-style:none;margin:0;padding:0}
+.hub-fac li+li{border-top:1px solid rgba(201,164,92,.12)}
+.hub-fac-link{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:7px 2px;background:none;border:0;color:var(--ink);font-family:var(--serif-en);font-size:.78rem;letter-spacing:.12em;line-height:1.45;text-align:left;cursor:pointer}
+.hub-fac-link small{font-family:var(--serif-jp);font-size:.68rem;letter-spacing:.08em;color:var(--gold-hi);white-space:nowrap}
+.hub-fac-link:hover{color:var(--gold-hi)}
+.hub-fac-link:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .gal figure{margin:0}
@@ -613,6 +624,8 @@ table.rt.flt.wn th.c5,table.rt.flt.wn td.c5{width:280px}
 .news-body p{margin:0 0 14px;color:var(--ink-dim);font-size:.92rem;line-height:1.95}
 .news-body p:last-child{margin-bottom:0}
 .news-body p.nh{color:var(--ink);font-weight:700;margin-top:22px;letter-spacing:.04em}
+.news-body figure{margin:20px 0 6px}
+.news-body figure img{display:block;width:100%;height:auto;border:1px solid var(--line-soft)}
 .news-row{display:flex;gap:16px;align-items:baseline;width:100%;background:none;border:0;border-bottom:1px solid var(--line-soft);padding:15px 6px;cursor:pointer;text-align:left;font-family:var(--serif-jp);color:var(--ink);flex-wrap:wrap}
 .news-row .news-title{color:var(--ink-dim);font-size:.92rem;flex:1;min-width:220px;line-height:1.6}
 .news-row:hover .news-title{color:var(--gold-hi)}
@@ -963,6 +976,54 @@ button.svc-class-card:focus-visible{outline:2px solid var(--gold-hi);outline-off
 .svc-class-card .sc-jp{display:block;color:var(--ink-dim);font-size:.85rem;letter-spacing:.2em}
 .svc-class-card .sc-desc{display:block;color:var(--ink-faint);font-size:.82rem;line-height:1.75;margin:12px 0 20px;text-align:left}
 .svc-class-card .sc-go{display:block;margin-top:auto;color:var(--gold-hi);font-size:.84rem;font-weight:700;letter-spacing:.12em}
+/* class logos (transparent PNG, light version for the navy site) */
+.svc-class-card .sc-logo{display:flex;align-items:center;justify-content:center;height:58px;margin:12px 0 4px}
+.svc-class-card .sc-logo img{max-width:100%;max-height:58px;width:auto;height:auto;object-fit:contain}
+.xm-hero h2.class-logo-h{margin-top:18px}
+.xm-hero img.class-logo{display:block;width:min(430px,80vw);height:auto;min-height:0;margin:0 auto;object-fit:contain;filter:drop-shadow(0 2px 12px rgba(0,0,0,.5))}
+.xm-hero img.class-logo.wide{width:min(620px,90vw)}
+/* class logos across the site: light version on navy/photo, navy version on ivory plates */
+.cl-suffix{display:block;font-family:var(--serif-en);letter-spacing:.42em;text-indent:.42em;font-size:clamp(.78rem,2.4vw,1rem);color:var(--gold-hi);margin-top:16px}
+.svc-class-hero h2.class-logo-h{margin-top:18px}
+.svc-class-hero img.class-logo{display:block;width:min(430px,80vw);height:auto;margin:0 auto;object-fit:contain}
+.svc-class-hero img.class-logo.wide{width:min(620px,90vw)}
+.svc-class-hero .cl-hero-lab{margin-top:24px;font-size:.72rem;letter-spacing:.34em;text-indent:.34em;color:var(--gold)}
+.svc-class-hero img.cl-hero-logo{display:block;height:46px;width:auto;max-width:min(350px,82vw);object-fit:contain;margin:10px auto 0}
+.xm-sec-head h3.class-logo-h{margin-top:12px}
+.xm-sec-head img.class-logo{display:block;height:54px;width:auto;max-width:min(420px,84vw);object-fit:contain}
+.xm-sec-head img.class-logo.wide{max-width:min(560px,90vw)}
+.xm-sec-head .cl-suffix{margin-top:12px;font-size:.8rem}
+.svc-class-head img.class-logo{display:block;height:54px;width:auto;max-width:min(410px,84vw);object-fit:contain;margin:0 auto}
+.svc-class-head img.class-logo.wide{max-width:min(550px,90vw)}
+.svc-gate .sg-logo{display:flex;align-items:center;justify-content:center;height:78px;background:linear-gradient(180deg,#f8f3e8,#eee3cb);border-bottom:1px solid var(--line);padding:12px 22px}
+.svc-gate .sg-logo img{width:auto;height:auto;aspect-ratio:auto;max-width:100%;max-height:54px;object-fit:contain;border-bottom:0}
+.cl-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 38px;margin:30px auto 0;max-width:880px}
+.cl-strip .cl-strip-lab{width:100%;text-align:center;font-size:.78rem;letter-spacing:.3em;text-indent:.3em;color:var(--gold)}
+.cl-strip img{height:40px;width:auto;max-width:230px;object-fit:contain}
+.cl-strip img.wide{max-width:310px}
+.cl-strip.plate{background:linear-gradient(180deg,#f8f3e8,#eee3cb);border:1px solid var(--line);padding:22px 28px 28px}
+.cl-strip.plate .cl-strip-lab{color:#8a6d2f}
+.cl-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin:14px 0 4px}
+.cl-row img{height:34px;width:auto;max-width:205px;object-fit:contain}
+.cl-row img.wide{max-width:285px}
+.cl-row.sm img{height:26px;max-width:160px}
+.cl-row.sm img.wide{max-width:225px}
+.xm-card .xc-logo{display:block;height:36px;width:auto;max-width:235px;object-fit:contain}
+.xm-card .xc-logo.wide{max-width:100%}
+.svc-blk h4 img.cl-inline{display:block;height:46px;width:auto;max-width:min(350px,82vw);object-fit:contain;margin-bottom:8px}
+.svc-blk h4 img.cl-inline.wide{max-width:min(470px,88vw)}
+.anniv-gt h4 .cl-row{margin:0}
+.special-livery-entry img.sle-logo{margin-left:auto;height:42px;width:auto;max-width:215px;object-fit:contain;flex:none}
+.dl-cat img.class-logo{height:34px;width:auto;max-width:185px;object-fit:contain;margin-bottom:6px}
+.dl-cat img.class-logo.wide{max-width:205px}
+.dl-cat .cl-stack{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
+.bstep img.bstep-logo{display:block;width:min(128px,100%);height:auto;object-fit:contain;margin:8px auto 2px}
+@media(max-width:640px){
+  .special-livery-entry img.sle-logo{margin-left:0;height:36px}
+  .cl-strip{gap:14px 24px;padding-left:16px;padding-right:16px}
+  .cl-strip img{height:32px;max-width:170px}
+  .cl-strip img.wide{max-width:250px}
+}
 /* cabin class drink lists */
 .drink-list{max-width:780px;margin:22px auto 0;border:1px solid var(--line-soft);background:var(--navy2)}
 .dl-row{display:grid;grid-template-columns:210px 1fr;gap:8px 26px;padding:16px 22px;border-bottom:1px solid rgba(201,164,92,.12)}
@@ -1376,7 +1437,7 @@ table.bl-table td{color:var(--ink-dim)}
   <section class="blk wrap" style="padding-top:36px">
     <button type="button" class="svc-back" data-open-view="home">← トップに戻る</button>
     <div class="sec-head"><div class="en">Our Hubs</div><h2>ハブ空港</h2>
-      <p>新聖航空のネットワークは、成田をメインハブ、羽田を第2の柱とする「東京デュアルハブ」を中心に、全国5つの地方拠点で支えられています。</p>
+      <p>新聖航空のネットワークは、成田をメインハブ、羽田を第2の柱とする「東京デュアルハブ」を中心に、全国5つの地方拠点で支えられています。各空港のカードでは、ご利用いただけるラウンジと保安検査レーンをご案内します。各項目から、対象空港一覧をご覧いただけます。</p>
     </div>
     <figure class="hub-map" style="margin-left:auto;margin-right:auto">
       <div class="hub-map-head"><span class="hub-map-en">Hub Network — Japan</span><span class="hub-map-note">東京デュアルハブと全国5拠点</span></div>
@@ -1421,13 +1482,102 @@ table.bl-table td{color:var(--ink-dim)}
       </figcaption>
     </figure>
     <div class="class-grid">
-      <div class="class-card royal"><div class="pri">Main Hub</div><h3>NARITA</h3><div class="jp">成田空港 ― メインハブ</div><p>グループ最大の拠点。長距離国際線の中心として、世界の主要都市と日本を結びます。</p></div>
-      <div class="class-card"><div class="pri">Second Pillar</div><h3>HANEDA</h3><div class="jp">羽田空港 ― 第2の柱</div><p>成田と並ぶ東京のもうひとつの柱。都心に近い立地を生かし、近距離国際線と高頻度路線を担う、東京デュアルハブの一翼です。</p></div>
-      <div class="class-card"><div class="pri">Regional Base</div><h3>KANSAI</h3><div class="jp">関西空港 ― 地方拠点</div><p>西日本の拠点。欧州・アジア各地への路線を運航し、関西と世界を結びます。</p></div>
-      <div class="class-card"><div class="pri">Regional Base</div><h3>CHUBU</h3><div class="jp">中部空港 ― 地方拠点</div><p>中日本の拠点。アジアを中心に、地域と世界を結びます。</p></div>
-      <div class="class-card"><div class="pri">Regional Base</div><h3>FUKUOKA</h3><div class="jp">福岡空港 ― 地方拠点</div><p>九州の拠点。アジア近距離路線を中心に運航し、九州の玄関口を担います。</p></div>
-      <div class="class-card"><div class="pri">Regional Base</div><h3>NAHA</h3><div class="jp">那覇空港 ― 地方拠点</div><p>南西諸島の拠点。沖縄・離島と本土、アジアを結びます。</p></div>
-      <div class="class-card"><div class="pri">Regional Base</div><h3>CHITOSE</h3><div class="jp">新千歳空港 ― 地方拠点</div><p>北海道の拠点。北海道と国内外の都市を結びます。</p></div>
+      <div class="class-card royal"><div class="pri">Main Hub</div><h3>NARITA</h3><div class="jp">成田空港 ― メインハブ</div><p>グループ最大の拠点。長距離国際線の中心として、世界の主要都市と日本を結びます。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-royal-airports" aria-label="ロイヤルサロン 対象空港一覧を開く"><span>ROYAL SALON</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-first-airports" aria-label="ファーストラウンジ 対象空港一覧を開く"><span>FIRST LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-astra-airports" aria-label="アストララウンジ 対象空港一覧を開く"><span>ASTRA LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-royal" aria-label="プライベートレーン 対象空港一覧を開く"><span>PRIVATE SECURITY LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファストレーン 対象空港一覧を開く"><span>FAST LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Second Pillar</div><h3>HANEDA</h3><div class="jp">羽田空港 ― 第2の柱</div><p>成田と並ぶ東京のもうひとつの柱。都心に近い立地を生かし、近距離国際線と高頻度路線を担う、東京デュアルハブの一翼です。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-first-airports" aria-label="ファーストラウンジ 対象空港一覧を開く"><span>FIRST LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファストレーン 対象空港一覧を開く"><span>FAST LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Regional Base</div><h3>KANSAI</h3><div class="jp">関西空港 ― 地方拠点</div><p>西日本の拠点。欧州・アジア各地への路線を運航し、関西と世界を結びます。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-royal-airports" aria-label="ロイヤルサロン 対象空港一覧を開く"><span>ROYAL SALON</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-first-airports" aria-label="ファーストラウンジ 対象空港一覧を開く"><span>FIRST LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-astra-airports" aria-label="アストララウンジ 対象空港一覧を開く"><span>ASTRA LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-royal" aria-label="プライベートレーン 対象空港一覧を開く"><span>PRIVATE SECURITY LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファストレーン 対象空港一覧を開く"><span>FAST LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Regional Base</div><h3>CHUBU</h3><div class="jp">中部空港 ― 地方拠点</div><p>中日本の拠点。アジアを中心に、地域と世界を結びます。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Regional Base</div><h3>FUKUOKA</h3><div class="jp">福岡空港 ― 地方拠点</div><p>九州の拠点。アジア近距離路線を中心に運航し、九州の玄関口を担います。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-first-airports" aria-label="ファーストラウンジ 対象空港一覧を開く"><span>FIRST LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファストレーン 対象空港一覧を開く"><span>FAST LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Regional Base</div><h3>NAHA</h3><div class="jp">那覇空港 ― 地方拠点</div><p>南西諸島の拠点。沖縄・離島と本土、アジアを結びます。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="class-card"><div class="pri">Regional Base</div><h3>CHITOSE</h3><div class="jp">新千歳空港 ― 地方拠点</div><p>北海道の拠点。北海道と国内外の都市を結びます。</p>
+        <div class="hub-fac">
+          <h4>ラウンジ<span>LOUNGES</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-first-airports" aria-label="ファーストラウンジ 対象空港一覧を開く"><span>FIRST LOUNGE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-lounge-business-airports" aria-label="ビジネスラウンジ 対象空港一覧を開く"><span>BUSINESS LOUNGE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+          <h4>保安検査<span>SECURITY</span></h4>
+          <ul>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファストレーン 対象空港一覧を開く"><span>FAST LANE</span><small>対象空港一覧 →</small></button></li>
+            <li><button type="button" class="hub-fac-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスレーン 対象空港一覧を開く"><span>BUSINESS LANE</span><small>対象空港一覧 →</small></button></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1938,12 +2088,14 @@ table.bl-table td{color:var(--ink-dim)}
         <div class="news-body">
           <p>平素より新聖航空をご利用いただき、誠にありがとうございます。</p>
           <p>このたび新聖航空は、ブラックサンダーとのコラボレーションにより、限定コレクション「BLACK THUNDER × SHINSEI AIRLINES NAVY &amp; GOLD COLLECTION」をお届けいたします。新聖航空のブランドカラーであるネイビーとゴールドをモチーフに、ブラックサンダーらしいザクザクとした食感と、新聖航空らしい上質感をあわせた、空の旅のための特別な一品です。</p>
+          <figure><img src="assets/black-thunder-navy-gold.webp" alt="ブラックサンダー NAVYとGOLDの個包装2種と、左がネイビー・右がゴールドの専用外箱" loading="lazy" /></figure>
           <p class="nh">■NAVY — バタフライピーアールグレイ＆バニラ</p>
           <p>バタフライピーでネイビーをイメージした青色を表現し、アールグレイのベルガモットの香りが華やかに広がるチョコレートで、濃厚なバニラクリームを包みました。紅茶クランチとココアビスケットの食感が重なる、上品で大人っぽい、ロイヤルな印象のフレーバーです。</p>
           <p class="nh">■GOLD — プレミアムプリン＆カラメル</p>
           <p>ゴールドをイメージした黄金色の、卵とミルクのコクを感じるプリン風味チョコレートに、ほろ苦いカラメル風味のフィリングをあわせました。バタークッキーとカスタードクランチの食感とともに、カスタードの甘さとカラメルのほろ苦さをお楽しみいただける、贅沢で親しみやすい王道のプリン味です。</p>
           <p class="nh">■ご提供について</p>
           <p>2027年2月1日より、NAVYとGOLDを1個ずつ専用の外箱に収めて、機内とラウンジでご提供いたします。機内ではプレミアムエコノミークラス以上のお客様へお届けする、機内・ラウンジ限定の非売品です。ネイビーとゴールド、それぞれのカラーをまとったパッケージには、BLACK THUNDERとSHINSEI AIRLINESのダブルロゴをあしらいました。</p>
+          <div class="cl-strip plate"><div class="cl-strip-lab">ご提供クラス ― プレミアムエコノミークラス以上</div><img src="assets/class-logo-royal.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /></div>
           <p>※機内搭載量に限りがあるため、ご希望に添えない場合がございます。あらかじめご了承ください。</p>
           <p>気品と華やかさのNAVY、贅沢と幸福感のGOLD。2つの味わいを、ぜひ空の上でお楽しみください。これからのコラボレーションの展開も、どうぞお楽しみに。</p>
         </div>
@@ -2386,27 +2538,27 @@ table.bl-table td{color:var(--ink-dim)}
       <div class="xm-card-grid">
         <article class="xm-card">
           <img src="assets/xmasmenu-eco-main.jpg" alt="エコノミークラスのクリスマスメニュー、メイン「ローストチキン クリスマス仕立て」" loading="lazy" />
-          <div class="xc-in"><div class="xc-cls">Economy Class</div><h4>Christmas Special Meal</h4>
+          <div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></div><h4>Christmas Special Meal</h4>
           <p>クリスマスらしい彩り豊かなメインディッシュと、季節限定デザートをご用意。いつもの空の旅に、特別なひとときを添えます。</p></div>
         </article>
         <article class="xm-card">
           <img src="assets/xmasmenu-pe-main.jpg" alt="プレミアムエコノミークラスのクリスマスメニュー、メイン「七面鳥のロースト クランベリーソース添え」" loading="lazy" />
-          <div class="xc-in"><div class="xc-cls">Premium Economy Class</div><h4>Festive Gourmet Selection</h4>
+          <div class="xc-in"><div class="xc-cls"><img class="xc-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /></div><h4>Festive Gourmet Selection</h4>
           <p>厳選した食材を使用した、ワンランク上のクリスマスメニュー。前菜からデザートまで、季節の味わいをお楽しみいただけます。</p></div>
         </article>
         <article class="xm-card">
           <img src="assets/xmasmenu-business-main.jpg" alt="ビジネスクラスのクリスマスディナーコース、メイン「七面鳥のロースト クランベリーソース」" loading="lazy" />
-          <div class="xc-in"><div class="xc-cls">Business Class</div><h4>Christmas Gourmet Course</h4>
+          <div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></div><h4>Christmas Gourmet Course</h4>
           <p>シェフが監修するクリスマス限定コース料理。前菜、メインディッシュ、デザートまで、上質な食材と美しい盛り付けでおもてなしします。</p></div>
         </article>
         <article class="xm-card">
           <img src="assets/xmasmenu-first-main.jpg" alt="ファーストクラスのクリスマスディナーコース、メイン「シャラン鴨のロースト」" loading="lazy" />
-          <div class="xc-in"><div class="xc-cls">First Class</div><h4>Christmas Prestige Dining</h4>
+          <div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /></div><h4>Christmas Prestige Dining</h4>
           <p>帆立のカルパッチョからシャラン鴨のロースト、シチリア産ピスタチオのオペラまで。華やかさと洗練された味わいを追求したクリスマスディナーをご提供します。</p></div>
         </article>
         <article class="xm-card royal">
           <img src="assets/xmasmenu-royal-main.jpg" alt="ロイヤルクラスのクリスマスディナーコース、メイン「神戸牛フィレのロッシーニ」" loading="lazy" />
-          <div class="xc-in"><div class="xc-cls ex">The Ultimate Experience ― Royal Class</div><h4>The Royal Christmas Experience</h4>
+          <div class="xc-in"><div class="xc-cls ex">The Ultimate Experience<img class="xc-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" style="margin-top:8px" /></div><h4>The Royal Christmas Experience</h4>
           <p>新聖航空が誇る最高峰のおもてなし。専属シェフ監修によるロイヤルクラス限定の特別フルコースを提供。希少食材を使用した料理、特別なウェルカムドリンク、クリスマス限定のオリジナルデザートなど、忘れられない食体験を演出します。</p></div>
         </article>
       </div>
@@ -2489,15 +2641,15 @@ table.bl-table td{color:var(--ink-dim)}
       </div>
       <h4 class="xm-h4">クラス別クリスマスギフト</h4>
       <div class="xm-card-grid">
-        <article class="xm-card"><img src="assets/xmas-gift-economy.jpg" alt="GODIVAのロゴが入った紺と金の限定チョコレートボックスと詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Economy Class</div><h4>Christmas Chocolate Gift</h4>
+        <article class="xm-card"><img src="assets/xmas-gift-economy.jpg" alt="GODIVAのロゴが入った紺と金の限定チョコレートボックスと詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></div><h4>Christmas Chocolate Gift</h4>
           <p>新聖グループオリジナルパッケージの限定チョコレート。気軽に楽しめるクリスマス。幸運な方には特別な追加ギフトが入っています。</p></div></article>
-        <article class="xm-card"><img src="assets/xmas-gift-premium.jpg" alt="Sprüngliのロゴが入ったグリーンのギフト缶と焼き菓子の詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Premium Economy Class</div><h4>Christmas Sweets Collection</h4>
+        <article class="xm-card"><img src="assets/xmas-gift-premium.jpg" alt="Sprüngliのロゴが入ったグリーンのギフト缶と焼き菓子の詰め合わせ" loading="lazy" /><div class="xc-in"><div class="xc-cls"><img class="xc-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /></div><h4>Christmas Sweets Collection</h4>
           <p>チョコレートや焼き菓子を詰め合わせた、特別仕様のスイーツギフト。</p></div></article>
-        <article class="xm-card"><img src="assets/xmas-gift-rimowa.jpg" alt="RIMOWAのロゴが入ったアルミニウムスーツケース、バニティケースとレザーのラゲージタグ" loading="lazy" /><div class="xc-in"><div class="xc-cls">Business Class</div><h4>RIMOWA Collaboration Gift</h4>
+        <article class="xm-card"><img src="assets/xmas-gift-rimowa.jpg" alt="RIMOWAのロゴが入ったアルミニウムスーツケース、バニティケースとレザーのラゲージタグ" loading="lazy" /><div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></div><h4>RIMOWA Collaboration Gift</h4>
           <p>RIMOWAとのコラボレーションで生まれた限定トラベルギフト。アイコニックなアルミニウムケースとラゲージタグを組み合わせました。</p></div></article>
-        <article class="xm-card"><img src="assets/xmas-gift-business.jpg" alt="赤いリボンのギフトボックスとレザーのトラベルアクセサリー" loading="lazy" /><div class="xc-in"><div class="xc-cls">First Class</div><h4>Prestige Christmas Collection</h4>
+        <article class="xm-card"><img src="assets/xmas-gift-business.jpg" alt="赤いリボンのギフトボックスとレザーのトラベルアクセサリー" loading="lazy" /><div class="xc-in"><div class="xc-cls"><img class="xc-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /></div><h4>Prestige Christmas Collection</h4>
           <p>厳選された上質なアイテムを揃えた、ファーストクラス限定の特別なコレクション。</p></div></article>
-        <article class="xm-card royal"><img src="assets/xmas-gift-royal.jpg" alt="紺と金の高級ギフトボックス（香水・金のペン・キャンドル）とシャンパン、金箔のチョコレート" loading="lazy" /><div class="xc-in"><div class="xc-cls ex">Exclusive ― Royal Class</div><h4>Royal Christmas Signature Gift</h4>
+        <article class="xm-card royal"><img src="assets/xmas-gift-royal.jpg" alt="紺と金の高級ギフトボックス（香水・金のペン・キャンドル）とシャンパン、金箔のチョコレート" loading="lazy" /><div class="xc-in"><div class="xc-cls ex">Exclusive<img class="xc-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" style="margin-top:8px" /></div><h4>Royal Christmas Signature Gift</h4>
           <p>ロイヤルクラスのお客様だけにご用意する特別な記念品。高級トラベルアクセサリーや限定仕様のオリジナルアイテムなど、新聖航空の最高峰のおもてなしを形にしたギフトをお届けします。</p></div></article>
       </div>
       <h4 class="xm-h4">グループ共通・限定コレクション</h4>
@@ -2773,7 +2925,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="xcm-royal">
       <div class="xm-sec-head">
         <div class="xm-no">01</div>
-        <h3>ROYAL CLASS</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /></h3>
         <div class="xm-sub-en">Royal Class ― Christmas Dinner Course</div>
         <div class="xm-catch">ロイヤルクラス ― クリスマスディナーコース</div>
       </div>
@@ -2820,7 +2972,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="xcm-first">
       <div class="xm-sec-head">
         <div class="xm-no">02</div>
-        <h3>FIRST CLASS</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /></h3>
         <div class="xm-sub-en">First Class ― Christmas Dinner Course</div>
         <div class="xm-catch">ファーストクラス ― クリスマスディナーコース</div>
       </div>
@@ -2860,7 +3012,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="xcm-business">
       <div class="xm-sec-head">
         <div class="xm-no">03</div>
-        <h3>BUSINESS CLASS</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></h3>
         <div class="xm-sub-en">Business Class ― Christmas Dinner Course</div>
         <div class="xm-catch">ビジネスクラス ― クリスマスディナーコース</div>
       </div>
@@ -2900,7 +3052,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="xcm-premium">
       <div class="xm-sec-head">
         <div class="xm-no">04</div>
-        <h3>PREMIUM ECONOMY</h3>
+        <h3 class="class-logo-h"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /></h3>
         <div class="xm-sub-en">Premium Economy ― Christmas Menu</div>
         <div class="xm-catch">プレミアムエコノミー ― メイン＋副菜＋デザート</div>
       </div>
@@ -2947,7 +3099,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="xcm-economy">
       <div class="xm-sec-head">
         <div class="xm-no">05</div>
-        <h3>ECONOMY</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></h3>
         <div class="xm-sub-en">Economy ― Christmas Menu</div>
         <div class="xm-catch">エコノミー ― メイン＋副菜＋デザート</div>
       </div>
@@ -3830,22 +3982,22 @@ table.bl-table td{color:var(--ink-dim)}
           <img src="assets/anniv10-nonalc.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic Signature Drink</div><h4>NON-ALCOHOLIC SIGNATURE DRINK</h4>
           <p>バタフライピーをベースにした、深いロイヤルパープルのオリジナルドリンク。レモン果汁を加えることで色が変化する、10周年を象徴する特別な一杯です。</p>
-          <p style="margin-top:8px">全クラスのお客様にご提供いたします。</p></div>
+          <p style="margin-top:8px">全クラスのお客様にご提供いたします。</p><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span></div>
         </article>
         <article class="xm-card royal">
           <img src="assets/anniv10-alc.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls ex">Alcoholic Signature Drink</div><h4>ALCOHOLIC SIGNATURE DRINK</h4>
           <p>鮮やかなブルーを基調に、金箔を散りばめた10周年限定のオリジナルアルコールドリンクです。</p>
-          <p style="margin-top:8px">ロイヤルクラス・ファーストクラス・ビジネスクラスのお客様にご提供いたします。</p></div>
+          <p style="margin-top:8px">ロイヤルクラス・ファーストクラス・ビジネスクラスのお客様にご提供いたします。</p><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></span></div>
         </article>
       </div>
       <h4 class="xm-h4">10周年記念スナック</h4>
       <div class="anniv-gt">
-        <h4>ロイヤルクラス・ファーストクラス・ビジネスクラス</h4>
+        <h4><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></span></h4>
         <p>日本各地の地域素材を取り入れた、季節ごとに内容が変わる半生菓子をご用意いたします。</p>
       </div>
       <div class="anniv-gt">
-        <h4>プレミアムエコノミークラス・エコノミークラス</h4>
+        <h4><span class="cl-row sm"><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span></h4>
         <p>バタークリームを挟んだ、個包装の特製どら焼きをご提供いたします。</p>
       </div>
       <button type="button" class="svc-open" data-svc-drinks-open>ご搭乗案内（ドリンク＆スナック）の詳細はこちら →</button>
@@ -4573,7 +4725,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sg-in">
           <span class="sg-en">Service by Cabin Class</span>
           <span class="sg-title">キャビン別サービス</span>
-          <span class="sg-desc">ロイヤルクラスからエコノミークラスまで、ご搭乗のクラスごとに、座席やお食事、おもてなしをご案内します。</span>
+          <span class="sg-desc">ロイヤルクラスからエコノミークラスまで、ご搭乗のクラスごとに、座席やお食事、おもてなしをご案内します。</span><span class="cl-row sm" style="margin:2px 0 14px"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span>
           <span class="sg-go">クラスを選ぶ →</span>
         </span>
       </button>
@@ -4582,7 +4734,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sg-in">
           <span class="sg-en">In-Flight Meals</span>
           <span class="sg-title">機内食</span>
-          <span class="sg-desc">ロイヤルクラスからエコノミークラスまで、各クラスのメニュー表と、WORLD À LA CARTE、季節のお食事、特別食をご案内します。</span>
+          <span class="sg-desc">ロイヤルクラスからエコノミークラスまで、各クラスのメニュー表と、WORLD À LA CARTE、季節のお食事、特別食をご案内します。</span><span class="cl-row sm" style="margin:2px 0 14px"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span>
           <span class="sg-go">詳細を見る →</span>
         </span>
       </button>
@@ -4661,7 +4813,7 @@ table.bl-table td{color:var(--ink-dim)}
         <p>ご搭乗のクラスに合わせて、チェックインの場所をご案内します。</p>
       </div>
       <div class="svc-blk">
-        <h4 class="en">ROYAL CLASS <span style="font-family:var(--serif-jp);font-size:.86rem;letter-spacing:.14em">― ロイヤルクラス</span></h4>
+        <h4><img class="cl-inline" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><span style="font-family:var(--serif-jp);font-size:.86rem;letter-spacing:.14em;color:var(--ink-dim)">ロイヤルクラス</span></h4>
         <p>ロイヤルクラス就航地の全17空港に、専用チェックイン施設をご用意しています。すべての空港で専用車がご自宅やホテルへお迎えにあがり、空港の専用施設へご案内します。</p>
         <img class="bl-photo" src="assets/lounge-royal-cars.webp" alt="夕景の空港ターミナル前に並ぶサムライブルーの専用車2台。左にRolls-Royce Phantom Extended、右にMercedes-Benz V-Class KLASSEN VIP、奥に新聖航空の機体" loading="lazy" width="2048" height="1152" style="width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;border:1px solid var(--line-soft);margin:16px 0 4px">
         <ul class="anniv-list">
@@ -4671,7 +4823,7 @@ table.bl-table td{color:var(--ink-dim)}
         </ul>
       </div>
       <div class="svc-blk">
-        <h4 class="en">FIRST CLASS <span style="font-family:var(--serif-jp);font-size:.86rem;letter-spacing:.14em">― ファーストクラス</span></h4>
+        <h4><img class="cl-inline" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><span style="font-family:var(--serif-jp);font-size:.86rem;letter-spacing:.14em;color:var(--ink-dim)">ファーストクラス</span></h4>
         <p>新聖グループのハブ空港と主要拠点では、常設のFIRST専用デスクエリアでお迎えします。ハブ空港では、あわせてASTRAカウンターも常設しています。</p>
         <ul class="anniv-list">
           <li><b>常設のFIRST専用デスクエリア</b> ― ハブ13空港（成田、羽田、関西、バンコク、シンガポール、デリー、マスカット、ダラス、トロント、フランクフルト、ワルシャワ、サンティアゴ、アディスアベバ）と、ロサンゼルス、ニューヨークJFK、バンクーバー、ムンバイ。ハブ空港ではASTRAカウンターも常設しています</li>
@@ -4679,7 +4831,7 @@ table.bl-table td{color:var(--ink-dim)}
         </ul>
       </div>
       <div class="svc-blk">
-        <h4 class="en">BUSINESS / PREMIUM ECONOMY / ECONOMY</h4>
+        <h4><span class="cl-row" style="margin:0 0 6px"><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span></h4>
         <p>3クラス共通のチェックインエリアに、クラスごとの受付列をご用意しています。ビジネス、プレミアムエコノミー、エコノミーの順に、優先してご案内します。</p>
         <ul class="anniv-list">
           <li><b>BUSINESS CLASS</b> ― 専用列で、優先してご案内します</li>
@@ -4696,10 +4848,10 @@ table.bl-table td{color:var(--ink-dim)}
         <p>ご搭乗のクラスに合わせて、保安検査のレーンへご案内します。</p>
       </div>
       <div class="drink-list" style="margin-top:0">
-        <div class="dl-row"><div class="dl-cat">ROYAL CLASS<small>ロイヤルクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">PRIVATE SECURITY LANE</b><br>専用施設内のプライベートレーンで、ゆったりと保安検査をお受けいただけます。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-royal" aria-label="ロイヤルクラス プライベートレーン対象空港一覧を開く">対象空港一覧（全17空港）→</button></div></div>
-        <div class="dl-row"><div class="dl-cat">FIRST CLASS<small>ファーストクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">FAST LANE</b><br>ファストレーンを備えた空港では、優先保安検査をご利用いただけます。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファーストクラス ファストレーン対象空港一覧を開く">対象空港一覧（全51空港）→</button></div></div>
-        <div class="dl-row"><div class="dl-cat">BUSINESS CLASS<small>ビジネスクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">BUSINESS LANE</b><br>ビジネスレーンを備えた空港では、そちらへご案内します。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスクラス ビジネスレーン対象空港一覧を開く">対象空港一覧（全91空港）→</button></div></div>
-        <div class="dl-row"><div class="dl-cat">PREMIUM ECONOMY / ECONOMY<small>プレミアムエコノミー・エコノミー</small></div><div class="dl-desc">空港の一般レーンで保安検査をお受けいただきます。</div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><small>ロイヤルクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">PRIVATE SECURITY LANE</b><br>専用施設内のプライベートレーンで、ゆったりと保安検査をお受けいただけます。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-royal" aria-label="ロイヤルクラス プライベートレーン対象空港一覧を開く">対象空港一覧（全17空港）→</button></div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><small>ファーストクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">FAST LANE</b><br>ファストレーンを備えた空港では、優先保安検査をご利用いただけます。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-first" aria-label="ファーストクラス ファストレーン対象空港一覧を開く">対象空港一覧（全51空港）→</button></div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><small>ビジネスクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">BUSINESS LANE</b><br>ビジネスレーンを備えた空港では、そちらへご案内します。<br><button type="button" class="sec-list-link" data-open-view="service-security-airports" data-sec-jump="sec-business" aria-label="ビジネスクラス ビジネスレーン対象空港一覧を開く">対象空港一覧（全91空港）→</button></div></div>
+        <div class="dl-row"><div class="dl-cat"><span class="cl-stack"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span><small>プレミアムエコノミー・エコノミー</small></div><div class="dl-desc">空港の一般レーンで保安検査をお受けいただきます。</div></div>
       </div>
     </div>
 
@@ -4822,7 +4974,7 @@ table.bl-table td{color:var(--ink-dim)}
     </div>
     <div class="svc-class-sec sec-sec" id="sec-royal">
       <div class="svc-class-head">
-        <div class="en">Royal Class</div>
+        <img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" />
         <h3>ロイヤルクラス ― 全17空港</h3>
         <p><b style="color:var(--gold-hi);letter-spacing:.08em">PRIVATE SECURITY LANE</b><br>専用施設内のプライベートレーンで、ゆったりと保安検査をお受けいただけます。</p>
       </div>
@@ -4847,7 +4999,7 @@ table.bl-table td{color:var(--ink-dim)}
     </div>
     <div class="svc-class-sec sec-sec" id="sec-first">
       <div class="svc-class-head">
-        <div class="en">First Class</div>
+        <img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" />
         <h3>ファーストクラス ― 全51空港</h3>
         <p><b style="color:var(--gold-hi);letter-spacing:.08em">FAST LANE</b><br>ファストレーンで、優先保安検査をご利用いただけます。</p>
       </div>
@@ -4879,7 +5031,7 @@ table.bl-table td{color:var(--ink-dim)}
     </div>
     <div class="svc-class-sec sec-sec" id="sec-business">
       <div class="svc-class-head">
-        <div class="en">Business Class</div>
+        <img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" />
         <h3>ビジネスクラス ― 全91空港</h3>
         <p><b style="color:var(--gold-hi);letter-spacing:.08em">BUSINESS LANE</b><br>ビジネスレーンへご案内します。</p>
       </div>
@@ -4957,6 +5109,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ロイヤルサロン</span>
         <span class="sle-desc">ロイヤルクラス就航地の全17空港に設けた、ロイヤルクラス専用のラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-royal-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-first" style="margin-top:16px" aria-label="ファーストラウンジのページを開く">
@@ -4965,6 +5118,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ファーストラウンジ</span>
         <span class="sle-desc">ファーストクラス就航地の全55空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-first-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-business" style="margin-top:16px" aria-label="ビジネスラウンジのページを開く">
@@ -4973,6 +5127,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ビジネスラウンジ</span>
         <span class="sle-desc">ビジネスクラス就航地の全159空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-business-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-astra" style="margin-top:16px" aria-label="アストララウンジのページを開く">
@@ -5006,6 +5161,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>ROYAL SALON</h2>
       <div class="xh-jp">ロイヤルサロン ― 全17空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" />
       <p class="sc-lead">ロイヤルクラスにご搭乗のお客様専用の、完全プライベート型ラウンジです。ロイヤルクラス就航地のすべてに設け、1グループごとに1室のプライベートスイートをご用意しています。ご家族とご一緒に、搭乗までのひとときをゆったりとお過ごしいただけます。</p>
     </div>
 
@@ -5098,6 +5254,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ファーストラウンジ</span>
         <span class="sle-desc">ファーストクラス就航地の全55空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-first-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-business" style="margin-top:16px" aria-label="ビジネスラウンジのページを開く">
@@ -5106,6 +5263,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ビジネスラウンジ</span>
         <span class="sle-desc">ビジネスクラス就航地の全159空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-business-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-astra" style="margin-top:16px" aria-label="アストララウンジのページを開く">
@@ -5135,6 +5293,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>FIRST LOUNGE</h2>
       <div class="xh-jp">ファーストラウンジ ― 全55空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" />
       <p class="sc-lead">新聖航空のFIRST LOUNGEは、ファーストクラスにご搭乗のお客様と、ASTRA MEMBERSのGALAXY会員のお客様にご利用いただけます。ファーストクラス就航地の全55空港でご利用いただけ、成田・関西ではGALAXY会員のお客様専用のGALAXY LOUNGEをご用意しています。提携航空会社が運営する提携ファーストラウンジをご用意している空港もあります。</p>
     </div>
 
@@ -5251,6 +5410,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ロイヤルサロン</span>
         <span class="sle-desc">ロイヤルクラス就航地の全17空港に設けた、ロイヤルクラス専用のラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-royal-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-business" style="margin-top:16px" aria-label="ビジネスラウンジのページを開く">
@@ -5259,6 +5419,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ビジネスラウンジ</span>
         <span class="sle-desc">ビジネスクラス就航地の全159空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-business-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-astra" style="margin-top:16px" aria-label="アストララウンジのページを開く">
@@ -5288,6 +5449,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>BUSINESS LOUNGE</h2>
       <div class="xh-jp">ビジネスラウンジ ― 全159空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" />
       <p class="sc-lead">新聖航空のBUSINESS LOUNGEは、ビジネスクラスにご搭乗のお客様と、ASTRA MEMBERSのGALAXY・ORBIT・HORIZON会員のお客様にご利用いただけます。</p>
       <p class="sc-lead" style="margin-top:12px">ビジネスクラス就航地および提携コードシェア就航地の空港にラウンジをご用意しています。</p>
       <p class="sc-lead" style="margin-top:12px">66空港では、コンパクトながらも充実した設備を備えた「新聖航空 BUSINESS LOUNGE NEST」、65空港では、ゆとりある空間と充実したサービスを備えた「新聖航空 BUSINESS LOUNGE」をご用意しています。</p>
@@ -5538,6 +5700,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ロイヤルサロン</span>
         <span class="sle-desc">ロイヤルクラス就航地の全17空港に設けた、ロイヤルクラス専用のラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-royal-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-first" style="margin-top:16px" aria-label="ファーストラウンジのページを開く">
@@ -5546,6 +5709,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ファーストラウンジ</span>
         <span class="sle-desc">ファーストクラス就航地の全55空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-first-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-astra" style="margin-top:16px" aria-label="アストララウンジのページを開く">
@@ -5621,6 +5785,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ロイヤルサロン</span>
         <span class="sle-desc">ロイヤルクラス就航地の全17空港に設けた、ロイヤルクラス専用のラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-royal-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-first" style="margin-top:16px" aria-label="ファーストラウンジのページを開く">
@@ -5629,6 +5794,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ファーストラウンジ</span>
         <span class="sle-desc">ファーストクラス就航地の全55空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-first-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="special-livery-entry" data-open-view="service-lounge-business" style="margin-top:16px" aria-label="ビジネスラウンジのページを開く">
@@ -5637,6 +5803,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-title">ビジネスラウンジ</span>
         <span class="sle-desc">ビジネスクラス就航地の全159空港でご利用いただけるラウンジです。</span>
       </span>
+      <img class="sle-logo" src="assets/class-logo-business-light.png" alt="" loading="lazy" />
       <span class="sle-arrow" aria-hidden="true">→</span>
     </button>
     <div class="svc-sign">
@@ -5659,6 +5826,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>ROYAL SALON</h2>
       <div class="xh-jp">ご利用いただける空港 ― 全17空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" />
       <p class="sc-lead">ロイヤルクラス就航地の全17空港に、新聖航空のROYAL SALONを設けています。空港名をタップすると、ラウンジの詳細をご覧いただけます。</p>
     </div>
     <div data-lounge-list="royal"></div>
@@ -5681,6 +5849,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>FIRST LOUNGE</h2>
       <div class="xh-jp">ご利用いただける空港 ― 全55空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" />
       <p class="sc-lead">ファーストクラス就航地の全55空港でご利用いただけます。空港名をタップすると、ラウンジの詳細をご覧いただけます。</p>
     </div>
     <div data-lounge-list="first"></div>
@@ -5703,6 +5872,7 @@ table.bl-table td{color:var(--ink-dim)}
       <h2>BUSINESS LOUNGE</h2>
       <div class="xh-jp">ご利用いただける空港 ― 全159空港</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
+      <div class="cl-hero-lab">対象クラス</div><img class="cl-hero-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" />
       <p class="sc-lead">各空港のBUSINESS LOUNGE／BUSINESS LOUNGE NESTと提携ビジネスラウンジの一覧です。空港名をタップすると、ラウンジの詳細をご覧いただけます。</p>
     </div>
     <div data-lounge-list="business"></div>
@@ -5886,8 +6056,8 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-sec">
       <div class="svc-class-head">
-        <div class="en">Royal Class Arrival Service</div>
-        <h3>ROYAL CLASS 到着サービス</h3>
+        <img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" />
+        <h3>ロイヤルクラス到着サービス</h3>
         <p>新聖航空の全就航地で、ロイヤルクラスのお客様をお迎えする到着サービスをご用意しています。シドニー、ロンドン、パリをはじめ、ハブ空港・拠点空港、そして乗り継ぎ先の到着地でもご利用いただけます。</p>
       </div>
       <div class="svc-blk">
@@ -5907,10 +6077,10 @@ table.bl-table td{color:var(--ink-dim)}
         <p>ご搭乗のクラスに合わせて、お手荷物をお渡しします。</p>
       </div>
       <div class="drink-list" style="margin-top:0">
-        <div class="dl-row"><div class="dl-cat">ROYAL CLASS<small>ロイヤルクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">直接お渡し</b><br>全就航地で、専用スタッフがお手荷物を直接お渡しします。</div></div>
-        <div class="dl-row"><div class="dl-cat">FIRST CLASS<small>ファーストクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">優先返却</b><br>手荷物受取所のターンテーブルで、優先してお渡しします。</div></div>
-        <div class="dl-row"><div class="dl-cat">BUSINESS CLASS<small>ビジネスクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">優先返却</b><br>手荷物受取所のターンテーブルで、優先してお渡しします。</div></div>
-        <div class="dl-row"><div class="dl-cat">PREMIUM ECONOMY / ECONOMY<small>プレミアムエコノミー・エコノミー</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">通常返却</b><br>手荷物受取所のターンテーブルでお受け取りください。</div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><small>ロイヤルクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">直接お渡し</b><br>全就航地で、専用スタッフがお手荷物を直接お渡しします。</div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><small>ファーストクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">優先返却</b><br>手荷物受取所のターンテーブルで、優先してお渡しします。</div></div>
+        <div class="dl-row"><div class="dl-cat"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><small>ビジネスクラス</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">優先返却</b><br>手荷物受取所のターンテーブルで、優先してお渡しします。</div></div>
+        <div class="dl-row"><div class="dl-cat"><span class="cl-stack"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span><small>プレミアムエコノミー・エコノミー</small></div><div class="dl-desc"><b style="color:var(--gold-hi);letter-spacing:.08em">通常返却</b><br>手荷物受取所のターンテーブルでお受け取りください。</div></div>
       </div>
       <p style="margin-top:16px">ASTRA MEMBERSの上級会員のお客様には、ステータスに応じた手荷物の優先返却もご用意しています。</p>
     </div>
@@ -6011,35 +6181,35 @@ table.bl-table td{color:var(--ink-dim)}
     <div class="svc-class-grid" style="margin-top:36px">
       <button type="button" class="class-card svc-class-card royal" data-svc-class-open="royal">
         <span class="sc-en">Service by Cabin Class</span>
-        <span class="sc-name">ROYAL CLASS</span>
+        <span class="sc-logo"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" /></span>
         <span class="sc-jp">ロイヤルクラス</span>
         <span class="sc-desc">完全個室のスイートと専任クルーによるパーソナルなサービスで、ゆったりとした空の時間をお届けします。</span>
         <span class="sc-go">ロイヤルクラスのサービスへ →</span>
       </button>
       <button type="button" class="class-card svc-class-card" data-svc-class-open="first">
         <span class="sc-en">Service by Cabin Class</span>
-        <span class="sc-name">FIRST CLASS</span>
+        <span class="sc-logo"><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" /></span>
         <span class="sc-jp">ファーストクラス</span>
         <span class="sc-desc">天井までの壁とドアを備えた完全個室のクラス。座席はフルフラットベッドに変わり、食事も休息もご自身のペースでお楽しみいただけます。</span>
         <span class="sc-go">ファーストクラスのサービスへ →</span>
       </button>
       <button type="button" class="class-card svc-class-card" data-svc-class-open="business">
         <span class="sc-en">Service by Cabin Class</span>
-        <span class="sc-name">BUSINESS CLASS</span>
+        <span class="sc-logo"><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" /></span>
         <span class="sc-jp">ビジネスクラス</span>
         <span class="sc-desc">全席ドア付きの個室シートを備えたクラス。中央2席は仕切りを開けて同行者と一緒に過ごすこともでき、座席はフルフラットベッドに変わります。</span>
         <span class="sc-go">ビジネスクラスのサービスへ →</span>
       </button>
       <button type="button" class="class-card svc-class-card" data-svc-class-open="premium">
         <span class="sc-en">Service by Cabin Class</span>
-        <span class="sc-name">PREMIUM ECONOMY</span>
+        <span class="sc-logo"><img src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" /></span>
         <span class="sc-jp">プレミアムエコノミー</span>
         <span class="sc-desc">ゆとりのシートピッチを備えた座席クラス。快適さと価値のバランスを追求しました。</span>
         <span class="sc-go">プレミアムエコノミーのサービスへ →</span>
       </button>
       <button type="button" class="class-card svc-class-card" data-svc-class-open="economy">
         <span class="sc-en">Service by Cabin Class</span>
-        <span class="sc-name">ECONOMY CLASS</span>
+        <span class="sc-logo"><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" /></span>
         <span class="sc-jp">エコノミークラス</span>
         <span class="sc-desc">すべての路線で、新聖航空ならではのおもてなしをお届けします。</span>
         <span class="sc-go">エコノミークラスのサービスへ →</span>
@@ -6065,7 +6235,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/royal-living.webp" alt="窓を背にした横に広いネイビーのソファーとローテーブル、扉の奥にベッドルームが見えるロイヤルクラスのリビングエリア" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Boarding Guide</div>
-        <h2>ROYAL CLASS</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" /></h2>
         <div class="xh-tag">A SUITE IN THE SKY.</div>
         <div class="xh-jp">ロイヤルクラス ― 空の上のスイートルーム</div>
       </div>
@@ -6362,7 +6532,7 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-hero">
       <div class="xh-present">Shinsei Airlines Royal Class</div>
-      <h2>ROYAL CLASS DRINK LIST</h2>
+      <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" /><span class="cl-suffix">DRINK LIST</span></h2>
       <div class="xh-jp">ロイヤルクラス ドリンクリスト</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
       <p class="sc-lead">お食事に合わせたおすすめは、クルーへお気軽にお声がけください。</p>
@@ -6470,7 +6640,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/royal-dining-hero.jpg" alt="窓の外に雲海が広がるロイヤルクラスのテーブル。ネイビーのクロスに、前菜、スープ、魚料理、肉料理、リゾット、デザートとシャンパンが並ぶ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Royal Class</div>
-        <h2>ROYAL CLASS MENU</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" /><span class="cl-suffix">MENU</span></h2>
         <div class="xh-tag">A PRIVATE DINING IN THE SKY.</div>
         <div class="xh-jp">ロイヤルクラス メニュー表</div>
       </div>
@@ -6725,7 +6895,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/first-class-suite.webp" alt="天井までの壁とドアを備えたファーストクラスの完全個室と大型シート" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Boarding Guide</div>
-        <h2>FIRST CLASS</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" /></h2>
         <div class="xh-tag">YOUR PRIVATE SUITE IN THE SKY.</div>
         <div class="xh-jp">ファーストクラス ― 完全個室のくつろぎ</div>
       </div>
@@ -6934,7 +7104,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/first-dining-hero.jpg" alt="ネイビーのクロスに並ぶファーストクラスの料理。タラバ蟹とアボカドのタルタル、コンソメスープ、サーモンの低温ロースト、白桃のムースと白ワイン" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines First Class</div>
-        <h2>FIRST CLASS MENU</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" /><span class="cl-suffix">MENU</span></h2>
         <div class="xh-tag">FINE DINING, AT YOUR OWN PACE.</div>
         <div class="xh-jp">ファーストクラス メニュー表</div>
       </div>
@@ -7172,7 +7342,7 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-hero">
       <div class="xh-present">Shinsei Airlines First Class</div>
-      <h2>FIRST CLASS DRINK LIST</h2>
+      <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" /><span class="cl-suffix">DRINK LIST</span></h2>
       <div class="xh-jp">ファーストクラス ドリンクリスト</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
       <p class="sc-lead">お食事に合わせたおすすめは、クルーへお気軽にお声がけください。</p>
@@ -7279,7 +7449,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/business-class-cabin.webp" alt="窓の上まで伸びる高さ約170cmの壁面と肘置きまで囲む壁、入口のドアを備えた個室シートと座席正面の大型モニター。ネイビー基調にゴールドのアクセントのビジネスクラス客室" style="object-position:38% 42%" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Boarding Guide</div>
-        <h2>BUSINESS CLASS</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" /></h2>
         <div class="xh-tag">PRIVACY, WITH ROOM TO BREATHE.</div>
         <div class="xh-jp">ビジネスクラス ― 個室のプライバシーと、開放感を</div>
       </div>
@@ -7550,7 +7720,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/business-dining-hero.jpg" alt="ネイビーのクロスに並ぶビジネスクラスの料理。北欧風ビーツのタルタル、タイ風トムカーガイ、インド風フィッシュティッカ、ビーフサーロインステーキ、パリブレストと赤ワイン" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Business Class</div>
-        <h2>BUSINESS CLASS MENU</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" /><span class="cl-suffix">MENU</span></h2>
         <div class="xh-tag">A WORLD OF FLAVORS, AT YOUR OWN PACE.</div>
         <div class="xh-jp">ビジネスクラス メニュー表</div>
       </div>
@@ -7786,7 +7956,7 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-hero">
       <div class="xh-present">Shinsei Airlines Business Class</div>
-      <h2>BUSINESS CLASS DRINK LIST</h2>
+      <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" /><span class="cl-suffix">DRINK LIST</span></h2>
       <div class="xh-jp">ビジネスクラス ドリンクリスト</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
       <p class="sc-lead">おすすめは、クルーへお気軽にお声がけください。</p>
@@ -7893,7 +8063,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/premium-economy-cabin.webp" alt="ネイビーの固定シェル型シートが並ぶプレミアムエコノミーの客室" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Boarding Guide</div>
-        <h2>PREMIUM ECONOMY</h2>
+        <h2 class="class-logo-h"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" /></h2>
         <div class="xh-tag">MORE ROOM. MORE COMFORT.</div>
         <div class="xh-jp">プレミアムエコノミー ― ゆとりある座席で、くつろぎの時間を</div>
       </div>
@@ -8069,7 +8239,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/pe-dining-hero.jpg" alt="木のトレーに並ぶプレミアムエコノミーのお食事。三元豚の味噌カツと八丁味噌だれ、かぼちゃの含め煮、タイ風 青パパイヤのサラダ、中東風フムス、ご飯、ほうじ茶のパンナコッタ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Premium Economy</div>
-        <h2>PREMIUM ECONOMY MENU</h2>
+        <h2 class="class-logo-h"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" /><span class="cl-suffix">MENU</span></h2>
         <div class="xh-tag">FLAVORS FROM AROUND THE WORLD.</div>
         <div class="xh-jp">プレミアムエコノミー メニュー表</div>
       </div>
@@ -8299,7 +8469,7 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-hero">
       <div class="xh-present">Shinsei Airlines Premium Economy</div>
-      <h2>PREMIUM ECONOMY DRINK LIST</h2>
+      <h2 class="class-logo-h"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" /><span class="cl-suffix">DRINK LIST</span></h2>
       <div class="xh-jp">プレミアムエコノミー ドリンクリスト</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
       <p class="sc-lead">おすすめは、クルーへお気軽にお声がけください。</p>
@@ -8384,7 +8554,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/economy-cabin.webp" alt="ネイビーのシートが並ぶエコノミークラスの客室" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Boarding Guide</div>
-        <h2>ECONOMY CLASS</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" /></h2>
         <div class="xh-tag">COMFORT FOR EVERY JOURNEY.</div>
         <div class="xh-jp">エコノミークラス ― すべてのお客様に、心地よい空の旅を</div>
       </div>
@@ -8553,7 +8723,7 @@ table.bl-table td{color:var(--ink-dim)}
       <img src="assets/eco-dining-hero.jpg" alt="トレーに並ぶエコノミークラスのお食事。主菜の照り焼き、彩りサラダ、小鉢、ご飯、苺のショートケーキカップ" />
       <div class="xm-hero-veil">
         <div class="xh-present">Shinsei Airlines Economy Class</div>
-        <h2>ECONOMY MENU</h2>
+        <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" /><span class="cl-suffix">MENU</span></h2>
         <div class="xh-tag">SATISFACTION IN EVERY BITE.</div>
         <div class="xh-jp">エコノミークラス メニュー表</div>
       </div>
@@ -8847,7 +9017,7 @@ table.bl-table td{color:var(--ink-dim)}
 
     <div class="svc-class-hero">
       <div class="xh-present">Shinsei Airlines Economy Class</div>
-      <h2>ECONOMY CLASS DRINK LIST</h2>
+      <h2 class="class-logo-h"><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" /><span class="cl-suffix">DRINK LIST</span></h2>
       <div class="xh-jp">エコノミークラス ドリンクリスト</div>
       <div class="star-div" style="max-width:340px;margin:24px auto 0"><span>✦</span></div>
       <p class="sc-lead">おすすめは、クルーへお気軽にお声がけください。</p>
@@ -8948,8 +9118,8 @@ table.bl-table td{color:var(--ink-dim)}
       <div class="svc-gate-grid" style="margin-top:0">
         <button type="button" class="svc-gate" data-svc-royal-menu-open>
           <img src="assets/royal-dining-hero.jpg" alt="窓の外に雲海が広がるロイヤルクラスのテーブルに並ぶ前菜、スープ、魚料理、肉料理、リゾット、デザートとシャンパン" loading="lazy" />
+          <span class="sg-logo"><img src="assets/class-logo-royal.png" alt="ROYAL CLASS" loading="lazy" /></span>
           <span class="sg-in">
-            <span class="sg-en">Royal Class Menu</span>
             <span class="sg-title">ロイヤルクラス</span>
             <span class="sg-desc">「空の上のプライベートダイニング」。和食と洋食それぞれ35品、合わせて70品をアラカルト方式で、お好きなタイミングでお楽しみいただけます。</span>
             <span class="sg-go">メニュー表を見る →</span>
@@ -8957,8 +9127,8 @@ table.bl-table td{color:var(--ink-dim)}
         </button>
         <button type="button" class="svc-gate" data-svc-first-menu-open>
           <img src="assets/first-dining-hero.jpg" alt="ネイビーのクロスに並ぶファーストクラスの料理。タラバ蟹とアボカドのタルタル、コンソメスープ、サーモンの低温ロースト、白桃のムースと白ワイン" loading="lazy" />
+          <span class="sg-logo"><img src="assets/class-logo-first.png" alt="FIRST CLASS" loading="lazy" /></span>
           <span class="sg-in">
-            <span class="sg-en">First Class Menu</span>
             <span class="sg-title">ファーストクラス</span>
             <span class="sg-desc">和食24品と洋食30品、合わせて54品の高級アラカルト。コースの順序に縛られず、お好みの料理をお選びいただけます。</span>
             <span class="sg-go">メニュー表を見る →</span>
@@ -8966,8 +9136,8 @@ table.bl-table td{color:var(--ink-dim)}
         </button>
         <button type="button" class="svc-gate" data-svc-business-menu-open>
           <img src="assets/business-dining-hero.jpg" alt="ネイビーのクロスに並ぶビジネスクラスの料理。北欧風ビーツのタルタル、タイ風トムカーガイ、インド風フィッシュティッカ、ビーフサーロインステーキ、パリブレストと赤ワイン" loading="lazy" />
+          <span class="sg-logo"><img src="assets/class-logo-business.png" alt="BUSINESS CLASS" loading="lazy" /></span>
           <span class="sg-in">
-            <span class="sg-en">Business Class Menu</span>
             <span class="sg-title">ビジネスクラス</span>
             <span class="sg-desc">和食28品と洋食25品、合わせて53品のアラカルト。日本料理店のような和食と、世界各国の料理を取り入れた洋食をご用意しています。</span>
             <span class="sg-go">メニュー表を見る →</span>
@@ -8975,8 +9145,8 @@ table.bl-table td{color:var(--ink-dim)}
         </button>
         <button type="button" class="svc-gate" data-svc-premium-menu-open>
           <img src="assets/pe-dining-hero.jpg" alt="木のトレーに並ぶプレミアムエコノミーのお食事。三元豚の味噌カツと八丁味噌だれ、かぼちゃの含め煮、タイ風 青パパイヤのサラダ、中東風フムス、ご飯、ほうじ茶のパンナコッタ" loading="lazy" />
+          <span class="sg-logo"><img src="assets/class-logo-premium-economy.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /></span>
           <span class="sg-in">
-            <span class="sg-en">Premium Economy Menu</span>
             <span class="sg-title">プレミアムエコノミー</span>
             <span class="sg-desc">和食・洋食から東南アジア、東アジア、西アジアの料理まで。メイン料理は全15種類から、便ごとに7種類を搭載します。</span>
             <span class="sg-go">メニュー表を見る →</span>
@@ -8984,8 +9154,8 @@ table.bl-table td{color:var(--ink-dim)}
         </button>
         <button type="button" class="svc-gate" data-svc-economy-menu-open>
           <img src="assets/eco-dining-hero.jpg" alt="トレーに並ぶエコノミークラスのお食事。主菜の照り焼き、彩りサラダ、小鉢、ご飯、苺のショートケーキカップ" loading="lazy" />
+          <span class="sg-logo"><img src="assets/class-logo-economy.png" alt="ECONOMY CLASS" loading="lazy" /></span>
           <span class="sg-in">
-            <span class="sg-en">Economy Class Menu</span>
             <span class="sg-title">エコノミークラス</span>
             <span class="sg-desc">メイン料理は和食・洋食・ベジタリアンの3種類からお選びいただけます。副菜とデザートまで、満足感と見た目のおいしさを大切にしました。</span>
             <span class="sg-go">メニュー表を見る →</span>
@@ -9005,7 +9175,7 @@ table.bl-table td{color:var(--ink-dim)}
         <span class="sle-txt">
           <span class="sle-en en">World À La Carte ― 18 Dishes</span>
           <span class="sle-title">WORLD À LA CARTE</span>
-          <span class="sle-desc">日本料理から洋食、アジア、中東・南アジア、デザートまで全18品。一品ずつ、軽やかな量でご用意しますので、気になる味をいくつか組み合わせてどうぞ。</span>
+          <span class="sle-desc">日本料理から洋食、アジア、中東・南アジア、デザートまで全18品。一品ずつ、軽やかな量でご用意しますので、気になる味をいくつか組み合わせてどうぞ。</span><span class="cl-row sm" style="margin-top:12px"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></span>
         </span>
         <span class="sle-badge">3クラス共通・全18品</span>
         <span class="sle-arrow" aria-hidden="true">→</span>
@@ -9069,6 +9239,7 @@ table.bl-table td{color:var(--ink-dim)}
       <p>WORLD À LA CARTEは、ロイヤルクラス・ファーストクラス・ビジネスクラスの3クラス共通でご用意する軽食メニューです。日本料理、洋食、アジア料理、中東・南アジア料理、デザートまで、全18品を揃えました。</p>
       <p>一品ずつ、軽やかな量でお出しします。お食事の合間の小腹満たしに、気になる味をいくつか組み合わせて、お好きなタイミングでどうぞ。</p>
     </div>
+    <div class="cl-strip"><div class="cl-strip-lab">対象クラス</div><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></div>
 
     <nav class="xm-toc" aria-label="WORLD À LA CARTE カテゴリー目次">
       <a href="#wa-japanese"><b>01</b>JAPANESE</a>
@@ -9282,13 +9453,13 @@ table.bl-table td{color:var(--ink-dim)}
           <img src="assets/anniv10-nonalc.jpg" alt="レモンを添えたバタフライピーの紫色のドリンク" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Non-Alcoholic</div><h4>ROYAL PURPLE</h4>
           <p>バタフライピーをベースに仕立てた、深く美しいロイヤルパープルのノンアルコールドリンク。別添えのレモン果汁を加えると、鮮やかに色が変化します。</p>
-          <p style="margin-top:8px">全クラスでご提供いたします。</p></div>
+          <p style="margin-top:8px">全クラスでご提供いたします。</p><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span></div>
         </article>
         <article class="xm-card royal">
           <img src="assets/anniv10-alc.jpg" alt="金箔を浮かべた鮮やかなブルーのカクテル" loading="lazy" />
           <div class="xc-in"><div class="xc-cls">Alcoholic</div><h4>BLUE &amp; GOLD</h4>
           <p>深みのあるブルーに、きらめく金箔を散りばめた華やかなアルコールドリンクです。</p>
-          <p style="margin-top:8px"><strong>ビジネスクラス以上</strong>でご提供いたします。</p></div>
+          <p style="margin-top:8px"><strong>ビジネスクラス以上</strong>でご提供いたします。</p><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></span></div>
         </article>
       </div>
     </section>
@@ -9304,6 +9475,7 @@ table.bl-table td{color:var(--ink-dim)}
       <div class="xm-body">
         <p>ハワイのライオンコーヒーが提供する貴重なコナコーヒーの豊かな香りと、フレーバーコーヒーの楽しさをお届けします。</p>
       </div>
+      <figure style="margin:18px 0 0"><img src="assets/lion-coffee-tiramisu-wide.webp" alt="ライオンコーヒー ティラミスフレーバーのパッケージと、湯気の立つホットコーヒー、皿に盛ったコーヒー豆" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--line-soft)" /></figure>
       <div class="svc-bev-grid" style="margin-top:18px">
         <div class="svc-bev">
           <h5>LION KONA COFFEE</h5>
@@ -9367,7 +9539,7 @@ table.bl-table td{color:var(--ink-dim)}
       </div>
       <h4 class="xm-h4">STANDARD SNACK SELECTION</h4>
       <div class="xm-body">
-        <p>全クラス共通でお楽しみいただける、定番スナックコレクションです。</p>
+        <p>全クラス共通でお楽しみいただける、定番スナックコレクションです。</p><span class="cl-row sm" style="margin-bottom:16px"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span>
       </div>
       <div class="svc-blk">
         <h4 class="en">PRINGLES × SHINSEI AIRLINES九州醤油味</h4>
@@ -9383,12 +9555,12 @@ table.bl-table td{color:var(--ink-dim)}
       </div>
       <h4 class="xm-h4">SPECIAL SNACK SELECTION</h4>
       <div class="svc-blk">
-        <h4 class="en">SEASONAL WAGASHI</h4>
+        <h4 class="en">SEASONAL WAGASHI</h4><span class="cl-row sm"><img src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /></span>
         <p>ロイヤルクラス、ファーストクラス、ビジネスクラスでは、ウェルカムドリンクとご一緒に日本各地の地域食材や特産品を取り入れた半生菓子をご提供します。</p>
         <p>季節ごとに内容が変わり、日本の四季や地域の魅力に出会える特別なコレクションです。</p>
       </div>
       <div class="svc-blk">
-        <h4 class="en">BUTTER CREAM DORAYAKI</h4>
+        <h4 class="en">BUTTER CREAM DORAYAKI</h4><span class="cl-row sm"><img class="wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /></span>
         <p>プレミアムエコノミー、エコノミークラスでは、バタークリームを挟んだ新聖航空オリジナルのどら焼きをご用意しました。</p>
         <p>個包装でお楽しみいただける、親しみやすく上品な味わいのスナックです。</p>
       </div>
@@ -9444,7 +9616,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="sv-05">
       <div class="xm-sec-head">
         <div class="xm-no">05</div>
-        <h3>ROYAL CLASS AMENITIES</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-royal-light.png" alt="ROYAL CLASS" loading="lazy" /><span class="cl-suffix">AMENITIES</span></h3>
         <div class="xm-sub-en">A World of Exceptional Encounters.</div>
         <div class="xm-catch">世界の逸品と、日本の匠の技との出会い。</div>
       </div>
@@ -9499,7 +9671,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="sv-06">
       <div class="xm-sec-head">
         <div class="xm-no">06</div>
-        <h3>FIRST CLASS AMENITIES</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-first-light.png" alt="FIRST CLASS" loading="lazy" /><span class="cl-suffix">AMENITIES</span></h3>
         <div class="xm-sub-en">The Art of Refined Comfort.</div>
         <div class="xm-catch">洗練された品々と、心満たされる旅のひととき。</div>
       </div>
@@ -9544,7 +9716,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="sv-07">
       <div class="xm-sec-head">
         <div class="xm-no">07</div>
-        <h3>BUSINESS CLASS AMENITIES</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-business-light.png" alt="BUSINESS CLASS" loading="lazy" /><span class="cl-suffix">AMENITIES</span></h3>
         <div class="xm-sub-en">Comfort Meets Elegance.</div>
         <div class="xm-catch">上質な心地よさと、洗練された空の時間。</div>
       </div>
@@ -9588,7 +9760,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="sv-08">
       <div class="xm-sec-head">
         <div class="xm-no">08</div>
-        <h3>PREMIUM ECONOMY AMENITIES</h3>
+        <h3 class="class-logo-h"><img class="class-logo wide" src="assets/class-logo-premium-economy-light.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><span class="cl-suffix">AMENITIES</span></h3>
         <div class="xm-sub-en">A Little More Comfort.</div>
         <div class="xm-catch">いつもの空の旅に、少し上質な心地よさを。</div>
       </div>
@@ -9616,7 +9788,7 @@ table.bl-table td{color:var(--ink-dim)}
     <section class="xm-sec" id="sv-09">
       <div class="xm-sec-head">
         <div class="xm-no">09</div>
-        <h3>ECONOMY CLASS AMENITIES</h3>
+        <h3 class="class-logo-h"><img class="class-logo" src="assets/class-logo-economy-light.png" alt="ECONOMY CLASS" loading="lazy" /><span class="cl-suffix">AMENITIES</span></h3>
         <div class="xm-sub-en">The Comfort of Every Journey.</div>
         <div class="xm-catch">すべてのお客様に、心地よい空の旅を。</div>
       </div>
@@ -9720,6 +9892,7 @@ table.bl-table td{color:var(--ink-dim)}
       <p><b style="color:var(--gold-hi)">特別食をご希望の場合は出発予定時刻の48時間前までにご申請ください。</b></p>
     </div>
 
+    <div class="cl-strip plate"><div class="cl-strip-lab">全クラスでお選びいただけます</div><img src="assets/class-logo-royal.png" alt="ROYAL CLASS" loading="lazy" /><img src="assets/class-logo-first.png" alt="FIRST CLASS" loading="lazy" /><img src="assets/class-logo-business.png" alt="BUSINESS CLASS" loading="lazy" /><img class="wide" src="assets/class-logo-premium-economy.png" alt="PREMIUM ECONOMY CLASS" loading="lazy" /><img src="assets/class-logo-economy.png" alt="ECONOMY CLASS" loading="lazy" /></div>
     <nav class="xm-toc" aria-label="特別食のご案内 目次">
       <a href="#spm-01"><b>01</b>特別食一覧（全20種）</a>
       <a href="#spm-02"><b>02</b>特別食をご提供できない場合</a>
@@ -10159,15 +10332,15 @@ document.querySelectorAll('[data-special-livery-back]').forEach(function(b){ b.a
 
 /* ---------- boarding flow ---------- */
 var BOARD = [
-  ['PRIORITY 1','サポートアシスタンス','サポートが必要なお客様'],
-  ['PRIORITY 2','ロイヤルクラス','ROYAL CLASS'],
-  ['PRIORITY 3','ファーストクラス','GALAXY'],
-  ['PRIORITY 4','ビジネスクラス','ORBIT'],
-  ['PRIORITY 5','プレミアムエコノミー','HORIZON'],
-  ['GROUP 1―6','一般搭乗','エコノミークラス']
+  ['PRIORITY 1','サポートアシスタンス','サポートが必要なお客様',''],
+  ['PRIORITY 2','ロイヤルクラス','ROYAL CLASS','assets/class-logo-royal-light.png'],
+  ['PRIORITY 3','ファーストクラス','GALAXY','assets/class-logo-first-light.png'],
+  ['PRIORITY 4','ビジネスクラス','ORBIT','assets/class-logo-business-light.png'],
+  ['PRIORITY 5','プレミアムエコノミー','HORIZON','assets/class-logo-premium-economy-light.png'],
+  ['GROUP 1―6','一般搭乗','エコノミークラス','assets/class-logo-economy-light.png']
 ];
 document.getElementById('boardFlow').innerHTML = BOARD.map(function(s,i){
-  return (i ? '<div class="barrow">▶</div>' : '') + '<div class="bstep"><div class="n">' + s[0] + '</div><div class="t"><b>' + s[1] + '</b>' + s[2] + '</div></div>';
+  return (i ? '<div class="barrow">▶</div>' : '') + '<div class="bstep"><div class="n">' + s[0] + '</div><div class="t"><b>' + s[1] + '</b>' + s[2] + '</div>' + (s[3] ? '<img class="bstep-logo" src="' + s[3] + '" alt="" loading="lazy" />' : '') + '</div>';
 }).join('');
 
 /* ---------- group companies ---------- */
