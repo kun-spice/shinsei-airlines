@@ -1,0 +1,860 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/",
+  "duration_ms": 10455.288079000002,
+  "output_dir": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-25T13-32-23Z-095861222",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-25T13-32-23Z-095861222/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-25T13-32-23Z-095861222/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-25T13-32-23Z-095861222/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 1038,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-mark.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-thai.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-singapore.png",
+        "count": 10
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-india.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-oman.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-america.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-canada.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-germany.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-ethiopia.png",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/partner-starlux.png",
+        "count": 47
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/partner-cathay.png",
+        "count": 41
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/partner-china-southern.png",
+        "count": 35
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/partner-hainan.png",
+        "count": 11
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/mark-galaxy.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/mark-orbit.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/mark-horizon.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/fleet-a350-1000.webp",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-cargo-wide.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-shinsei-wide.png",
+        "count": 92
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-sakura-wide.png",
+        "count": 64
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/black-thunder-navy-gold.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-royal.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-first.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-business.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/anniv10-hero.jpg",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/newyear-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmas-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-hero.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-eco-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-economy-light.png",
+        "count": 18
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-pe-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-comfort-light.png",
+        "count": 18
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-business-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-business-light.png",
+        "count": 25
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-first-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-first-light.png",
+        "count": 25
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-royal-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-royal-light.png",
+        "count": 26
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmas-drink-noel.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/xmasmenu-royal-dessert.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/newyear-osechi.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-living.webp",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/anniv10-nonalc.jpg",
+        "count": 9
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/anniv10-alc.jpg",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/service-reservation.webp",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-class-cabin.webp",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/service-arrival-turntable.webp",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/service-support-desk.webp",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/economy-cabin-rear.webp",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-dining-hero.jpg",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-class-amenities.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/entertainment-hero.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/wifi-hero.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/shopping-hero.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/comfort-cabin.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-class-suite.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-business-family-room.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-business-main-lounge.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-royal.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-first.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-business.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-astra.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-royal-cars.webp",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-hastens.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-frette.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-christofle.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-baccarat.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-diptyque.png",
+        "count": 6
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-aesop.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-buffet-light.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-business-bar.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-saryo-light.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-suite-light.png",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-panasonic.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-ippodo.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-dilmah.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-blue-bottle-coffee.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-bacha-coffee.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-twg-tea.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/lounge-logo-bakery-light.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-lion-coffee.png",
+        "count": 7
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-dining-hero.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-wagyu-tataki.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-kyo-miso.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-tai-rice.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-montblanc.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-foie-gras.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-asparagus-soup.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-ginmutsu.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-lamb.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-porcini-risotto.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/royal-peach-mousse.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-dining-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-sakizuke.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-otoro.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-kinmedai.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-uni-ikura.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-hojicha-panna.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-crab-tartare.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-consomme.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-salmon.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-lamb.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-scallop-risotto.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/first-peach-mousse.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-bvlgari.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-kose-sekkisei.png",
+        "count": 6
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-bakune.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-onitsuka-tiger.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-loop-earplugs.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-cio.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-imabari-towel.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-yose.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-renkon.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-chawan.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-sawara.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-jidori.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-unagi.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-kurogoma.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-beets.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-tomkha.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-fishtikka.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-steak.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/business-parisbrest.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-uniqlo.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-dining-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-misokatsu.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-roastbeef.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-poire.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-lemongrass.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-yakisoba.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-fesenjan.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-kabocha.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-herbpotato.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-somtum.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-hummus.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-hojicha.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-ichigodaifuku.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/pe-blancmange.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-familymart.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-dining-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-buri.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-chickenkatsu.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-shogayaki.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-sakeankake.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-roastchicken.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-fish.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-hamburg.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-penne.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-chickpea.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-tofu.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-ratatouille.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-gapao.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-gardensalad.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-cornsalad.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-broccolisalad.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-potatosalad.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-hijiki.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-ingen.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-carrot.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-tomatoni.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-tsukune.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-sakeae.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-ebimarinade.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-butashabu.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-shortcake.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-mango.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-brownie.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/eco-lemoncheese.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-comfort.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/class-logo-economy.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-la-prairie.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/brand-pantherella.png",
+        "count": 2
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-mark.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/logo-sakura.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-thai.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-singapore.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-india.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-344f74a2-4829-41c1-b0de-0c3f057fc6b3/assets/group-oman.png"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4040,
+      "bytes_down": 4663
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 12,
+  "aria_snapshot": "- banner:\n  - img \"新聖航空 ロゴマーク\"\n  - text: 新聖航空 Shinsei Airlines\n  - navigation \"メインナビゲーション\":\n    - button \"トップ\"\n    - button \"ご搭乗案内\"\n    - button \"会員制度\"\n    - button \"保有機材\"\n    - button \"時刻表\"\n    - button \"運航状況\"\n    - button \"お知らせ\"\n    - button \"キャンペーン\"\n- main:\n  - img \"新聖航空 翼のSロゴマーク\"\n  - heading \"新聖航空\" [level=1]\n  - text: Shinsei Airlines ✦ Beyond Hospitality. Beyond Flight.\n  - paragraph: おもてなしのその先へ。 空の旅のその先へ。\n  - text: 新聖航空 Shinsei Airlines 84 カ国・地域 150 都市 698 運航便 サクラエクスプレス Sakura Express 43 カ国・地域 105 都市 386 運航便 グループ全体 Shinsei Group 134 カ国・地域 465 空港 約3,520 1日平均運航便 グループ全体はコードシェア便を含め134カ国・地域、465空港へ運航しています。運航便数は1日平均約3,520便で、内訳は新聖航空698便・サクラエクスプレス386便・グループ各社2,205便・提携コードシェア231便です。便数は曜日・季節により変動します。グループ各社と提携コードシェアの一部は、週間便数を1日あたりに換算しています。\n  - button \"グループ会社 Group Airlines\"\n  - text: Our Brand\n  - heading \"ブランド紹介\" [level=2]\n  - text: ✦ SHINSEI AIRLINES\n  - heading \"世界を結ぶ、新しい翼。\" [level=3]\n  - paragraph: 新聖航空（SHINSEI AIRLINES）は、世界の主要都市を結ぶグローバルエアラインです。\n  - paragraph: 私たちは、安全性と信頼性を航空事業の根幹に据え、お客様に快適で質の高い空の旅を提供します。\n  - paragraph: 大陸を越える長距離路線から、世界各地を結ぶ地域路線まで、幅広いネットワークを展開。国際的なパートナーシップを通じて、世界中のお客様にシームレスな移動体験を実現します。\n  - paragraph: 機内では、洗練されたサービス、上質な機内食、快適な客室空間を追求。エコノミークラスから最上級クラスまで、それぞれのお客様にふさわしい空の時間をお届けします。\n  - paragraph: また、会員制度「ASTRA MEMBERS」とマイル「SHINSEI ASTRA MILES」により、日常の旅から特別な旅行まで、一貫した価値を提供します。\n  - paragraph: 私たちが目指すのは、単に目的地へお連れすることではありません。\n  - paragraph: 空の旅そのものを楽しみ、世界とのつながりを感じていただくこと。\n  - paragraph: 新聖航空は、これからも革新と伝統を大切にしながら、世界の空に新しい可能性を広げていきます。\n  - text: SHINSEI AIRLINES Beyond the Sky. Beyond Expectations. Our Hubs\n  - heading \"ハブ空港\" [level=2]\n  - paragraph: 新聖航空のネットワークは、成田をメインハブ、羽田を第2の柱とする「東京デュアルハブ」を中心に、全国5つの地方拠点で支えられています。\n  - button \"ハブ空港のページを開く\": Our Hubs ハブ空港 成田・羽田の東京デュアルハブと、新千歳・関西・中部・福岡・那覇の地方拠点、サクラエクスプレスの北九州拠点をご案内します。\n  - text: Flight Status & Support\n  - heading \"運航状況・お問い合わせ\" [level=2]\n  - paragraph: ご搭乗便の状況のご確認から、よくあるご質問、お問い合わせ窓口までをご案内します。\n  - text: ✦\n  - button \"運航状況のページを開く\": Flight Status 運航状況 便名や出発地・到着地から、ご搭乗便の運航状況をご確認いただけます。ハブ空港の出発案内と、欠航・遅延の際のご案内もこちらです。\n  - button \"よくある質問のページを開く\": Frequently Asked Questions よくある質問 ご予約や会員登録、お手荷物、遅延・欠航の対応など、ジャンルごとにまとめたよくあるご質問です。\n  - button \"お問い合わせのページを開く\": Contact お問い合わせ オンライン・お電話・空港カウンターなど、内容に合わせたお問い合わせ窓口をご案内します。\n  - region \"規約一覧\":\n    - text: Terms & Conditions\n    - heading \"規約一覧\" [level=2]\n    - paragraph: ご予約からご搭乗後までの決まりごとを、こちらにまとめています。\n    - text: ✦\n    - button \"規約一覧のページを開く\": Terms & Conditions 規約一覧 ご予約・運賃、保証・サポート、空港・お手荷物、機内食・お食事、会員・マイル、個人情報の取り扱いの決まりごとをご案内します。各項目のタイトルを押すと、詳細が展開されます。\n- contentinfo:\n  - text: Shinsei Airlines ✦\n  - paragraph: Beyond Hospitality. Beyond Flight.\n  - navigation \"フッターナビゲーション\":\n    - button \"運航状況\"\n    - button \"時刻表\"\n    - button \"ご搭乗案内\"\n    - button \"よくある質問\"\n    - button \"お問い合わせ\"\n    - button \"お知らせ\"\n  - paragraph: 新聖航空は架空の航空会社です。本サイトはブランドコンセプトの紹介を目的としています。",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-25T13-32-23Z-095861222/document-text.txt",
+    "chars": 119943,
+    "truncated": true,
+    "visible_words": 136
+  },
+  "audit_session_id": "2127db68-5dcd-43ea-8336-12b2202aadaa",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 87,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 22,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 5715.459275,
+  "cold_launch_ms": 2464.301125,
+  "desktop_ms": 7031.221165,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 514,
+    "contrast_light_count": 0,
+    "contrast_dark_count": 0,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 91,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 22,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 10
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0,
+    "phone_bar": "scrolling_document"
+  }
+}

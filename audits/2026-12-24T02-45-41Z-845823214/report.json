@@ -1,0 +1,420 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/",
+  "duration_ms": 9179.804788000001,
+  "output_dir": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-24T02-45-41Z-845823214",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-24T02-45-41Z-845823214/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-24T02-45-41Z-845823214/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-24T02-45-41Z-845823214/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 791,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/logo-mark.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-thai.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-singapore.png",
+        "count": 10
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-india.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-oman.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-america.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-canada.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-germany.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-ethiopia.png",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/partner-starlux.png",
+        "count": 47
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/partner-cathay.png",
+        "count": 41
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/partner-china-southern.png",
+        "count": 35
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/partner-hainan.png",
+        "count": 11
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/mark-galaxy.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/mark-orbit.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/mark-horizon.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/fleet-a350-1000.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/logo-shinsei-wide.png",
+        "count": 92
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/logo-sakura-wide.png",
+        "count": 64
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/black-thunder-navy-gold.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-royal.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-first.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-business.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/anniv10-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/newyear-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmas-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-hero.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-eco-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-economy-light.png",
+        "count": 17
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-pe-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-comfort-light.png",
+        "count": 17
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-business-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-business-light.png",
+        "count": 24
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-first-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-first-light.png",
+        "count": 24
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-royal-main.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-royal-light.png",
+        "count": 25
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmas-drink-noel.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/xmasmenu-royal-dessert.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/newyear-osechi.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/newyear-island.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/royal-living.webp",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/anniv10-next.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/anniv10-nonalc.jpg",
+        "count": 9
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/anniv10-alc.jpg",
+        "count": 5
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-business-main-lounge.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/business-dining-hero.jpg",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/business-class-amenities.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/entertainment-hero.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/shopping-hero.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-logo-royal.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-logo-first.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-logo-business.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-logo-astra.png",
+        "count": 8
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-royal-cars.webp",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/lounge-business-bar.webp",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/royal-dining-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/first-dining-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/pe-dining-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/eco-dining-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-comfort.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/class-logo-economy.png",
+        "count": 2
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/logo-mark.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/logo-sakura.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-thai.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-singapore.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-india.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-0e389ac3-0b9f-4fff-9afb-d5c9669a3152/assets/group-oman.png"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4040,
+      "bytes_down": 4664
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 13,
+  "aria_snapshot": "- banner:\n  - img \"新聖航空 ロゴマーク\"\n  - text: 新聖航空 Shinsei Airlines\n  - navigation \"メインナビゲーション\":\n    - button \"トップ\"\n    - button \"ご搭乗案内\"\n    - button \"会員制度\"\n    - button \"保有機材\"\n    - button \"時刻表\"\n    - button \"運航状況\"\n    - button \"お知らせ\"\n    - button \"キャンペーン\"\n    - button \"お問い合わせ\"\n- main:\n  - img \"新聖航空 翼のSロゴマーク\"\n  - heading \"新聖航空\" [level=1]\n  - text: Shinsei Airlines ✦ Beyond Hospitality. Beyond Flight.\n  - paragraph: おもてなしのその先へ。 空の旅のその先へ。\n  - text: 新聖航空 Shinsei Airlines 84 カ国・地域 150 都市 698 運航便 サクラエクスプレス Sakura Express 43 カ国・地域 105 都市 386 運航便 グループ全体 Shinsei Group 134 カ国・地域 465 空港 約3,520 1日平均運航便 グループ全体はコードシェア便を含め134カ国・地域、465空港へ運航しています。運航便数は1日平均約3,520便で、内訳は新聖航空698便・サクラエクスプレス386便・グループ各社2,205便・提携コードシェア231便です。便数は曜日・季節により変動します。グループ各社と提携コードシェアの一部は、週間便数を1日あたりに換算しています。\n  - button \"グループ会社 Group Airlines\"\n  - text: Our Brand\n  - heading \"ブランド紹介\" [level=2]\n  - text: ✦ SHINSEI AIRLINES\n  - heading \"世界を結ぶ、新しい翼。\" [level=3]\n  - paragraph: 新聖航空（SHINSEI AIRLINES）は、世界の主要都市を結ぶグローバルエアラインです。\n  - paragraph: 私たちは、安全性と信頼性を航空事業の根幹に据え、お客様に快適で質の高い空の旅を提供します。\n  - paragraph: 大陸を越える長距離路線から、世界各地を結ぶ地域路線まで、幅広いネットワークを展開。国際的なパートナーシップを通じて、世界中のお客様にシームレスな移動体験を実現します。\n  - paragraph: 機内では、洗練されたサービス、上質な機内食、快適な客室空間を追求。エコノミークラスから最上級クラスまで、それぞれのお客様にふさわしい空の時間をお届けします。\n  - paragraph: また、会員制度「ASTRA MEMBERS」とマイル「SHINSEI ASTRA MILES」により、日常の旅から特別な旅行まで、一貫した価値を提供します。\n  - paragraph: 私たちが目指すのは、単に目的地へお連れすることではありません。\n  - paragraph: 空の旅そのものを楽しみ、世界とのつながりを感じていただくこと。\n  - paragraph: 新聖航空は、これからも革新と伝統を大切にしながら、世界の空に新しい可能性を広げていきます。\n  - text: SHINSEI AIRLINES Beyond the Sky. Beyond Expectations. Our Hubs\n  - heading \"ハブ空港\" [level=2]\n  - paragraph: 新聖航空のネットワークは、成田をメインハブ、羽田を第2の柱とする「東京デュアルハブ」を中心に、全国5つの地方拠点で支えられています。\n  - button \"ハブ空港のページを開く\": Our Hubs ハブ空港 成田・羽田の東京デュアルハブと、新千歳・関西・中部・福岡・那覇の地方拠点、サクラエクスプレスの北九州拠点をご案内します。\n  - text: Flight Status & Support\n  - heading \"運航状況・お問い合わせ\" [level=2]\n  - paragraph: ご搭乗便の状況のご確認から、よくあるご質問、お問い合わせ窓口までをご案内します。\n  - text: ✦\n  - button \"運航状況のページを開く\": Flight Status 運航状況 便名や出発地・到着地から、ご搭乗便の運航状況をご確認いただけます。ハブ空港の出発案内と、欠航・遅延の際のご案内もこちらです。\n  - button \"よくある質問のページを開く\": Frequently Asked Questions よくある質問 ご予約や会員登録、お手荷物、遅延・欠航の対応など、ジャンルごとにまとめたよくあるご質問です。\n  - button \"お問い合わせのページを開く\": Contact お問い合わせ オンライン・お電話・空港カウンターなど、内容に合わせたお問い合わせ窓口をご案内します。\n  - region \"規約一覧\":\n    - text: Terms & Conditions\n    - heading \"規約一覧\" [level=2]\n    - paragraph: ご予約からご搭乗後までの決まりごとを、こちらにまとめています。\n    - text: ✦\n    - heading \"ご予約・運賃\" [level=3]\n    - list:\n      - listitem:\n        - text: 会員登録\n        - paragraph: 新聖航空グループ各社の航空券は、有償航空券・特典航空券を問わず、ASTRA MEMBERSの会員番号でご予約いただきます。ご同行のお客様もそれぞれ会員登録をお願いいたします。入会は無料で、登録後すぐに会員番号を発行します。お子様以外の代理登録はできません。お子様の登録は、保護者の方が代理でお手続きいただけます。\n      - listitem:\n        - text: ご予約方法\n        - paragraph: ご搭乗日の355日前からご予約いただけます。公式サイト・アプリからのご予約に手数料はかかりません。お電話・空港カウンターでのご予約は、別途手数料として1,100円（税込）を頂戴いたします。お支払いはクレジットカードのみで、現金はご利用いただけません。\n      - listitem:\n        - text: チケットクラス\n        - paragraph: 同じ座席クラスでも、運賃クラスによってSHINSEI ASTRA MILESの積算率、変更・払戻しの条件、受託手荷物が異なります。積算率はロイヤルクラス250％、ファーストクラス150〜180％、ビジネスクラス100〜160％、コンフォートクラス80〜110％、エコノミークラス積算なし〜100％です。無料受託手荷物は、ロイヤルクラス60kg、ファーストクラス45kg、ビジネスクラス31kg、コンフォートクラス・エコノミークラス23kgです。\n      - listitem:\n        - text: サクラ運賃・オプション\n        - paragraph: サクラエクスプレス（SK便）の座席クラスは、ビジネス、サクラクラス、コンフォート、レギュラー、シンプルです。シンプル・セール運賃には受託手荷物が含まれませんが、有料オプションで追加できます。機内持ち込みは合計10kgまで1個以内で、重量の追加は1kgあたり2,200円（税込）、合計15kgまで承ります。\n      - listitem:\n        - text: 座席指定\n        - paragraph: 座席指定はすべてのお客様にご利用いただけ、新聖航空の全クラスは無料です。ただし、前方ブロックの座席、各ブロック最前列の足元の広い座席、非常口座席の事前指定は、GALAXY会員とORBIT会員のお客様に限ります。その他のお客様は、チェックイン開始時に空席がある場合に指定いただけます。楽器のお持ち込みや体格などの理由で2席をご購入いただく場合、追加の座席も通常の座席1席分と同じ運賃で承ります。\n      - listitem:\n        - text: お子様運賃\n        - paragraph: 2歳以下のお子様は、座席をご利用にならない場合、運賃は無料です。空港使用料と諸税のみお支払いいただきます。3歳から小学生までのお子様は、大人運賃の50％でご搭乗いただけます。空港使用料と諸税は別途お支払いいただきます。\n      - listitem:\n        - text: 特典航空券\n        - paragraph: 必要マイル数は片道1区間あたり、飛行距離のゾーンと座席クラスで決まります。国内線はエコノミークラス7,500マイル、コンフォートクラス10,000マイル、国際線はゾーン1〜5でエコノミークラス15,000〜45,000マイル、コンフォートクラス20,000〜65,000マイル、ビジネスクラス30,000〜105,000マイル、ファーストクラス50,000〜160,000マイルです。ロイヤルクラスには特典航空券を設定していません。ご予約は355日前から出発時刻の24時間前まで承り、燃油サーチャージは設定していません。空港使用料と諸税は別途お支払いいただきます。変更はご搭乗予定日の3日前まで、同一ゾーン・同一座席クラスへの変更を1回に限り無料で承ります。払戻しは不可で、お客様都合で取り消された場合、交換に使ったマイルはお戻しできません。欠航の場合は、交換に使ったマイルを全額お戻しします。\n      - listitem:\n        - text: 変更・払戻し\n        - paragraph: 払戻しが可能な運賃は、ご搭乗予定日の21日前まで全額（100％）、20日前から7日前まで50％、6日前から3日前まで20％を払い戻します。2日前から出発までは払戻しできません。払戻し額は未使用区間の運賃に対する割合で、空港使用料と諸税は未使用区間分を払い戻します。ご搭乗いただけなかった場合（ノーショー）は、運賃の払戻しはできず、マイルの積算も行いません。当社の都合で出発・到着時刻が1時間30分以上変更となる場合は、無料で変更、または未使用区間の全額払戻しを承ります。欠航の場合は、天候による場合を含め、未使用区間の運賃と空港使用料・諸税を全額払い戻します。\n      - listitem:\n        - text: ご搭乗の決まり\n        - paragraph: 航空券の有効期間は、発行日（旅行開始後は開始日）から1年間です。区間は順番どおりにご利用ください。名義の変更や譲渡はできません。安全上の理由、感染症のおそれ、泥酔や迷惑行為、機内での喫煙（電子たばこ・加熱式たばこを含みます）、渡航書類の不備などがある場合は、搭乗をお断りする場合があります。悪質な行為があった場合は、生涯にわたりご予約をお受けできない場合があります。危険物や持ち込みが禁止されているものはお運びできず、貴重品や壊れやすいものは受託手荷物としてお預かりできません。出産予定日の28日以内などの場合は事前のご確認をお願いし、出産予定日の14日以内は産科医の同伴をお願いします。酸素投与・吸引などの医療措置が必要な場合は、出発の7日前までに必ずお申し出ください。診断書のご提出、または医療スタッフの同伴が必要です。\n    - heading \"保証・サポート\" [level=3]\n    - list:\n      - listitem:\n        - text: 遅延・欠航\n        - paragraph: 保証の対象は、当社都合により機材の手配ができないために生じた遅延・欠航です。対象となる場合は、最も早く到着できる便への振替、宿泊・食事のご用意、払戻しまで、定めた基準で対応いたします。出発が3時間以上遅れる場合は軽食またはミールクーポンを、5時間以上遅れる場合はお食事をご用意します。振替便が翌日以降となる場合は、ホテルと空港との送迎を手配いたします。天候による欠航・遅延の振替は、公式サイト・アプリの予約管理画面からオンラインでのみ承り、宿泊・食事等の保証の対象には含みません。欠航の際の払戻しは、天候による場合を含め全額です。\n      - listitem:\n        - text: 空席不足\n        - paragraph: ご予約が座席数を上回った場合は、まず後の便への変更にご協力いただけるお客様を募集します。ご協力いただけるお客様へは、国内線10,000円、国際線30,000円の協力金をお支払いし、最も早く到着できる便へ振り替えます。やむを得ずご搭乗いただけない場合は、ご搭乗区間の距離に応じて、近距離（1,500km以内）40,000円、中距離（1,501〜3,500km）65,000円、長距離（3,501km以上）100,000円をお支払いし、振替便の手配、または未使用区間の全額払戻しのいずれかをお選びいただけます。下位のクラスでご搭乗いただく場合は運賃の差額を払い戻し、マイルは当初の座席クラスで積算します。出発前に機内でお待ちいただく場合は飲み水とお食事をご用意し、待機が2時間を超える見込みとなった場合は降機の判断を行います。\n      - listitem:\n        - text: 乗り継ぎ\n        - paragraph: ご予約の際は、空港ごとに定めた最低乗り継ぎ時間を満たす組み合わせでご案内しています。国際線と国内線の乗り継ぎは、入国審査と保安検査のため、どの空港でも最低75分を確保しています。主要ハブの最低乗り継ぎ時間は、成田が国際線同士75分・国内線同士45分、羽田が国際線同士70分・国内線同士45分、関西が国際線同士60分・国内線同士45分です。ターミナルの移動、保安検査・入国審査、お預けのお手荷物のお取り扱いは、空港や路線の組み合わせによって異なりますので、空港内の案内表示をご確認ください。\n    - heading \"空港・お手荷物\" [level=3]\n    - list:\n      - listitem:\n        - text: チェックイン締切\n        - paragraph: チェックインの締切時刻は、ご搭乗のクラスや会員ステータスにかかわらず、国内線が出発時刻の30分前、国際線が出発時刻の60分前です。サクラエクスプレス（SK便）も同じ締切時刻です。締切時刻を過ぎた場合は、いかなる理由があってもチェックインの受付はできません。\n      - listitem:\n        - text: 保安検査\n        - paragraph: ロイヤルクラスは専用施設内のプライベートレーン（全17空港）、ファーストクラスはファストレーン（全51空港）、ビジネスクラスはビジネスレーン（全91空港）へご案内します。コンフォートクラス・エコノミークラスは、空港の一般レーンで保安検査をお受けいただきます。GALAXY会員のお客様は、セキュリティ優先レーンをご利用いただけます。\n      - listitem:\n        - text: お手荷物サイズ\n        - paragraph: サイズは、ハンドル、キャスター、ポケットなどの付属品を含めた最大寸法で測ります。機内持ち込みは、身の回り品1個とお手荷物1個で、55cm×40cm×25cm以内・3辺の合計115cm以内、合計10kg以内です。座席数100席未満の航空機は、45cm×35cm×20cm以内・3辺の合計100cm以内、合計10kg以内です。お預けのお手荷物は1個につき、国際線は3辺の合計203cm以内、国内線は50cm×60cm×120cm以内で、無料でお預けいただける重量はチケットクラスごとに定めています。\n      - listitem:\n        - text: 超過手荷物\n        - paragraph: 無料でお預けいただける重量を超える分は、国際線は1kgあたり2,200円（1個あたり11,000円を上限）、サクラエクスプレス国内線は1kgあたり770円を頂戴します。いずれも税込で、お預けいただける重量は1個32kgまでです。会員ステータスに応じた手荷物優遇をご利用の場合も、お預けいただける手荷物は、搭乗クラスの無料手荷物と合わせて、1個32kg以内の荷物を最大6個までです。\n      - listitem:\n        - text: 特殊手荷物\n        - paragraph: 規定サイズに収まるスポーツ用品などは、通常の受託手荷物としてお預かりします。ゴルフバッグ、スキー・スノーボード、サーフボード、釣り竿などの長尺スポーツ用品は事前申込制で、出発の72時間前まで承ります。最長辺200cm以内、3辺の合計300cm以内、1個32kg以内で、料金は国内線3,000円、国際線6,000円（1個・1区間あたり、税込）です。楽器は、機内持ち込みの規定内ならお持ち込みいただけます。規定を超える楽器は、ご搭乗クラスと同クラスの座席を1席ご購入いただき、座席に固定してお運びします。最長辺150cmまたは32kgを超えるものなど、上記の上限を超えるものは、新聖カーゴでお運びします。\n      - listitem:\n        - text: お子様単独\n        - paragraph: 6歳未満のお子様は、同伴者なしではご搭乗いただけません。6歳から9歳までのお子様がお一人でご搭乗の場合は、お子様サポートオプションのお申し込みが必須です。10歳から12歳までのお子様も、ご希望に応じてご利用いただけます。13歳以上のお子様は、サポートオプションなしでご搭乗いただけます。サポートは無料で、チェックインから到着地の出口でのお引き渡しまでスタッフがサポートいたします。出発地と到着地では、ご家族による空港での送迎をお願いいたします。到着時にご家族のお迎えがない場合は、着陸予定時刻の20分後から、30分ごとに5,500円（税込）を頂戴します。\n      - listitem:\n        - text: 介助\n        - paragraph: 介助が必要なお客様は、サポートする方とご一緒にご搭乗ください。お一人でのご搭乗は承っておりません。介助者の運賃は、介助者割引として、介助を受けるお客様の運賃の50％です。介助者の方は、お手荷物の上げ下ろし、段差を含む車椅子の操作、座席への移乗、トイレへの誘導など、旅程のすべてにわたる介助サポートができる方に限ります。空港では車椅子の貸し出しを行っていますが、嚥下食のご用意や飲み物のとろみ付けは行っておりません。酸素投与・吸引などの医療措置が必要な場合は、出発の7日前までに必ずお申し出ください。診断書のご提出、または医療スタッフの同伴が必要です。介助犬は、証明書をご提示いただければ客室へ同伴いただけます。\n      - listitem:\n        - text: ペット\n        - paragraph: ペットは、客室・貨物室のいずれでもお預かりしておりません。犬、猫、小動物、鳥類など、種類を問わずご搭乗いただけません。介助犬は、証明書をご提示いただければ客室へ同伴いただけます。\n      - listitem:\n        - text: 遅延・破損・紛失\n        - paragraph: お預けのお手荷物が届いていない、破損しているといった際は、到着地の手荷物返却フロアにある到着後サポート専用カウンターへお越しください。ターンテーブルで返却が確認できない場合は、到着から3時間以内に紛失の届出を申請してください。見つかり次第、ご指定の場所へ早急にお届けします。到着当日にお届けできない場合は、1日ごとに15,000円、最大300,000円まで補償いたします。20日を過ぎても見つからない場合は、紛失として精算いたします。破損のお申し出はお受け取り後7日以内に承り、破損・紛失の補償は1名様あたり200,000円を上限とします。\n    - heading \"会員・マイル\" [level=3]\n    - list:\n      - listitem:\n        - text: 会員制度\n        - paragraph: ASTRA MEMBERSの会員ステータスは、1月〜12月の1年間にご搭乗で獲得したフライトマイルで判定します。FRONTIERは30,000マイル以上、HORIZONは75,000マイル以上、ORBITは125,000マイル以上、GALAXYは200,000マイル以上で到達し、資格期間は翌年4月から翌々年3月までの1年間です。ボーナスマイルはFRONTIER +10％、HORIZON +50％、ORBIT +75％、GALAXY +100％です。ティアが上がると、優先搭乗、チェックインカウンター、ラウンジ、手荷物優遇などの対象が広がります。退会された場合やご逝去された場合、マイルをほかの方へ引き継ぐことはできません。\n      - listitem:\n        - text: マイル積算\n        - paragraph: SHINSEI ASTRA MILESは、ご搭乗区間の飛行距離に運賃クラスの積算率をかけたマイル数が、ご搭乗後に自動で積算されます。会員ステータスに応じたボーナスマイルが、フライトマイルに上乗せされます。特典航空券でのご搭乗にはマイルは積算されず、ご搭乗いただけなかった場合（ノーショー）も積算を行いません。\n      - listitem:\n        - text: 有効期限・家族合算\n        - paragraph: マイルの有効期限は基本5年間で、取得した時点の会員ステータスによって延長されます。FRONTIER以下で取得した分は5年、HORIZONで取得した分は6年、ORBITで取得した分は8年、GALAXYで取得した分は無期限です。取得後に会員ステータスが上がっても、すでに取得した分の有効期限は変わりません。家族合算は、配偶者・パートナー（同性パートナーを含みます）、父母、子ども、兄弟姉妹など二親等以内のご家族が対象で、本人を含め最大8名まで登録できます。合算はご利用の際にのみ行い、有効期限の近いマイルから使います。会員ステータスの判定に使うフライトマイルは、ご本人分のみで判定します。パートナーを削除した場合、削除日から5年間は新たなパートナーを家族合算に登録できません。\n      - listitem:\n        - text: アップグレード\n        - paragraph: アップグレードは、ご予約の座席クラスから1クラス上まで、上位クラスに空席がある場合に、マイル、アップグレードチケット、アップグレードオファーの3種類で承ります。ロイヤルクラスからのアップグレードは対象外です。マイルアップグレードはファーストクラスまでが対象で、ロイヤルクラスへのマイルアップグレードは承っておりません。アップグレードチケットは1枚で1区間、ロイヤルクラスを含む1クラス上の座席が対象で、有効期限は進呈日から1年間です。アップグレードオファーは、FRONTIER、HORIZON、ORBIT、GALAXYのすべての会員ステータスが対象の有償のご案内です。お客様都合でご予約を取り消された場合、アップグレードに使ったマイルとチケット、オファー料金はお戻しできません。欠航の場合は、マイルとチケットをお戻しし、オファー料金を払い戻します。\n- contentinfo:\n  - text: Shinsei Airlines ✦\n  - paragraph: Beyond Hospitality. Beyond Flight.\n  - navigation \"フッターナビゲーション\":\n    - button \"運航状況\"\n    - button \"時刻表\"\n    - button \"ご搭乗案内\"\n    - button \"よくある質問\"\n    - button \"お問い合わせ\"\n    - button \"お知らせ\"\n  - paragraph: 新聖航空は架空の航空会社です。本サイトはブランドコンセプトの紹介を目的としています。",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-24T02-45-41Z-845823214/document-text.txt",
+    "chars": 119977,
+    "truncated": true,
+    "visible_words": 195
+  },
+  "audit_session_id": "2eef4c42-1d64-4a2c-ae9b-09da70bfd60a",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 487,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 397,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 4640.389637,
+  "cold_launch_ms": 2014.555175,
+  "desktop_ms": 6484.864711,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 436,
+    "contrast_light_count": 0,
+    "contrast_dark_count": 0,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 91,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 11,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 10
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0,
+    "phone_bar": "scrolling_document"
+  }
+}

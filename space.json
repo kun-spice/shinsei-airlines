@@ -1,0 +1,8 @@
+{
+  "runtime": "static",
+  "platformVersion": 15,
+  "entry": "index.html",
+  "name": "新聖航空 公式サイト",
+  "slug": "xin-sheng-hang-kong-gong-shi-saito",
+  "managedCronJobs": []
+}

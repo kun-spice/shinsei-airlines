@@ -1,0 +1,243 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/",
+  "duration_ms": 12933.724269,
+  "output_dir": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-15T05-06-11Z-460209647",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-15T05-06-11Z-460209647/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-15T05-06-11Z-460209647/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-15T05-06-11Z-460209647/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 503,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/logo-mark.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-thai.png",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-singapore.png",
+        "count": 10
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-america.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-canada.png",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-ethiopia.png",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/partner-starlux.png",
+        "count": 47
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/partner-cathay.png",
+        "count": 41
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/partner-china-southern.png",
+        "count": 35
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/partner-hainan.png",
+        "count": 11
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/logo-shinsei-wide.png",
+        "count": 92
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/logo-sakura-wide.png",
+        "count": 82
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/anniv10-hero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/newyear-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/xmas-hero.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/royal-living.webp",
+        "count": 4
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/anniv10-nonalc.jpg",
+        "count": 9
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/anniv10-alc.jpg",
+        "count": 5
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/logo-mark.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-thai.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-singapore.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-india.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-oman.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-1cb7db4d-b54f-457e-be3c-782524f44453/assets/group-america.png"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4040,
+      "bytes_down": 4659
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 8,
+  "aria_snapshot": "- banner:\n  - img \"新聖航空 ロゴマーク\"\n  - text: 新聖航空 Shinsei Airlines\n  - navigation \"メインナビゲーション\":\n    - button \"トップ\"\n    - button \"機内サービス\"\n    - button \"マイレージ\"\n    - button \"保有機材\"\n    - button \"時刻表\"\n    - button \"お知らせ\"\n    - button \"キャンペーン\"\n- main:\n  - img \"新聖航空 翼のSロゴマーク\"\n  - heading \"新聖航空\" [level=1]\n  - text: Shinsei Airlines ✦ Beyond Hospitality. Beyond Flight.\n  - paragraph: おもてなしのその先へ。 空の旅のその先へ。\n  - text: 新聖航空 Shinsei Airlines 84 カ国・地域 150 都市 908 運航便 サクラエクスプレス Sakura Express 51 カ国・地域 122 都市 388 運航便 グループ全体 Shinsei Group 124 カ国・地域 393 都市 3,014 運航便 グループ全体は、新聖航空・サクラエクスプレス・グループ各社および提携コードシェア便を含むネットワークの合計です。\n  - button \"グループ会社 Group Airlines\"\n  - text: Our Brand\n  - heading \"ブランド紹介\" [level=2]\n  - text: ✦ SHINSEI AIRLINES\n  - heading \"世界を結ぶ、新しい翼。\" [level=3]\n  - paragraph: 新聖航空（SHINSEI AIRLINES）は、世界の主要都市を結ぶグローバルエアラインです。\n  - paragraph: 私たちは、安全性と信頼性を航空事業の根幹に据え、お客様に快適で質の高い空の旅を提供します。\n  - paragraph: 大陸を越える長距離路線から、世界各地を結ぶ地域路線まで、幅広いネットワークを展開。国際的なパートナーシップを通じて、世界中のお客様にシームレスな移動体験を実現します。\n  - paragraph: 機内では、洗練されたサービス、上質な機内食、快適な客室空間を追求。エコノミークラスから最上級クラスまで、それぞれのお客様にふさわしい空の時間をお届けします。\n  - paragraph: また、充実したマイレージプログラムと上級会員制度により、日常の旅から特別な旅行まで、一貫した価値を提供します。\n  - paragraph: 私たちが目指すのは、単に目的地へお連れすることではありません。\n  - paragraph: 空の旅そのものを楽しみ、世界とのつながりを感じていただくこと。\n  - paragraph: 新聖航空は、これからも革新と伝統を大切にしながら、世界の空に新しい可能性を広げていきます。\n  - text: SHINSEI AIRLINES Beyond the Sky. Beyond Expectations. Our Hubs\n  - heading \"ハブ空港\" [level=2]\n  - paragraph: 新聖航空のネットワークは、成田をメインハブ、羽田を第2の柱とする「東京デュアルハブ」を中心に、全国5つの地方拠点で支えられています。\n  - figure \"成田 — Main Hub 羽田 — 第2の柱 地方拠点 — 新千歳・関西・中部・福岡・那覇\":\n    - text: Hub Network — Japan 東京デュアルハブと全国5拠点\n    - img \"実際の日本地図上の新聖航空の拠点：成田がメインハブ、羽田が第2の柱、地方拠点は新千歳・関西・中部・福岡・那覇\": 新千歳 Chitose 成田 Main Hub 羽田 第2の柱 中部 関西 福岡 那覇\n    - text: 成田 — Main Hub 羽田 — 第2の柱 地方拠点 — 新千歳・関西・中部・福岡・那覇\n  - text: Main Hub\n  - heading \"NARITA\" [level=3]\n  - text: 成田空港 ― メインハブ\n  - paragraph: グループ最大の拠点。長距離国際線の中心として、世界の主要都市と日本を結びます。\n  - text: Second Pillar\n  - heading \"HANEDA\" [level=3]\n  - text: 羽田空港 ― 第2の柱\n  - paragraph: 成田と並ぶ東京のもうひとつの柱。都心に近い立地を生かし、近距離国際線と高頻度路線を担う、東京デュアルハブの一翼です。\n  - text: Regional Base\n  - heading \"KANSAI\" [level=3]\n  - text: 関西空港 ― 地方拠点\n  - paragraph: 西日本の拠点。欧州・アジア各地への路線を運航し、関西と世界を結びます。\n  - text: Regional Base\n  - heading \"CHUBU\" [level=3]\n  - text: 中部空港 ― 地方拠点\n  - paragraph: 中日本の拠点。アジアを中心に、地域と世界を結びます。\n  - text: Regional Base\n  - heading \"FUKUOKA\" [level=3]\n  - text: 福岡空港 ― 地方拠点\n  - paragraph: 九州の拠点。アジア近距離路線を中心に運航し、九州の玄関口を担います。\n  - text: Regional Base\n  - heading \"NAHA\" [level=3]\n  - text: 那覇空港 ― 地方拠点\n  - paragraph: 南西諸島の拠点。沖縄・離島と本土、アジアを結びます。\n  - text: Regional Base\n  - heading \"CHITOSE\" [level=3]\n  - text: 新千歳空港 ― 地方拠点\n  - paragraph: 北海道の拠点。北海道と国内外の都市を結びます。\n  - text: Cabin Classes\n  - heading \"クラス紹介\" [level=2]\n  - paragraph: こちらは機内の座席クラス（搭乗クラス）のご紹介です。ロイヤルクラスからエコノミークラスまで、5つの座席クラスをご用意しています。\n  - text: Seat Class\n  - heading \"ROYAL CLASS\" [level=3]\n  - text: ロイヤルクラス\n  - paragraph: 新聖航空最上位の座席クラス。完全個室のスイートと専任クルーによるパーソナルなサービスで、空の上の宮殿をお届けします。\n  - text: Seat Class\n  - heading \"FIRST CLASS\" [level=3]\n  - text: ファーストクラス\n  - paragraph: 最上級のシートとダイニングをご用意した座席クラス。ファーストクラス専用ラウンジもご利用いただけます。\n  - text: Seat Class\n  - heading \"BUSINESS CLASS\" [level=3]\n  - text: ビジネスクラス\n  - paragraph: フルフラットシートを備えた座席クラス。ビジネスラウンジをご利用いただけ、移動時間を上質な仕事と休息の時間に変えます。\n  - text: Seat Class\n  - heading \"PREMIUM ECONOMY\" [level=3]\n  - text: プレミアムエコノミー\n  - paragraph: ゆとりのシートピッチを備えた座席クラス。快適さと価値のバランスを追求しました。\n  - text: Seat Class\n  - heading \"ECONOMY CLASS\" [level=3]\n  - text: エコノミークラス\n  - paragraph: 昼の空をイメージしたサムライブルーの世界観でご案内する座席クラス。すべての路線で、新聖航空ならではのおもてなしをお届けします。\n  - text: Boarding Information\n  - heading \"搭乗のご案内\" [level=2]\n  - paragraph: ご搭乗は以下の順にご案内いたします。サポートが必要なお客様を最初に、続いて座席クラスのお客様と、上級会員として優先搭乗の対象となるお客様、グループ1〜6の順です。各PRIORITYの対象は下記のとおりです。\n  - text: PRIORITY 1 サポートアシスタンス サポートが必要なお客様 ▶ PRIORITY 2 ロイヤルクラス ROYAL CLASS ▶ PRIORITY 3 ファーストクラス GALAXY ▶ PRIORITY 4 ビジネスクラス ORBIT ▶ PRIORITY 5 プレミアムエコノミー HORIZON ▶ GROUP 1―6 一般搭乗 エコノミークラス\n- contentinfo:\n  - text: Shinsei Airlines ✦\n  - paragraph: Beyond Hospitality. Beyond Flight.\n  - paragraph: 新聖航空は架空の航空会社です。本サイトはブランドコンセプトの紹介を目的としています。",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-15T05-06-11Z-460209647/document-text.txt",
+    "chars": 119977,
+    "truncated": true,
+    "visible_words": 230
+  },
+  "audit_session_id": "dba53e50-c5af-4238-a8ac-658fec19014b",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 547,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 502,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 6266.213659000001,
+  "cold_launch_ms": 3207.522913,
+  "desktop_ms": 8509.025921999999,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 626,
+    "contrast_light_count": 0,
+    "contrast_dark_count": 0,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 97,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 12,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 10
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0
+  }
+}

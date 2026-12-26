@@ -1,0 +1,173 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/",
+  "duration_ms": 7576.161427,
+  "output_dir": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-04T15-35-39Z-157818862",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-04T15-35-39Z-157818862/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-04T15-35-39Z-157818862/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-04T15-35-39Z-157818862/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 8,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/logo-mark.png",
+        "count": 3
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/logo-mark.png",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/signage-hero.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/signage-boarding-chart.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/signage-tiers.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/signage-orbit.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-38fa24eb-1454-42ac-b2e3-0cedc6360228/assets/signage-economy.jpg"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4040,
+      "bytes_down": 4662
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 5,
+  "aria_snapshot": "- banner:\n  - img \"新聖航空 ロゴマーク\"\n  - text: 新聖航空 Shinsei Airlines\n  - navigation \"メインナビゲーション\":\n    - button \"トップ\"\n    - button \"グループ会社\"\n    - button \"マイレージ\"\n    - button \"保有機材\"\n    - button \"時刻表\"\n- main:\n  - img \"新聖航空 翼のSロゴマーク\"\n  - heading \"新聖航空\" [level=1]\n  - text: Shinsei Airlines ✦ Beyond Hospitality. Beyond Flight.\n  - paragraph: おもてなしの、その先へ。空の旅の、その先へ。\n  - text: 14 就航地域 454 往復路線 / ROUND TRIPS 908 運航便 / FLIGHTS 12 グループ航空会社 Our Brand\n  - heading \"ブランド紹介\" [level=2]\n  - text: ✦\n  - img \"空港サイネージに掲出された新聖航空のロゴ\"\n  - heading \"翼のSが、世界の空を結ぶ\" [level=3]\n  - paragraph: 新聖航空（SHINSEI AIRLINES）は、日本を拠点に世界14地域・454往復のネットワークを運航するフルサービスキャリアです。シンボルは、Sの文字を翼のかたちに描いた金のマーク。深紺（オブシディアン・ネイビー）とシャンパンゴールドをブランドカラーとし、空港サイネージから機内サービスまで一貫した世界観でお客様をお迎えします。\n  - paragraph: タグラインは「Beyond Hospitality. Beyond Flight.」。おもてなしの先にある体験を、すべての路線・すべてのクラスでお届けすることを約束します。\n  - paragraph: グループは各国・地域の新聖ブランド12社で構成され、提携は世界各社との二国間パートナーシップ（コードシェア・共同事業）を軸としています。新聖航空はいずれの航空アライアンスにも加盟していません。\n  - text: Cabin Classes\n  - heading \"クラス紹介\" [level=2]\n  - paragraph: 最上位のロイヤルクラスからエコノミークラスまで、5つのクラスをご用意しています。ファーストクラス＝GALAXY、ビジネスクラス＝ORBIT、プレミアムエコノミー＝HORIZON／FRONTIERというクラスブランドでご案内します。\n  - text: Priority 2\n  - heading \"ROYAL CLASS\" [level=3]\n  - text: ロイヤルクラス\n  - paragraph: ファーストクラスのさらに上に位置する、新聖航空最上位のクラス。完全個室のスイートと専任クルーによるパーソナルなサービスで、空の上の宮殿をお届けします。\n  - text: Priority 3\n  - heading \"GALAXY\" [level=3]\n  - text: ファーストクラス\n  - paragraph: 銀河の名を冠したファーストクラス。最上級のシートとダイニング、ファーストクラス専用ラウンジで、長距離路線の頂点のくつろぎを。\n  - text: Priority 4\n  - heading \"ORBIT\" [level=3]\n  - text: ビジネスクラス\n  - paragraph: 軌道の名を持つビジネスクラス。フルフラットシートとビジネスラウンジで、移動時間を上質な仕事と休息の時間に変えます。\n  - text: Priority 5\n  - heading \"HORIZON\" [level=3]\n  - text: プレミアムエコノミー\n  - paragraph: 地平線の名を持つプレミアムエコノミー。ゆとりのシートピッチと優先搭乗（PRIORITY 5）で、快適さと価値のバランスを追求しました。\n  - text: Priority 5\n  - heading \"FRONTIER\" [level=3]\n  - text: プレミアムエコノミー\n  - paragraph: 開拓地の名を持つプレミアムエコノミー。HORIZONと並びPRIORITY 5でご搭乗いただけます。新しい空の旅の入り口です。\n  - text: General Boarding\n  - heading \"ECONOMY\" [level=3]\n  - text: エコノミークラス\n  - paragraph: 昼の空をイメージしたサムライブルーの世界観でご案内するエコノミークラス。グループ1〜6の順にご搭乗いただきます。\n  - text: Boarding Information\n  - heading \"搭乗のご案内\" [level=2]\n  - paragraph: ご搭乗は以下の順にご案内いたします。サポートが必要なお客様を最初に、続いて各クラスのお客様、グループ1〜6、最後にファイナルグループの順です。\n  - text: PRIORITY 1 サポートアシスタンス サポートが必要なお客様 ▶ PRIORITY 2 ロイヤルクラス ROYAL CLASS ▶ PRIORITY 3 ファーストクラス GALAXY ▶ PRIORITY 4 ビジネスクラス ORBIT ▶ PRIORITY 5 プレミアムエコノミー HORIZON ・ FRONTIER ▶ GROUP 1―6 一般搭乗 エコノミークラス ▶ FINAL GROUP すべてのお客様 ALL REMAINING PASSENGERS\n  - img \"新聖航空 搭乗順チャート（PRIORITY 1〜5、GROUP 1〜6、FINAL GROUP）\"\n  - text: At the Airport\n  - heading \"空港サイネージ\" [level=2]\n  - paragraph: 世界の空港でお客様をお迎えする、新聖航空のサイネージデザインです。\n  - figure \"NOW BOARDING ― 搭乗中\":\n    - img \"NOW BOARDING サイネージ（GALAXY／ORBIT／HORIZON／FRONTIERのティアマーク）\"\n    - text: NOW BOARDING ― 搭乗中\n  - figure \"BUSINESS CLASS ― ORBIT\":\n    - img \"BUSINESS CLASS ORBIT のサイネージ\"\n    - text: BUSINESS CLASS ― ORBIT\n  - figure \"ECONOMY CLASS ― 昼の空\":\n    - img \"ECONOMY CLASS のサイネージ（青の昼版）\"\n    - text: ECONOMY CLASS ― 昼の空\n- contentinfo:\n  - text: Shinsei Airlines ✦\n  - paragraph: Beyond Hospitality. Beyond Flight.\n  - paragraph: 新聖航空は架空の航空会社です。本サイトはブランドコンセプトの紹介を目的としています。",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/xin-sheng-hang-kong-gong-shi-saito/audits/2026-12-04T15-35-39Z-157818862/document-text.txt",
+    "chars": 23634,
+    "truncated": false
+  },
+  "audit_session_id": "92ec015b-a9ae-4ea0-b79f-29198c5f15c6",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 509,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 436,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": false,
+    "dark_frame": false
+  },
+  "mobile_ms": 2506.206397,
+  "cold_launch_ms": 2651.067296,
+  "desktop_ms": 3974.6714660000002,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 146,
+    "contrast_light_count": 0,
+    "contrast_dark_count": 0,
+    "mobile_small_text_count": 8,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 82,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 17,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 8
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}
